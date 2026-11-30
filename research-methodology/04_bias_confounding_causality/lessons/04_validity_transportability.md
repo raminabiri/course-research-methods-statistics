@@ -134,7 +134,7 @@
 
 ---
 
-[صفحهٔ پیشین: نمودار علّی و برآورد هدف](03_dags_target_estimand.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های ماژول](../exercises/01_exercises.md)
+[صفحهٔ پیشین: مخدوش‌گری، نمودار علّی و تغییر اثر](02_confounding_effect_modification.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های ماژول](../exercises/01_exercises.md)
 
 <!-- COURSE_NAV_END -->
 

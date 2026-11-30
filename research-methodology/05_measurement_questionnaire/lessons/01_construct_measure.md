@@ -136,7 +136,7 @@
 
 ---
 
-[صفحهٔ پیشین: فهرست ماژول](../README.md) · [فهرست](../README.md) · [صفحهٔ پسین: ساخت و سازگارکردن پرسش‌نامه](02_questionnaire_adaptation.md)
+[صفحهٔ پیشین: فهرست ماژول](../README.md) · [فهرست](../README.md) · [صفحهٔ پسین: ساخت و سازگارکردن پرسش‌نامه، روایی و پایایی](02_questionnaire_adaptation.md)
 
 <!-- COURSE_NAV_END -->
 

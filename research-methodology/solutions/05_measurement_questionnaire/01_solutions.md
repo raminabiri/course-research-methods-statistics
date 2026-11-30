@@ -40,7 +40,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ‌های تشریحی](README.md) · [فهرست](../../05_measurement_questionnaire/README.md) · [صفحهٔ پسین: پاسخ تشریحی درس ۲](02_solutions.md)
+[صفحهٔ پیشین: پاسخ‌های تشریحی](README.md) · [فهرست](../../05_measurement_questionnaire/README.md) · [صفحهٔ پسین: پاسخ‌های ساخت و سازگارکردن پرسش‌نامه، روایی و پایایی](02_solutions.md)
 
 <!-- COURSE_NAV_END -->
 

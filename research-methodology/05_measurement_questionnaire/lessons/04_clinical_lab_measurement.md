@@ -142,7 +142,7 @@
 
 ---
 
-[صفحهٔ پیشین: روایی و پایایی](03_validity_reliability.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های ماژول](../exercises/01_exercises.md)
+[صفحهٔ پیشین: ساخت و سازگارکردن پرسش‌نامه، روایی و پایایی](02_questionnaire_adaptation.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های ماژول](../exercises/01_exercises.md)
 
 <!-- COURSE_NAV_END -->
 

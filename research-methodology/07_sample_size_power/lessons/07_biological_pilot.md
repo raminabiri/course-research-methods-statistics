@@ -102,7 +102,7 @@
 
 ---
 
-[صفحهٔ پیشین: پیش‌بینی و روان‌سنجی](06_prediction_psychometrics.md) · [فهرست](../README.md) · [صفحهٔ پسین: گزارش حجم نمونه و بازبینی محاسبه](08_reporting_audit.md)
+[صفحهٔ پیشین: پیش‌بینی و روان‌سنجی](06_prediction_psychometrics.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های از پرسش تا محاسبه و گزارش حجم نمونه](../exercises/01_exercises.md)
 
 <!-- COURSE_NAV_END -->
 

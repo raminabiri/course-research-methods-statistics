@@ -37,7 +37,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ تشریحی درس ۳](03_solutions.md) · [فهرست](../../05_measurement_questionnaire/README.md) · [صفحهٔ پسین: واژه‌نامه](../../05_measurement_questionnaire/resources/glossary.md)
+[صفحهٔ پیشین: پاسخ‌های ساخت و سازگارکردن پرسش‌نامه، روایی و پایایی](02_solutions.md) · [فهرست](../../05_measurement_questionnaire/README.md) · [صفحهٔ پسین: واژه‌نامه](../../05_measurement_questionnaire/resources/glossary.md)
 
 <!-- COURSE_NAV_END -->
 

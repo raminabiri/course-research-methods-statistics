@@ -29,7 +29,7 @@
 
 ---
 
-[صفحهٔ پیشین: روایی و انتقال‌پذیری](../lessons/04_validity_transportability.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های درس ۲](02_exercises.md)
+[صفحهٔ پیشین: روایی و انتقال‌پذیری](../lessons/04_validity_transportability.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های مخدوش‌گری، نمودار علّی و تغییر اثر](02_exercises.md)
 
 <!-- COURSE_NAV_END -->
 

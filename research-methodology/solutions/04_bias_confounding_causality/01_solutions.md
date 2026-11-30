@@ -29,7 +29,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ‌های تشریحی](README.md) · [فهرست](../../04_bias_confounding_causality/README.md) · [صفحهٔ پسین: پاسخ تشریحی درس ۲](02_solutions.md)
+[صفحهٔ پیشین: پاسخ‌های تشریحی](README.md) · [فهرست](../../04_bias_confounding_causality/README.md) · [صفحهٔ پسین: پاسخ‌های مخدوش‌گری، نمودار علّی و تغییر اثر](02_solutions.md)
 
 <!-- COURSE_NAV_END -->
 

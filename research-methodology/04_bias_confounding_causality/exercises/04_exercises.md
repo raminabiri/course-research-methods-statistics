@@ -29,7 +29,7 @@
 
 ---
 
-[صفحهٔ پیشین: تمرین‌های درس ۳](03_exercises.md) · [فهرست](../README.md) · [صفحهٔ پسین: پاسخ‌های تشریحی](../../solutions/04_bias_confounding_causality/README.md)
+[صفحهٔ پیشین: تمرین‌های مخدوش‌گری، نمودار علّی و تغییر اثر](02_exercises.md) · [فهرست](../README.md) · [صفحهٔ پسین: پاسخ‌های تشریحی](../../solutions/04_bias_confounding_causality/README.md)
 
 <!-- COURSE_NAV_END -->
 

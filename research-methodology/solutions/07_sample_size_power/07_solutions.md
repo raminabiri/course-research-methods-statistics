@@ -26,7 +26,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ تشریحی درس ۶](06_solutions.md) · [فهرست](../../07_sample_size_power/README.md) · [صفحهٔ پسین: پاسخ تشریحی درس ۸](08_solutions.md)
+[صفحهٔ پیشین: پاسخ تشریحی درس ۶](06_solutions.md) · [فهرست](../../07_sample_size_power/README.md) · [صفحهٔ پسین: ادامهٔ مسیر دوره](../../07_sample_size_power/resources/README.md)
 
 <!-- COURSE_NAV_END -->
 

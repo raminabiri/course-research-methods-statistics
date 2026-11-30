@@ -14,7 +14,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ تشریحی درس ۸](../../solutions/07_sample_size_power/08_solutions.md) · [فهرست](../README.md) · [صفحهٔ پسین: واژه‌نامه](glossary.md)
+[صفحهٔ پیشین: پاسخ‌های پژوهش زیستی و امکان‌سنجی](../../solutions/07_sample_size_power/07_solutions.md) · [فهرست](../README.md) · [صفحهٔ پسین: واژه‌نامه](glossary.md)
 
 <!-- COURSE_NAV_END -->
 

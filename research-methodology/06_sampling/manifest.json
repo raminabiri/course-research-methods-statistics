@@ -63,7 +63,7 @@
     },
     {
       "id": "M06-L02",
-      "title": "نمونه‌گیری تصادفی ساده و منظم",
+      "title": "انتخاب تصادفی ساده، منظم و طبقه‌ای",
       "path": "06_sampling/lessons/02_simple_systematic.md",
       "exercises_path": "06_sampling/exercises/02_exercises.md",
       "solutions_path": "solutions/06_sampling/02_solutions.md",
@@ -71,12 +71,21 @@
         "M06-L02-B01",
         "M06-L02-B02",
         "M06-L02-B03",
+        "M06-L02-B04",
+        "M06-L02-B05",
+        "M06-L02-B06",
         "M06-L02-I01",
         "M06-L02-I02",
         "M06-L02-I03",
+        "M06-L02-I04",
+        "M06-L02-I05",
+        "M06-L02-I06",
         "M06-L02-A01",
         "M06-L02-A02",
-        "M06-L02-A03"
+        "M06-L02-A03",
+        "M06-L02-A04",
+        "M06-L02-A05",
+        "M06-L02-A06"
       ],
       "levels": [
         "beginner",
@@ -87,17 +96,20 @@
         "SC-P",
         "PSU",
         "WHO-S",
-        "LOHR"
+        "LOHR",
+        "WHO-M"
       ],
       "videos": [
         "YT_RANDOM",
-        "YT_SYSTEMATIC"
+        "YT_SYSTEMATIC",
+        "YT_COMPLEX"
       ],
       "status": "written_for_review",
       "human_scientific_review": "pending",
       "supplementary_video_ids": [
         "V1",
-        "V2"
+        "V2",
+        "V3"
       ],
       "resource_requirements": {
         "min_references": 3,
@@ -107,7 +119,7 @@
           "en"
         ]
       },
-      "teaching_revision": "2026-11-28",
+      "teaching_revision": "2026-11-30",
       "pedagogy": {
         "plain_language_before_technical_term": true,
         "worked_walkthrough": true,
@@ -116,70 +128,15 @@
       },
       "navigation": {
         "previous": "06_sampling/lessons/01_population_frame.md",
-        "next": "06_sampling/lessons/03_stratified.md"
-      }
-    },
-    {
-      "id": "M06-L03",
-      "title": "نمونه‌گیری طبقه‌ای و تخصیص نمونه",
-      "path": "06_sampling/lessons/03_stratified.md",
-      "exercises_path": "06_sampling/exercises/03_exercises.md",
-      "solutions_path": "solutions/06_sampling/03_solutions.md",
-      "exercise_ids": [
-        "M06-L03-B01",
-        "M06-L03-B02",
-        "M06-L03-B03",
-        "M06-L03-I01",
-        "M06-L03-I02",
-        "M06-L03-I03",
-        "M06-L03-A01",
-        "M06-L03-A02",
-        "M06-L03-A03"
-      ],
-      "levels": [
-        "beginner",
-        "intermediate",
-        "advanced"
-      ],
-      "references": [
-        "SC-P",
-        "PSU",
-        "WHO-M",
-        "LOHR"
-      ],
-      "videos": [
-        "YT_RANDOM",
-        "YT_COMPLEX"
-      ],
-      "status": "written_for_review",
-      "human_scientific_review": "pending",
-      "supplementary_video_ids": [
-        "V2",
-        "V3"
-      ],
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "teaching_revision": "2026-11-28",
-      "pedagogy": {
-        "plain_language_before_technical_term": true,
-        "worked_walkthrough": true,
-        "formative_feedback": true,
-        "reading_route": true
-      },
-      "navigation": {
-        "previous": "06_sampling/lessons/02_simple_systematic.md",
         "next": "06_sampling/lessons/04_cluster_multistage.md"
-      }
+      },
+      "merged_from": [
+        "M06-L03"
+      ]
     },
     {
       "id": "M06-L04",
-      "title": "نمونه‌گیری خوشه‌ای، چندمرحله‌ای و احتمال متناسب با اندازه",
+      "title": "نمونه‌گیری چندمرحله‌ای، وزن و بی‌پاسخی",
       "path": "06_sampling/lessons/04_cluster_multistage.md",
       "exercises_path": "06_sampling/exercises/04_exercises.md",
       "solutions_path": "solutions/06_sampling/04_solutions.md",
@@ -187,12 +144,21 @@
         "M06-L04-B01",
         "M06-L04-B02",
         "M06-L04-B03",
+        "M06-L04-B04",
+        "M06-L04-B05",
+        "M06-L04-B06",
         "M06-L04-I01",
         "M06-L04-I02",
         "M06-L04-I03",
+        "M06-L04-I04",
+        "M06-L04-I05",
+        "M06-L04-I06",
         "M06-L04-A01",
         "M06-L04-A02",
-        "M06-L04-A03"
+        "M06-L04-A03",
+        "M06-L04-A04",
+        "M06-L04-A05",
+        "M06-L04-A06"
       ],
       "levels": [
         "beginner",
@@ -203,76 +169,21 @@
         "SC-P",
         "PSU-U",
         "WHO-S",
-        "LOHR"
-      ],
-      "videos": [
-        "YT_RANDOM",
-        "YT_COMPLEX"
-      ],
-      "status": "written_for_review",
-      "human_scientific_review": "pending",
-      "supplementary_video_ids": [
-        "V2",
-        "V3"
-      ],
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "teaching_revision": "2026-11-28",
-      "pedagogy": {
-        "plain_language_before_technical_term": true,
-        "worked_walkthrough": true,
-        "formative_feedback": true,
-        "reading_route": true
-      },
-      "navigation": {
-        "previous": "06_sampling/lessons/03_stratified.md",
-        "next": "06_sampling/lessons/05_weights_nonresponse.md"
-      }
-    },
-    {
-      "id": "M06-L05",
-      "title": "وزن نمونه‌گیری، بی‌پاسخی و اثر طرح",
-      "path": "06_sampling/lessons/05_weights_nonresponse.md",
-      "exercises_path": "06_sampling/exercises/05_exercises.md",
-      "solutions_path": "solutions/06_sampling/05_solutions.md",
-      "exercise_ids": [
-        "M06-L05-B01",
-        "M06-L05-B02",
-        "M06-L05-B03",
-        "M06-L05-I01",
-        "M06-L05-I02",
-        "M06-L05-I03",
-        "M06-L05-A01",
-        "M06-L05-A02",
-        "M06-L05-A03"
-      ],
-      "levels": [
-        "beginner",
-        "intermediate",
-        "advanced"
-      ],
-      "references": [
-        "PSU-U",
-        "WHO-M",
-        "WHO-S",
         "LOHR",
+        "WHO-M",
         "CDC-V",
         "CDC-W",
         "AAPOR"
       ],
       "videos": [
+        "YT_RANDOM",
         "YT_COMPLEX",
         "YT_WEIGHTS"
       ],
       "status": "written_for_review",
       "human_scientific_review": "pending",
       "supplementary_video_ids": [
+        "V2",
         "V3",
         "V4"
       ],
@@ -284,7 +195,7 @@
           "en"
         ]
       },
-      "teaching_revision": "2026-11-28",
+      "teaching_revision": "2026-11-30",
       "pedagogy": {
         "plain_language_before_technical_term": true,
         "worked_walkthrough": true,
@@ -292,9 +203,12 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "06_sampling/lessons/04_cluster_multistage.md",
+        "previous": "06_sampling/lessons/02_simple_systematic.md",
         "next": "06_sampling/lessons/06_qualitative_nonprobability.md"
-      }
+      },
+      "merged_from": [
+        "M06-L05"
+      ]
     },
     {
       "id": "M06-L06",
@@ -351,7 +265,7 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "06_sampling/lessons/05_weights_nonresponse.md",
+        "previous": "06_sampling/lessons/04_cluster_multistage.md",
         "next": "06_sampling/lessons/07_clinical_biological.md"
       }
     },

@@ -54,14 +54,17 @@
     },
     {
       "id": "M04-L02",
-      "title": "مخدوش‌گری و تغییر اثر",
+      "title": "مخدوش‌گری، نمودار علّی و تغییر اثر",
       "path": "04_bias_confounding_causality/lessons/02_confounding_effect_modification.md",
       "exercises_path": "04_bias_confounding_causality/exercises/02_exercises.md",
       "solutions_path": "solutions/04_bias_confounding_causality/02_solutions.md",
       "exercise_ids": [
         "M04-L02-B01",
+        "M04-L02-B02",
         "M04-L02-I01",
-        "M04-L02-A01"
+        "M04-L02-I02",
+        "M04-L02-A01",
+        "M04-L02-A02"
       ],
       "levels": [
         "beginner",
@@ -72,60 +75,14 @@
         "HERNAN_WHATIF",
         "GREENLAND_DAG",
         "E_VALUE",
-        "MODERN_EPI"
-      ],
-      "videos": [
-        "YT_FRAMEWORK",
-        "YT_EXPERIMENT"
-      ],
-      "status": "written_for_review",
-      "human_scientific_review": "pending",
-      "supplementary_video_ids": [],
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "teaching_revision": "2026-11-27",
-      "pedagogy": {
-        "plain_language_before_technical_term": true,
-        "worked_walkthrough": true,
-        "formative_feedback": true,
-        "reading_route": true
-      },
-      "navigation": {
-        "previous": "04_bias_confounding_causality/lessons/01_error_bias.md",
-        "next": "04_bias_confounding_causality/lessons/03_dags_target_estimand.md"
-      }
-    },
-    {
-      "id": "M04-L03",
-      "title": "نمودار علّی و برآورد هدف",
-      "path": "04_bias_confounding_causality/lessons/03_dags_target_estimand.md",
-      "exercises_path": "04_bias_confounding_causality/exercises/03_exercises.md",
-      "solutions_path": "solutions/04_bias_confounding_causality/03_solutions.md",
-      "exercise_ids": [
-        "M04-L03-B01",
-        "M04-L03-I01",
-        "M04-L03-A01"
-      ],
-      "levels": [
-        "beginner",
-        "intermediate",
-        "advanced"
-      ],
-      "references": [
-        "HERNAN_WHATIF",
-        "GREENLAND_DAG",
+        "MODERN_EPI",
         "TARGET_TRIAL",
         "TEXTOR_DAG",
         "DAGITTY"
       ],
       "videos": [
         "YT_FRAMEWORK",
+        "YT_EXPERIMENT",
         "YT_QUESTION"
       ],
       "status": "written_for_review",
@@ -139,7 +96,7 @@
           "en"
         ]
       },
-      "teaching_revision": "2026-11-27",
+      "teaching_revision": "2026-11-30",
       "pedagogy": {
         "plain_language_before_technical_term": true,
         "worked_walkthrough": true,
@@ -147,9 +104,12 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "04_bias_confounding_causality/lessons/02_confounding_effect_modification.md",
+        "previous": "04_bias_confounding_causality/lessons/01_error_bias.md",
         "next": "04_bias_confounding_causality/lessons/04_validity_transportability.md"
-      }
+      },
+      "merged_from": [
+        "M04-L03"
+      ]
     },
     {
       "id": "M04-L04",
@@ -196,7 +156,7 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "04_bias_confounding_causality/lessons/03_dags_target_estimand.md",
+        "previous": "04_bias_confounding_causality/lessons/02_confounding_effect_modification.md",
         "next": "04_bias_confounding_causality/exercises/01_exercises.md"
       }
     }

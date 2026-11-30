@@ -30,7 +30,7 @@
 
 ---
 
-[صفحهٔ پیشین: تمرین‌های درس ۶](06_exercises.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های درس ۸](08_exercises.md)
+[صفحهٔ پیشین: تمرین‌های درس ۶](06_exercises.md) · [فهرست](../README.md) · [صفحهٔ پسین: ادامهٔ مسیر دوره](../../solutions/07_sample_size_power/README.md)
 
 <!-- COURSE_NAV_END -->
 

@@ -30,7 +30,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ تشریحی درس ۳](03_solutions.md) · [فهرست](../../04_bias_confounding_causality/README.md) · [صفحهٔ پسین: واژه‌نامه](../../04_bias_confounding_causality/resources/glossary.md)
+[صفحهٔ پیشین: پاسخ‌های مخدوش‌گری، نمودار علّی و تغییر اثر](02_solutions.md) · [فهرست](../../04_bias_confounding_causality/README.md) · [صفحهٔ پسین: واژه‌نامه](../../04_bias_confounding_causality/resources/glossary.md)
 
 <!-- COURSE_NAV_END -->
 

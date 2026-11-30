@@ -174,26 +174,16 @@
     },
     "06_sampling/lessons/02_simple_systematic.md": {
       "previous": "06_sampling/lessons/01_population_frame.md",
-      "next": "06_sampling/lessons/03_stratified.md",
-      "home": "06_sampling/README.md"
-    },
-    "06_sampling/lessons/03_stratified.md": {
-      "previous": "06_sampling/lessons/02_simple_systematic.md",
       "next": "06_sampling/lessons/04_cluster_multistage.md",
       "home": "06_sampling/README.md"
     },
     "06_sampling/lessons/04_cluster_multistage.md": {
-      "previous": "06_sampling/lessons/03_stratified.md",
-      "next": "06_sampling/lessons/05_weights_nonresponse.md",
-      "home": "06_sampling/README.md"
-    },
-    "06_sampling/lessons/05_weights_nonresponse.md": {
-      "previous": "06_sampling/lessons/04_cluster_multistage.md",
+      "previous": "06_sampling/lessons/02_simple_systematic.md",
       "next": "06_sampling/lessons/06_qualitative_nonprobability.md",
       "home": "06_sampling/README.md"
     },
     "06_sampling/lessons/06_qualitative_nonprobability.md": {
-      "previous": "06_sampling/lessons/05_weights_nonresponse.md",
+      "previous": "06_sampling/lessons/04_cluster_multistage.md",
       "next": "06_sampling/lessons/07_clinical_biological.md",
       "home": "06_sampling/README.md"
     },
@@ -214,26 +204,16 @@
     },
     "06_sampling/exercises/02_exercises.md": {
       "previous": "06_sampling/exercises/01_exercises.md",
-      "next": "06_sampling/exercises/03_exercises.md",
-      "home": "06_sampling/README.md"
-    },
-    "06_sampling/exercises/03_exercises.md": {
-      "previous": "06_sampling/exercises/02_exercises.md",
       "next": "06_sampling/exercises/04_exercises.md",
       "home": "06_sampling/README.md"
     },
     "06_sampling/exercises/04_exercises.md": {
-      "previous": "06_sampling/exercises/03_exercises.md",
-      "next": "06_sampling/exercises/05_exercises.md",
-      "home": "06_sampling/README.md"
-    },
-    "06_sampling/exercises/05_exercises.md": {
-      "previous": "06_sampling/exercises/04_exercises.md",
+      "previous": "06_sampling/exercises/02_exercises.md",
       "next": "06_sampling/exercises/06_exercises.md",
       "home": "06_sampling/README.md"
     },
     "06_sampling/exercises/06_exercises.md": {
-      "previous": "06_sampling/exercises/05_exercises.md",
+      "previous": "06_sampling/exercises/04_exercises.md",
       "next": "06_sampling/exercises/07_exercises.md",
       "home": "06_sampling/README.md"
     },
@@ -259,26 +239,16 @@
     },
     "solutions/06_sampling/02_solutions.md": {
       "previous": "solutions/06_sampling/01_solutions.md",
-      "next": "solutions/06_sampling/03_solutions.md",
-      "home": "06_sampling/README.md"
-    },
-    "solutions/06_sampling/03_solutions.md": {
-      "previous": "solutions/06_sampling/02_solutions.md",
       "next": "solutions/06_sampling/04_solutions.md",
       "home": "06_sampling/README.md"
     },
     "solutions/06_sampling/04_solutions.md": {
-      "previous": "solutions/06_sampling/03_solutions.md",
-      "next": "solutions/06_sampling/05_solutions.md",
-      "home": "06_sampling/README.md"
-    },
-    "solutions/06_sampling/05_solutions.md": {
-      "previous": "solutions/06_sampling/04_solutions.md",
+      "previous": "solutions/06_sampling/02_solutions.md",
       "next": "solutions/06_sampling/06_solutions.md",
       "home": "06_sampling/README.md"
     },
     "solutions/06_sampling/06_solutions.md": {
-      "previous": "solutions/06_sampling/05_solutions.md",
+      "previous": "solutions/06_sampling/04_solutions.md",
       "next": "solutions/06_sampling/07_solutions.md",
       "home": "06_sampling/README.md"
     },
@@ -679,16 +649,11 @@
     },
     "04_bias_confounding_causality/lessons/02_confounding_effect_modification.md": {
       "previous": "04_bias_confounding_causality/lessons/01_error_bias.md",
-      "next": "04_bias_confounding_causality/lessons/03_dags_target_estimand.md",
-      "home": "04_bias_confounding_causality/README.md"
-    },
-    "04_bias_confounding_causality/lessons/03_dags_target_estimand.md": {
-      "previous": "04_bias_confounding_causality/lessons/02_confounding_effect_modification.md",
       "next": "04_bias_confounding_causality/lessons/04_validity_transportability.md",
       "home": "04_bias_confounding_causality/README.md"
     },
     "04_bias_confounding_causality/lessons/04_validity_transportability.md": {
-      "previous": "04_bias_confounding_causality/lessons/03_dags_target_estimand.md",
+      "previous": "04_bias_confounding_causality/lessons/02_confounding_effect_modification.md",
       "next": "04_bias_confounding_causality/exercises/01_exercises.md",
       "home": "04_bias_confounding_causality/README.md"
     },
@@ -699,16 +664,11 @@
     },
     "04_bias_confounding_causality/exercises/02_exercises.md": {
       "previous": "04_bias_confounding_causality/exercises/01_exercises.md",
-      "next": "04_bias_confounding_causality/exercises/03_exercises.md",
-      "home": "04_bias_confounding_causality/README.md"
-    },
-    "04_bias_confounding_causality/exercises/03_exercises.md": {
-      "previous": "04_bias_confounding_causality/exercises/02_exercises.md",
       "next": "04_bias_confounding_causality/exercises/04_exercises.md",
       "home": "04_bias_confounding_causality/README.md"
     },
     "04_bias_confounding_causality/exercises/04_exercises.md": {
-      "previous": "04_bias_confounding_causality/exercises/03_exercises.md",
+      "previous": "04_bias_confounding_causality/exercises/02_exercises.md",
       "next": "solutions/04_bias_confounding_causality/README.md",
       "home": "04_bias_confounding_causality/README.md"
     },
@@ -724,16 +684,11 @@
     },
     "solutions/04_bias_confounding_causality/02_solutions.md": {
       "previous": "solutions/04_bias_confounding_causality/01_solutions.md",
-      "next": "solutions/04_bias_confounding_causality/03_solutions.md",
-      "home": "04_bias_confounding_causality/README.md"
-    },
-    "solutions/04_bias_confounding_causality/03_solutions.md": {
-      "previous": "solutions/04_bias_confounding_causality/02_solutions.md",
       "next": "solutions/04_bias_confounding_causality/04_solutions.md",
       "home": "04_bias_confounding_causality/README.md"
     },
     "solutions/04_bias_confounding_causality/04_solutions.md": {
-      "previous": "solutions/04_bias_confounding_causality/03_solutions.md",
+      "previous": "solutions/04_bias_confounding_causality/02_solutions.md",
       "next": "04_bias_confounding_causality/resources/glossary.md",
       "home": "04_bias_confounding_causality/README.md"
     },
@@ -779,16 +734,11 @@
     },
     "05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md": {
       "previous": "05_measurement_questionnaire/lessons/01_construct_measure.md",
-      "next": "05_measurement_questionnaire/lessons/03_validity_reliability.md",
-      "home": "05_measurement_questionnaire/README.md"
-    },
-    "05_measurement_questionnaire/lessons/03_validity_reliability.md": {
-      "previous": "05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md",
       "next": "05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md",
       "home": "05_measurement_questionnaire/README.md"
     },
     "05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md": {
-      "previous": "05_measurement_questionnaire/lessons/03_validity_reliability.md",
+      "previous": "05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md",
       "next": "05_measurement_questionnaire/exercises/01_exercises.md",
       "home": "05_measurement_questionnaire/README.md"
     },
@@ -799,16 +749,11 @@
     },
     "05_measurement_questionnaire/exercises/02_exercises.md": {
       "previous": "05_measurement_questionnaire/exercises/01_exercises.md",
-      "next": "05_measurement_questionnaire/exercises/03_exercises.md",
-      "home": "05_measurement_questionnaire/README.md"
-    },
-    "05_measurement_questionnaire/exercises/03_exercises.md": {
-      "previous": "05_measurement_questionnaire/exercises/02_exercises.md",
       "next": "05_measurement_questionnaire/exercises/04_exercises.md",
       "home": "05_measurement_questionnaire/README.md"
     },
     "05_measurement_questionnaire/exercises/04_exercises.md": {
-      "previous": "05_measurement_questionnaire/exercises/03_exercises.md",
+      "previous": "05_measurement_questionnaire/exercises/02_exercises.md",
       "next": "solutions/05_measurement_questionnaire/README.md",
       "home": "05_measurement_questionnaire/README.md"
     },
@@ -824,16 +769,11 @@
     },
     "solutions/05_measurement_questionnaire/02_solutions.md": {
       "previous": "solutions/05_measurement_questionnaire/01_solutions.md",
-      "next": "solutions/05_measurement_questionnaire/03_solutions.md",
-      "home": "05_measurement_questionnaire/README.md"
-    },
-    "solutions/05_measurement_questionnaire/03_solutions.md": {
-      "previous": "solutions/05_measurement_questionnaire/02_solutions.md",
       "next": "solutions/05_measurement_questionnaire/04_solutions.md",
       "home": "05_measurement_questionnaire/README.md"
     },
     "solutions/05_measurement_questionnaire/04_solutions.md": {
-      "previous": "solutions/05_measurement_questionnaire/03_solutions.md",
+      "previous": "solutions/05_measurement_questionnaire/02_solutions.md",
       "next": "05_measurement_questionnaire/resources/glossary.md",
       "home": "05_measurement_questionnaire/README.md"
     },
@@ -874,31 +814,21 @@
     },
     "07_sample_size_power/lessons/04_survival_diagnostic.md": {
       "previous": "07_sample_size_power/lessons/03_group_comparisons.md",
-      "next": "07_sample_size_power/lessons/05_cluster_repeated.md",
-      "home": "07_sample_size_power/README.md"
-    },
-    "07_sample_size_power/lessons/05_cluster_repeated.md": {
-      "previous": "07_sample_size_power/lessons/04_survival_diagnostic.md",
       "next": "07_sample_size_power/lessons/06_prediction_psychometrics.md",
       "home": "07_sample_size_power/README.md"
     },
     "07_sample_size_power/lessons/06_prediction_psychometrics.md": {
-      "previous": "07_sample_size_power/lessons/05_cluster_repeated.md",
+      "previous": "07_sample_size_power/lessons/04_survival_diagnostic.md",
       "next": "07_sample_size_power/lessons/07_biological_pilot.md",
       "home": "07_sample_size_power/README.md"
     },
     "07_sample_size_power/lessons/07_biological_pilot.md": {
       "previous": "07_sample_size_power/lessons/06_prediction_psychometrics.md",
-      "next": "07_sample_size_power/lessons/08_reporting_audit.md",
-      "home": "07_sample_size_power/README.md"
-    },
-    "07_sample_size_power/lessons/08_reporting_audit.md": {
-      "previous": "07_sample_size_power/lessons/07_biological_pilot.md",
       "next": "07_sample_size_power/exercises/01_exercises.md",
       "home": "07_sample_size_power/README.md"
     },
     "07_sample_size_power/exercises/01_exercises.md": {
-      "previous": "07_sample_size_power/lessons/08_reporting_audit.md",
+      "previous": "07_sample_size_power/lessons/07_biological_pilot.md",
       "next": "07_sample_size_power/exercises/02_exercises.md",
       "home": "07_sample_size_power/README.md"
     },
@@ -914,31 +844,21 @@
     },
     "07_sample_size_power/exercises/04_exercises.md": {
       "previous": "07_sample_size_power/exercises/03_exercises.md",
-      "next": "07_sample_size_power/exercises/05_exercises.md",
-      "home": "07_sample_size_power/README.md"
-    },
-    "07_sample_size_power/exercises/05_exercises.md": {
-      "previous": "07_sample_size_power/exercises/04_exercises.md",
       "next": "07_sample_size_power/exercises/06_exercises.md",
       "home": "07_sample_size_power/README.md"
     },
     "07_sample_size_power/exercises/06_exercises.md": {
-      "previous": "07_sample_size_power/exercises/05_exercises.md",
+      "previous": "07_sample_size_power/exercises/04_exercises.md",
       "next": "07_sample_size_power/exercises/07_exercises.md",
       "home": "07_sample_size_power/README.md"
     },
     "07_sample_size_power/exercises/07_exercises.md": {
       "previous": "07_sample_size_power/exercises/06_exercises.md",
-      "next": "07_sample_size_power/exercises/08_exercises.md",
-      "home": "07_sample_size_power/README.md"
-    },
-    "07_sample_size_power/exercises/08_exercises.md": {
-      "previous": "07_sample_size_power/exercises/07_exercises.md",
       "next": "solutions/07_sample_size_power/README.md",
       "home": "07_sample_size_power/README.md"
     },
     "solutions/07_sample_size_power/README.md": {
-      "previous": "07_sample_size_power/exercises/08_exercises.md",
+      "previous": "07_sample_size_power/exercises/07_exercises.md",
       "next": "solutions/07_sample_size_power/01_solutions.md",
       "home": "07_sample_size_power/README.md"
     },
@@ -959,31 +879,21 @@
     },
     "solutions/07_sample_size_power/04_solutions.md": {
       "previous": "solutions/07_sample_size_power/03_solutions.md",
-      "next": "solutions/07_sample_size_power/05_solutions.md",
-      "home": "07_sample_size_power/README.md"
-    },
-    "solutions/07_sample_size_power/05_solutions.md": {
-      "previous": "solutions/07_sample_size_power/04_solutions.md",
       "next": "solutions/07_sample_size_power/06_solutions.md",
       "home": "07_sample_size_power/README.md"
     },
     "solutions/07_sample_size_power/06_solutions.md": {
-      "previous": "solutions/07_sample_size_power/05_solutions.md",
+      "previous": "solutions/07_sample_size_power/04_solutions.md",
       "next": "solutions/07_sample_size_power/07_solutions.md",
       "home": "07_sample_size_power/README.md"
     },
     "solutions/07_sample_size_power/07_solutions.md": {
       "previous": "solutions/07_sample_size_power/06_solutions.md",
-      "next": "solutions/07_sample_size_power/08_solutions.md",
-      "home": "07_sample_size_power/README.md"
-    },
-    "solutions/07_sample_size_power/08_solutions.md": {
-      "previous": "solutions/07_sample_size_power/07_solutions.md",
       "next": "07_sample_size_power/resources/README.md",
       "home": "07_sample_size_power/README.md"
     },
     "07_sample_size_power/resources/README.md": {
-      "previous": "solutions/07_sample_size_power/08_solutions.md",
+      "previous": "solutions/07_sample_size_power/07_solutions.md",
       "next": "07_sample_size_power/resources/glossary.md",
       "home": "07_sample_size_power/README.md"
     },

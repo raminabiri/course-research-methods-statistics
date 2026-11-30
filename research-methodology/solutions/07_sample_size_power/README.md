@@ -13,11 +13,18 @@
 7. [درس ۷: پژوهش زیستی و امکان‌سنجی](07_solutions.md)
 8. [درس ۸: گزارش حجم نمونه و بازبینی محاسبه](08_solutions.md)
 
+- [از پرسش تا محاسبه و گزارش حجم نمونه](01_solutions.md)
+- [برآورد میانگین و نسبت](02_solutions.md)
+- [مقایسهٔ گروه‌ها، دادهٔ زوجی و طرح‌های وابسته](03_solutions.md)
+- [پیامد زمان تا رویداد و تشخیص](04_solutions.md)
+- [پیش‌بینی و روان‌سنجی](06_solutions.md)
+- [پژوهش زیستی و امکان‌سنجی](07_solutions.md)
+
 <!-- COURSE_NAV_START -->
 
 ---
 
-[صفحهٔ پیشین: تمرین‌های درس ۸](../../07_sample_size_power/exercises/08_exercises.md) · [فهرست](../../07_sample_size_power/README.md) · [صفحهٔ پسین: پاسخ تشریحی درس ۱](01_solutions.md)
+[صفحهٔ پیشین: تمرین‌های پژوهش زیستی و امکان‌سنجی](../../07_sample_size_power/exercises/07_exercises.md) · [فهرست](../../07_sample_size_power/README.md) · [صفحهٔ پسین: پاسخ‌های از پرسش تا محاسبه و گزارش حجم نمونه](01_solutions.md)
 
 <!-- COURSE_NAV_END -->
 

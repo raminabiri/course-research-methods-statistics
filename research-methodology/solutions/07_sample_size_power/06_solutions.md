@@ -24,7 +24,7 @@
 
 ---
 
-[صفحهٔ پیشین: پاسخ تشریحی درس ۵](05_solutions.md) · [فهرست](../../07_sample_size_power/README.md) · [صفحهٔ پسین: پاسخ تشریحی درس ۷](07_solutions.md)
+[صفحهٔ پیشین: پاسخ‌های پیامد زمان تا رویداد و تشخیص](04_solutions.md) · [فهرست](../../07_sample_size_power/README.md) · [صفحهٔ پسین: پاسخ تشریحی درس ۷](07_solutions.md)
 
 <!-- COURSE_NAV_END -->
 

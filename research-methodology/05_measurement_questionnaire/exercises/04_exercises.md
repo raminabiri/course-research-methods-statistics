@@ -35,7 +35,7 @@
 
 ---
 
-[صفحهٔ پیشین: تمرین‌های درس ۳](03_exercises.md) · [فهرست](../README.md) · [صفحهٔ پسین: پاسخ‌های تشریحی](../../solutions/05_measurement_questionnaire/README.md)
+[صفحهٔ پیشین: تمرین‌های ساخت و سازگارکردن پرسش‌نامه، روایی و پایایی](02_exercises.md) · [فهرست](../README.md) · [صفحهٔ پسین: پاسخ‌های تشریحی](../../solutions/05_measurement_questionnaire/README.md)
 
 <!-- COURSE_NAV_END -->
 

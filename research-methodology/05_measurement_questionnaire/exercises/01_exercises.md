@@ -26,7 +26,7 @@
 
 ---
 
-[صفحهٔ پیشین: سنجش بالینی و آزمایشگاهی](../lessons/04_clinical_lab_measurement.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های درس ۲](02_exercises.md)
+[صفحهٔ پیشین: سنجش بالینی و آزمایشگاهی](../lessons/04_clinical_lab_measurement.md) · [فهرست](../README.md) · [صفحهٔ پسین: تمرین‌های ساخت و سازگارکردن پرسش‌نامه، روایی و پایایی](02_exercises.md)
 
 <!-- COURSE_NAV_END -->
 

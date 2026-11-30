@@ -139,7 +139,7 @@
 
 ---
 
-[صفحهٔ پیشین: فهرست ماژول](../README.md) · [فهرست](../README.md) · [صفحهٔ پسین: مخدوش‌گری و تغییر اثر](02_confounding_effect_modification.md)
+[صفحهٔ پیشین: فهرست ماژول](../README.md) · [فهرست](../README.md) · [صفحهٔ پسین: مخدوش‌گری، نمودار علّی و تغییر اثر](02_confounding_effect_modification.md)
 
 <!-- COURSE_NAV_END -->
 
