@@ -4,38 +4,31 @@
 
 دوره‌ای فارسی با لحن آکادمیک برای دانشجویان، پژوهشگران بالینی و زیستی و راهبران پژوهش. هر درس با سه سطح مقدماتی، متوسط و پیشرفته طراحی می‌شود؛ تمرین‌ها و پاسخ‌های تشریحی با شناسهٔ مشترک در پوشه‌های جدا قرار می‌گیرند.
 
-## از کجا آغاز کنیم؟
+## مسیر دوره
 
-- [نقشهٔ کامل دوره: ۱۶ ماژول و ۵۷ درس](curriculum/README.md)
-- [ماژول ۱: چهار درس و ۴۵ تمرین](01_foundations/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۱](solutions/01_foundations/README.md)
-- [ماژول ۲: جست‌وجو، مرور و ارزیابی شواهد](02_literature_review/README.md)
-- [ماژول ۳: طراحی مطالعه](03_study_designs/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۳](solutions/03_study_designs/README.md)
-- [ماژول ۴: سوگیری و علیت](04_bias_confounding_causality/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۴](solutions/04_bias_confounding_causality/README.md)
-- [ماژول ۵: اندازه‌گیری و ابزار گردآوری داده](05_measurement_questionnaire/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۵](solutions/05_measurement_questionnaire/README.md)
-- [ماژول نمونه‌گیری: هشت درس و ۷۲ تمرین](06_sampling/README.md)
-- [پاسخ‌های جداگانهٔ نمونه‌گیری](solutions/06_sampling/README.md)
-- [ماژول ۷: تعیین حجم نمونه و توجیه کفایت داده](07_sample_size_power/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۷](solutions/07_sample_size_power/README.md)
-- [ماژول ۸: مدیریت داده و برنامهٔ کوتاه تحلیل](08_data_management_analysis/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۸](solutions/08_data_management_analysis/README.md)
-- [ماژول ۹: اخلاق و درستکاری پژوهش](09_ethics_integrity/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۹](solutions/09_ethics_integrity/README.md)
-- [ماژول ۱۰: نوشتن پروپوزال و پروتکل](10_proposal_writing/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۱۰](solutions/10_proposal_writing/README.md)
-- [ماژول ۱۱: گزارش‌دهی و انتشار](11_reporting_publication/README.md)
-- [ماژول ۱۲: تأمین مالی پژوهش](12_research_grants/README.md)
-- [ماژول ۱۳: مدیریت پروژه و پژوهش](13_project_research_management/README.md)
-- [پاسخ‌های جداگانهٔ ماژول ۱۱](solutions/11_reporting_publication/README.md)
-- [نیازهای پروژه](PROJECT_REQUIREMENTS.md)
-- [شیوه‌نامهٔ نگارش](STYLE_GUIDE.md)
-- [دفتر منابع و فیلم‌ها](references/README.md)
-- [بستهٔ انتشار در GitHub و شرط منابع و یوتیوب](reports/github_delivery.md)
-- [گزارش ماژول ۱ و بررسی‌ها](reports/foundations_review.md)
-- [گزارش ماژول نمونه‌گیری](reports/sampling_review.md)
+برای آغاز، [نقشهٔ دوره](curriculum/README.md) یا درس نخست را باز کنید. در هر ماژول از لایهٔ مقدماتی شروع کنید و پس از حل نمونه، به سنجش فرض‌ها در لایهٔ پیشرفته برسید. «پاسخ‌ها» پس از حل تمرین خوانده شوند.
+
+| ماژول | موضوع | درس | تمرین | پاسخ‌ها |
+| --- | --- | ---: | ---: | --- |
+| ۱ | [مبانی شناخت و پرسش پژوهش](01_foundations/README.md) | ۴ | ۴۵ | [پاسخ‌ها](solutions/01_foundations/README.md) |
+| ۲ | [جست‌وجو، مرور و ارزیابی شواهد](02_literature_review/README.md) | ۴ | ۱۵ | [پاسخ‌ها](solutions/02_literature_review/README.md) |
+| ۳ | [طراحی مطالعه در پزشکی و زیست‌شناسی](03_study_designs/README.md) | ۷ | ۲۴ | [پاسخ‌ها](solutions/03_study_designs/README.md) |
+| ۴ | [خطا، سوگیری و علیت](04_bias_confounding_causality/README.md) | ۳ | ۱۲ | [پاسخ‌ها](solutions/04_bias_confounding_causality/README.md) |
+| ۵ | [اندازه‌گیری و ابزار گردآوری داده](05_measurement_questionnaire/README.md) | ۳ | ۱۲ | [پاسخ‌ها](solutions/05_measurement_questionnaire/README.md) |
+| ۶ | [نمونه‌گیری در علوم پزشکی و زیستی](06_sampling/README.md) | ۶ | ۷۲ | [پاسخ‌ها](solutions/06_sampling/README.md) |
+| ۷ | [تعیین حجم نمونه و توجیه کفایت داده](07_sample_size_power/README.md) | ۶ | ۲۴ | [پاسخ‌ها](solutions/07_sample_size_power/README.md) |
+| ۸ | [مدیریت داده و برنامهٔ کوتاه تحلیل](08_data_management_analysis/README.md) | ۳ | ۱۵ | [پاسخ‌ها](solutions/08_data_management_analysis/README.md) |
+| ۹ | [اخلاق و درستکاری پژوهش](09_ethics_integrity/README.md) | ۳ | ۱۲ | [پاسخ‌ها](solutions/09_ethics_integrity/README.md) |
+| ۱۰ | [نوشتن پروپوزال و پروتکل](10_proposal_writing/README.md) | ۲ | ۹ | [پاسخ‌ها](solutions/10_proposal_writing/README.md) |
+| ۱۱ | [گزارش‌دهی و انتشار](11_reporting_publication/README.md) | ۴ | ۲۱ | [پاسخ‌ها](solutions/11_reporting_publication/README.md) |
+| ۱۲ | [تأمین مالی پژوهش](12_research_grants/README.md) | ۲ | ۲۷ | [پاسخ‌ها](solutions/12_research_grants/README.md) |
+| ۱۳ | [مدیریت پروژه و پژوهش](13_project_research_management/README.md) | ۳ | ۵۴ | [پاسخ‌ها](solutions/13_project_research_management/README.md) |
+| ۱۴ | [تفکر نقادانه و فرهنگ کار پژوهشی](14_psychology_sociology_of_researchers/README.md) | ۲ | ۱۸ | [پاسخ‌ها](solutions/14_psychology_sociology_of_researchers/README.md) |
+| ۱۵ | [علم باز، داده و هوش مصنوعی](15_open_science_tools_ai/README.md) | ۳ | ۲۷ | [پاسخ‌ها](solutions/15_open_science_tools_ai/README.md) |
+| ۱۶ | [پروژهٔ پایانی](16_capstone_project/README.md) | ۲ | ۱۸ | [پاسخ‌ها](solutions/16_capstone_project/README.md) |
+
+
+[واژه‌نامهٔ نویسنده](glossary.md) · [شیوه‌نامهٔ نگارش](STYLE_GUIDE.md) · [دفتر منابع و فیلم‌ها](references/README.md) · [گزارش پیشرفت](PROGRESS.md)
 
 ## خواندن درس‌ها در نسخهٔ آموزشی
 
@@ -51,66 +44,12 @@
 
 برنامهٔ دسکتاپ، دکمهٔ نرم‌افزاری پرسش از ChatGPT و بسته‌های لینوکس و ویندوز هنوز ساخته نشده‌اند. نیازها شامل کار آفلاین هستهٔ آموزش و پیوند اینترنتی فیلم و ChatGPT با حساب و هزینهٔ خود کاربر است. در محتوای کنونی، متن آمادهٔ پرسش برای کپی فراهم شده است.
 
-## ساختار
+## ساختار فایل‌ها
 
-```text
-curriculum/                 نقشهٔ انسانی و فهرست ماشینی درس‌ها
-01_foundations/             چهار درس سه‌سطحی، تمرین و منابع مبانی
-02_literature_review/       چهار درس دربارهٔ جست‌وجو و ارزیابی شواهد
-03_study_designs/           هشت درس دربارهٔ طرح‌های پژوهش
-04_bias_confounding_causality/ چهار درس دربارهٔ سوگیری و استنباط علّی
-05_measurement_questionnaire/ چهار درس دربارهٔ سنجش و ابزار گردآوری
-06_sampling/
-  README.md                  ورودی ماژول نمونه‌گیری
-  lessons/                   هشت درس سه‌سطحی
-  exercises/                 تمرین‌های هر درس
-  resources/                 منابع، فیلم، قالب و فرهنگ داده
-  code/                      کد آموزشی و بررسی‌های R
-  manifest.json              شناسه و مسیر درس، تمرین و پاسخ
-07_sample_size_power/
-  lessons/                   هشت درس سه‌سطحی تعیین حجم نمونه
-  exercises/                 تمرین‌های سطح‌بندی‌شده
-  resources/                 منابع، واژه‌نامه و فیلم‌های آموزشی
-  code/                      نمونه‌های محاسبه در R و SPSS
-  manifest.json              شناسه و مسیر درس، تمرین و پاسخ
-08_data_management_analysis/
-  lessons/                   پنج درس مدیریت داده و برنامهٔ تحلیل
-  exercises/                 تمرین‌های سطح‌بندی‌شده
-  resources/                 منابع، واژه‌نامه و فیلم‌های آموزشی
-  data/                      دادهٔ ساختگی برای تمرین بازتولیدپذیر
-  code/                      نمونه‌های تحلیل در R و SPSS
-  manifest.json              شناسه و مسیر درس، تمرین و پاسخ
-09_ethics_integrity/
-  lessons/                   چهار درس اخلاق انسان، حیوان، درستکاری و نظارت
-  exercises/                 تمرین‌های سطح‌بندی‌شده
-  resources/                 منابع رسمی، واژه‌نامه و فیلم‌های آموزشی
-  manifest.json              شناسه و مسیر درس، تمرین و پاسخ
-solutions/01_foundations/    پاسخ‌های جداگانهٔ ماژول ۱
-solutions/03_study_designs/  پاسخ‌های جداگانهٔ ماژول ۳
-solutions/04_bias_confounding_causality/ پاسخ‌های جداگانهٔ ماژول ۴
-solutions/05_measurement_questionnaire/ پاسخ‌های جداگانهٔ ماژول ۵
-solutions/06_sampling/       پاسخ‌های جداگانهٔ ماژول ۶
-solutions/07_sample_size_power/ پاسخ‌های جداگانهٔ ماژول ۷
-solutions/08_data_management_analysis/ پاسخ‌های جداگانهٔ ماژول ۸
-solutions/09_ethics_integrity/ پاسخ‌های جداگانهٔ ماژول ۹
-10_proposal_writing/
-  lessons/                   سه درس بیان مسئله، روش، اجرا و پیوست‌ها
-  exercises/                 تمرین‌های سطح‌بندی‌شده
-  resources/                 منابع و قالب کار پروپوزال
-  manifest.json              شناسه و مسیر درس، تمرین و پاسخ
-solutions/10_proposal_writing/ پاسخ‌های جداگانهٔ ماژول ۱۰
-11_reporting_publication/
-  lessons/                   هفت درس دربارهٔ گزارش‌دهی، مقاله، داوری، ژورنال و سنجه‌ها
-  exercises/                 تمرین‌های سطح‌بندی‌شده
-  resources/                 منابع رسمی، واژه‌نامه و فیلم‌های آموزشی
-  code/                      نمونهٔ R و دادهٔ ساختگی برای آموزش گزارش نتیجه
-  manifest.json              شناسه و مسیر درس، تمرین و پاسخ
-solutions/11_reporting_publication/ پاسخ‌های جداگانهٔ ماژول ۱۱
-references/                  ورودی دفتر منابع دوره
-reports/                     گزارش بررسی و مرز کار انجام‌شده
-archive/                     نسخه‌های پیشین با برچسب بایگانی
-_tools/                      ابزارهای وارسی
-```
+- نقشه و شناسه‌های درس‌ها در `curriculum/`.
+- درس، تمرین، منابع و کد آموزشی در پوشهٔ هر ماژول.
+- پاسخ‌های تشریحی در `solutions/`.
+- گزارش‌ها و نسخه‌های پیشین در `reports/` و `archive/`.
 
 ## بررسی محتوای این مرحله
 
@@ -120,19 +59,14 @@ Rscript --vanilla 06_sampling/code/check_sampling.R
 Rscript --vanilla 06_sampling/code/sampling.R
 Rscript --vanilla 08_data_management_analysis/code/analysis.R
 Rscript --vanilla 11_reporting_publication/code/reporting.R
+python3 16_capstone_project/workshop/summarize.py
 ```
 
 بررسی نخست ساختار، پیوندهای درونی، شناسه‌ها و نثر تازه را وارسی می‌کند و فایل‌ها را تغییر نمی‌دهد. بررسی R به دادهٔ ساختگی همراه پروژه وابسته است و اینترنت یا نصب بسته نمی‌خواهد. SPSS در این محیط اجرا نشده است. گزارش، دامنهٔ واقعی بررسی منابع و فیلم‌ها را جدا نشان می‌دهد.
 
-## انتشار آینده
+## انتشار
 
 درس‌های آماده در [پوشهٔ روش پژوهش در GitHub](https://github.com/raminabiri/course-research-methods-statistics/tree/main/research-methodology) روی شاخهٔ main قرار گرفتند. مخزن عمومی است. ساخت نرم‌افزار و تعیین مجوز کد و محتوا هنوز در ادامهٔ پروژه قرار دارند.
-
-- [تفکر نقادانه و فرهنگ کار پژوهشی](14_psychology_sociology_of_researchers/README.md)
-
-- [علم باز، داده و هوش مصنوعی](15_open_science_tools_ai/README.md)
-
-- [پروژهٔ پایانی](16_capstone_project/README.md)
 
 <!-- COURSE_NAV_START -->
 
