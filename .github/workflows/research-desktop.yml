@@ -1,0 +1,87 @@
+name: Research Methodology desktop
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-desktop.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: research-desktop-release
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  bundle:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-22.04
+            platform: linux
+          - runner: windows-latest
+            platform: windows
+    runs-on: ${{ matrix.runner }}
+    defaults:
+      run:
+        working-directory: research-methodology/desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: research-methodology/desktop/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Linux packaging dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libxdo-dev
+      - name: Select stable Rust
+        run: rustup default stable
+      - run: npm ci
+      - run: npm run tauri build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-desktop-${{ matrix.platform }}
+          if-no-files-found: error
+          path: |
+            research-methodology/desktop/src-tauri/target/release/bundle/**/*.deb
+            research-methodology/desktop/src-tauri/target/release/bundle/**/*.AppImage
+            research-methodology/desktop/src-tauri/target/release/bundle/**/*-setup.exe
+
+  release:
+    needs: bundle
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: research-desktop-*
+          path: packages
+          merge-multiple: true
+      - name: Publish installers
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version="$(python3 -c 'import json; print(json.load(open("research-methodology/desktop/package.json"))["version"])')"
+          tag="research-desktop-v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists. Increase the app version to publish another release."
+            exit 0
+          fi
+          mapfile -d '' installers < <(find packages -type f \( -name '*.deb' -o -name '*.AppImage' -o -name '*-setup.exe' \) -print0)
+          test "${#installers[@]}" -eq 3
+          gh release create "$tag" --target "$GITHUB_SHA" --title "Research Methodology Desktop $version" \
+            --notes 'Offline Persian course for Linux and Windows. Setup and transfer: research-methodology/desktop/README.md.' \
+            "${installers[@]}"

@@ -9,6 +9,13 @@ Research design, evidence synthesis and population-health metrics.
 - [Research Methodology](research-methodology/)
 - [Systematic Review, Meta-Analysis, Umbrella Review & Burden of Disease](systematic-review-meta-analysis/)
 
+## Research Methodology desktop app
+
+- [Install or transfer the Persian offline app](research-methodology/desktop/README.md)
+- [Download the Linux and Windows installers when available](https://github.com/raminabiri/course-research-methods-statistics/releases)
+- [Download the lessons and educational datasets](research-methodology/README.md#دریافت-درسها-و-دادهها)
+- [English–Persian glossary](research-methodology/GLOSSARY_EN_FA.md)
+
 ## Related
 
 - Biostatistics: [course-biostatistics](https://github.com/raminabiri/course-biostatistics)
