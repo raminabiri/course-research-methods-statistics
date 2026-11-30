@@ -6,7 +6,7 @@
 
 ## دریافت نرم‌افزار دسکتاپ
 
-[انتشارهای نرم‌افزار](https://github.com/raminabiri/course-research-methods-statistics/releases) فایل‌های آمادهٔ نصب را، پس از ساخت هر نسخه، در بخش **Assets** نشان می‌دهد. برای ویندوز فایل `*-setup.exe` و برای لینوکس فایل `.deb` یا `.AppImage` همان انتشار را بردارید. [راهنمای نصب، آیکون، فونت و ساخت از منبع](desktop/README.md)
+[انتشارهای نرم‌افزار](https://github.com/raminabiri/course-research-methods-statistics/releases) فایل‌های آمادهٔ نصب را، پس از ساخت هر نسخه، در بخش **Assets** نشان می‌دهد. برای ویندوز فایل `*-setup.exe` و برای لینوکس فایل `.deb` یا `.AppImage` همان انتشار را بردارید. [راهنمای نصب، آیکون، فونت و ساخت از منبع](desktop/README.md) · [خروجی ساخت لینوکس و ویندوز در GitHub Actions](https://github.com/raminabiri/course-research-methods-statistics/actions/runs/46503910464#artifacts)
 
 برای انتقال نوشته‌ها و پیشرفت، از «نشان‌ها و یادداشت‌ها» فایل پشتیبان JSON بگیرید و روی کامپیوتر دوم آن را بازیابی کنید. فایل نصب محتوای آموزشی را همراه دارد.
 

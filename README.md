@@ -14,6 +14,7 @@ Research design, evidence synthesis and population-health metrics.
 - [Install or transfer the Persian offline app](research-methodology/desktop/README.md)
 - [Download the Linux and Windows installers when available](https://github.com/raminabiri/course-research-methods-statistics/releases)
 - [Download the lessons and educational datasets](research-methodology/README.md#دریافت-درسها-و-دادهها)
+- [Built installers in GitHub Actions](https://github.com/raminabiri/course-research-methods-statistics/actions/runs/46503910464#artifacts)
 - [English–Persian glossary](research-methodology/GLOSSARY_EN_FA.md)
 
 ## Related

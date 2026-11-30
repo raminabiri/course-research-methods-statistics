@@ -4,7 +4,7 @@
 
 ## دریافت و نصب
 
-از صفحهٔ [انتشارهای نرم‌افزار](https://github.com/raminabiri/course-research-methods-statistics/releases) نسخه‌ای را پیدا کنید که نامش با `research-desktop-v` آغاز می‌شود. فایل‌ها در بخش **Assets** همان انتشار قرار دارند. اگر هنوز بسته‌ای برای سیستم شما در دسترس نیست، راه ساخت در پایین آمده است.
+از صفحهٔ [انتشارهای نرم‌افزار](https://github.com/raminabiri/course-research-methods-statistics/releases) نسخه‌ای را پیدا کنید که نامش با `research-desktop-v` آغاز می‌شود. فایل‌ها در بخش **Assets** همان انتشار قرار دارند. اگر بسته در بخش Releases در دسترس نبود، پس از ورود به گیت‌هاب، [خروجی ساخت لینوکس](https://github.com/raminabiri/course-research-methods-statistics/actions/runs/46503910464/artifacts/15418273805) یا [خروجی ساخت ویندوز](https://github.com/raminabiri/course-research-methods-statistics/actions/runs/46503910464/artifacts/15418334177) را بگیرید. پس از بازکردن ZIP، فایل نصب نهایی را مطابق جدول انتخاب کنید.
 
 | سیستم | فایل | روش اجرا |
 | --- | --- | --- |
