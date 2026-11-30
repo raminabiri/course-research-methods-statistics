@@ -4,8 +4,13 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/research-desktop.yml'
+      - 'research-methodology/desktop/package.json'
   workflow_dispatch:
+    inputs:
+      artifact_run:
+        description: 'Optional previous run ID to publish without rebuilding'
+        required: false
+        type: string
 
 concurrency:
   group: research-desktop-release
@@ -16,6 +21,7 @@ permissions:
 
 jobs:
   bundle:
+    if: ${{ inputs.artifact_run == '' || !inputs.artifact_run }}
     strategy:
       fail-fast: false
       matrix:
@@ -58,20 +64,43 @@ jobs:
 
   release:
     needs: bundle
+    if: ${{ !cancelled() && (needs.bundle.result == 'success' || inputs.artifact_run != '') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     steps:
+      - name: Resolve the installer source commit
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_RUN: ${{ inputs.artifact_run }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          commit="$GITHUB_SHA"
+          if [ -n "$ARTIFACT_RUN" ]; then
+            [[ "$ARTIFACT_RUN" =~ ^[0-9]+$ ]]
+            commit=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$ARTIFACT_RUN" \
+              --jq 'select(.head_branch == "main" and .path == ".github/workflows/research-desktop.yml") | .head_sha')
+            [[ "$commit" =~ ^[a-f0-9]{40}$ ]]
+          fi
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.source.outputs.commit }}
       - uses: actions/download-artifact@v4
         with:
           pattern: research-desktop-*
           path: packages
           merge-multiple: true
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.artifact_run || github.run_id }}
       - name: Publish installers
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
+          RELEASE_COMMIT: ${{ steps.source.outputs.commit }}
         run: |
           set -euo pipefail
           version="$(python3 -c 'import json; print(json.load(open("research-methodology/desktop/package.json"))["version"])')"
@@ -80,8 +109,24 @@ jobs:
             echo "Release $tag already exists. Increase the app version to publish another release."
             exit 0
           fi
-          mapfile -d '' installers < <(find packages -type f \( -name '*.deb' -o -name '*.AppImage' -o -name '*-setup.exe' \) -print0)
-          test "${#installers[@]}" -eq 3
-          gh release create "$tag" --target "$GITHUB_SHA" --title "Research Methodology Desktop $version" \
+          python3 - <<'PYFILES'
+          import hashlib
+          from pathlib import Path
+          root = Path('packages')
+          selected = []
+          for pattern in ('Research Methodology_*.deb', 'Research Methodology_*.AppImage', 'Research Methodology_*-setup.exe'):
+              matches = sorted(p for p in root.rglob(pattern) if p.is_file())
+              print(pattern, [str(p) for p in matches])
+              if not matches:
+                  raise SystemExit(f'No installer for {pattern}')
+              depth = min(len(p.parts) for p in matches)
+              outer = [p for p in matches if len(p.parts) == depth]
+              if len({hashlib.file_digest(p.open('rb'), 'sha256').hexdigest() for p in outer}) != 1:
+                  raise SystemExit(f'Ambiguous installers for {pattern}')
+              selected.append(outer[0])
+          Path('installers.txt').write_text('\n'.join(map(str, selected)) + '\n')
+          PYFILES
+          mapfile -t installers < installers.txt
+          gh release create "$tag" --target "$RELEASE_COMMIT" --title "Research Methodology Desktop $version" \
             --notes 'Offline Persian course for Linux and Windows. Setup and transfer: research-methodology/desktop/README.md.' \
             "${installers[@]}"
