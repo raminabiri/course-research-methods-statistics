@@ -185,7 +185,7 @@
     },
     {
       "id": "M01-L04",
-      "title": "از ایده تا پرسش و فرضیه",
+      "title": "از پرسش پژوهش تا تعریف متغیر و چارچوب مفهومی",
       "path": "01_foundations/lessons/04_question_hypothesis.md",
       "exercises_path": "01_foundations/exercises/04_exercises.md",
       "solutions_path": "solutions/01_foundations/04_solutions.md",
@@ -193,12 +193,21 @@
         "M01-L04-B01",
         "M01-L04-B02",
         "M01-L04-B03",
+        "M01-L04-B04",
+        "M01-L04-B05",
+        "M01-L04-B06",
         "M01-L04-I01",
         "M01-L04-I02",
         "M01-L04-I03",
+        "M01-L04-I04",
+        "M01-L04-I05",
+        "M01-L04-I06",
         "M01-L04-A01",
         "M01-L04-A02",
-        "M01-L04-A03"
+        "M01-L04-A03",
+        "M01-L04-A04",
+        "M01-L04-A05",
+        "M01-L04-A06"
       ],
       "levels": [
         "beginner",
@@ -210,61 +219,7 @@
         "RQ-M",
         "COL-RQ",
         "HARK",
-        "ICH"
-      ],
-      "videos": [
-        "YT_QUESTION",
-        "YT_FINER"
-      ],
-      "status": "written_for_review",
-      "human_scientific_review": "pending",
-      "supplementary_video_ids": [
-        "V6",
-        "V7"
-      ],
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "teaching_revision": "2026-11-27",
-      "pedagogy": {
-        "plain_language_before_technical_term": true,
-        "worked_walkthrough": true,
-        "formative_feedback": true,
-        "reading_route": true
-      },
-      "navigation": {
-        "previous": "01_foundations/lessons/03_paradigms_approaches.md",
-        "next": "01_foundations/lessons/05_variables_frameworks.md"
-      }
-    },
-    {
-      "id": "M01-L05",
-      "title": "متغیر، سازه و چارچوب مفهومی",
-      "path": "01_foundations/lessons/05_variables_frameworks.md",
-      "exercises_path": "01_foundations/exercises/05_exercises.md",
-      "solutions_path": "solutions/01_foundations/05_solutions.md",
-      "exercise_ids": [
-        "M01-L05-B01",
-        "M01-L05-B02",
-        "M01-L05-B03",
-        "M01-L05-I01",
-        "M01-L05-I02",
-        "M01-L05-I03",
-        "M01-L05-A01",
-        "M01-L05-A02",
-        "M01-L05-A03"
-      ],
-      "levels": [
-        "beginner",
-        "intermediate",
-        "advanced"
-      ],
-      "references": [
+        "ICH",
         "MEASURE",
         "FRAME",
         "EDA-U",
@@ -272,12 +227,16 @@
         "CAUSAL"
       ],
       "videos": [
+        "YT_QUESTION",
+        "YT_FINER",
         "YT_FRAMEWORK",
         "YT_UNIT"
       ],
       "status": "written_for_review",
       "human_scientific_review": "pending",
       "supplementary_video_ids": [
+        "V6",
+        "V7",
         "V8",
         "V9"
       ],
@@ -289,7 +248,7 @@
           "en"
         ]
       },
-      "teaching_revision": "2026-11-27",
+      "teaching_revision": "2026-11-30",
       "pedagogy": {
         "plain_language_before_technical_term": true,
         "worked_walkthrough": true,
@@ -297,9 +256,12 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "01_foundations/lessons/04_question_hypothesis.md",
+        "previous": "01_foundations/lessons/03_paradigms_approaches.md",
         "next": "01_foundations/exercises/01_exercises.md"
-      }
+      },
+      "merged_from": [
+        "M01-L05"
+      ]
     }
   ]
 }

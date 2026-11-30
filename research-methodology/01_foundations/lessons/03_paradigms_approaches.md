@@ -212,7 +212,7 @@
 
 ---
 
-[صفحهٔ پیشین: فلسفهٔ علم و منطق پژوهش](02_philosophy_reasoning.md) · [فهرست](../README.md) · [صفحهٔ پسین: از ایده تا پرسش و فرضیه](04_question_hypothesis.md)
+[صفحهٔ پیشین: فلسفهٔ علم و منطق پژوهش](02_philosophy_reasoning.md) · [فهرست](../README.md) · [صفحهٔ پسین: از پرسش پژوهش تا تعریف متغیر و چارچوب مفهومی](04_question_hypothesis.md)
 
 <!-- COURSE_NAV_END -->
 

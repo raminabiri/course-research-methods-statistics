@@ -145,28 +145,37 @@
       "id": "M01-L04",
       "module": "M01",
       "module_title": "مبانی شناخت و پرسش پژوهش",
-      "title": "از ایده تا پرسش و فرضیه",
+      "title": "از پرسش پژوهش تا تعریف متغیر و چارچوب مفهومی",
       "prerequisites": [],
       "levels": {
-        "beginner": "صورت‌بندی پرسش روشن",
-        "intermediate": "چارچوب‌های پرسش و امکان‌سنجی",
-        "advanced": "شکاف دانشی و اهمیت تصمیم‌گیری"
+        "beginner": "مسئله، پرسش، سازه و متغیر",
+        "intermediate": "هدف، تعریف عملیاتی، سنجه و جدول داده",
+        "advanced": "برآورد هدف، نقش متغیرها و مرز استنباط"
       },
       "exercise_ids": {
         "beginner": [
           "M01-L04-B01",
           "M01-L04-B02",
-          "M01-L04-B03"
+          "M01-L04-B03",
+          "M01-L04-B04",
+          "M01-L04-B05",
+          "M01-L04-B06"
         ],
         "intermediate": [
           "M01-L04-I01",
           "M01-L04-I02",
-          "M01-L04-I03"
+          "M01-L04-I03",
+          "M01-L04-I04",
+          "M01-L04-I05",
+          "M01-L04-I06"
         ],
         "advanced": [
           "M01-L04-A01",
           "M01-L04-A02",
-          "M01-L04-A03"
+          "M01-L04-A03",
+          "M01-L04-A04",
+          "M01-L04-A05",
+          "M01-L04-A06"
         ]
       },
       "status": "written_for_review",
@@ -184,77 +193,37 @@
           "en"
         ]
       },
-      "teaching_revision": "2026-11-15",
-      "navigation_required": true
-    },
-    {
-      "id": "M01-L05",
-      "module": "M01",
-      "module_title": "مبانی شناخت و پرسش پژوهش",
-      "title": "متغیر، سازه و چارچوب مفهومی",
-      "prerequisites": [],
-      "levels": {
-        "beginner": "گونه‌های متغیر",
-        "intermediate": "تعریف عملیاتی و مدل مفهومی",
-        "advanced": "پیوند سازه، سنجش و استنباط"
-      },
-      "exercise_ids": {
-        "beginner": [
-          "M01-L05-B01",
-          "M01-L05-B02",
-          "M01-L05-B03"
-        ],
-        "intermediate": [
-          "M01-L05-I01",
-          "M01-L05-I02",
-          "M01-L05-I03"
-        ],
-        "advanced": [
-          "M01-L05-A01",
-          "M01-L05-A02",
-          "M01-L05-A03"
-        ]
-      },
-      "status": "written_for_review",
-      "existing_content": "rewritten",
-      "source_review": "documented_partial_verification",
-      "path": "01_foundations/lessons/05_variables_frameworks.md",
-      "exercises_path": "01_foundations/exercises/05_exercises.md",
-      "solutions_path": "solutions/01_foundations/05_solutions.md",
-      "human_scientific_review": "pending",
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "teaching_revision": "2026-11-15",
-      "navigation_required": true
+      "teaching_revision": "2026-11-30",
+      "navigation_required": true,
+      "merged_from": [
+        "M01-L05"
+      ]
     },
     {
       "id": "M02-L01",
       "module": "M02",
       "module_title": "جست‌وجو، مرور و ارزیابی شواهد",
-      "title": "جست‌وجوی ساختاریافته",
+      "title": "از راهبرد جست‌وجو تا غربالگری و ثبت تصمیم",
       "prerequisites": [
         "M01"
       ],
       "levels": {
-        "beginner": "کلیدواژه و سرعنوان",
-        "intermediate": "ساخت و ثبت راهبرد جست‌وجو",
-        "advanced": "بازبینی راهبرد و جست‌وجوی بازتولیدپذیر"
+        "beginner": "پرسش، مفهوم جست‌وجو و شناسهٔ رکورد",
+        "intermediate": "راهبرد قابل تکرار، رفع تکرار و دو مرحلهٔ غربالگری",
+        "advanced": "رد تصمیم، چند گزارش یک مطالعه و بررسی شواهد ازدست‌رفته"
       },
       "exercise_ids": {
         "beginner": [
-          "M02-L01-B01"
+          "M02-L01-B01",
+          "M02-L01-B02"
         ],
         "intermediate": [
-          "M02-L01-I01"
+          "M02-L01-I01",
+          "M02-L01-I02"
         ],
         "advanced": [
-          "M02-L01-A01"
+          "M02-L01-A01",
+          "M02-L01-A02"
         ]
       },
       "status": "written_for_review",
@@ -270,46 +239,11 @@
       },
       "path": "02_literature_review/lessons/01_search_strategy.md",
       "exercises_path": "02_literature_review/exercises/01_exercises.md",
-      "solutions_path": "solutions/02_literature_review/01_solutions.md"
-    },
-    {
-      "id": "M02-L02",
-      "module": "M02",
-      "module_title": "جست‌وجو، مرور و ارزیابی شواهد",
-      "title": "مدیریت منابع و غربالگری",
-      "prerequisites": [
-        "M01"
+      "solutions_path": "solutions/02_literature_review/01_solutions.md",
+      "merged_from": [
+        "M02-L02"
       ],
-      "levels": {
-        "beginner": "ثبت منبع و شناسه",
-        "intermediate": "غربالگری و رفع رکورد تکراری",
-        "advanced": "کار دو ارزیاب و ثبت تصمیم‌ها"
-      },
-      "exercise_ids": {
-        "beginner": [
-          "M02-L02-B01"
-        ],
-        "intermediate": [
-          "M02-L02-I01"
-        ],
-        "advanced": [
-          "M02-L02-A01"
-        ]
-      },
-      "status": "written_for_review",
-      "existing_content": "previous draft superseded by current self-study lesson",
-      "source_review": "pending_human_scientific_review",
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "path": "02_literature_review/lessons/02_screening.md",
-      "exercises_path": "02_literature_review/exercises/02_exercises.md",
-      "solutions_path": "solutions/02_literature_review/02_solutions.md"
+      "teaching_revision": "2026-11-30"
     },
     {
       "id": "M02-L03",
@@ -432,24 +366,27 @@
       "id": "M03-L01",
       "module": "M03",
       "module_title": "طراحی مطالعه در پزشکی و زیست‌شناسی",
-      "title": "مطالعات توصیفی و مقطعی",
+      "title": "طرح‌های مشاهده‌ای: مقطعی، هم‌گروهی و موردـشاهدی",
       "prerequisites": [
         "M01"
       ],
       "levels": {
-        "beginner": "جمعیت، زمان و پیامد",
-        "intermediate": "طراحی پیمایش و محدودیت زمانی",
-        "advanced": "نقد تعمیم و سوگیری انتخاب"
+        "beginner": "پرسش توصیفی، ترتیب زمان و گزینش افراد",
+        "intermediate": "مخرج شیوع و خطر، نمونه‌گیری شاهد و سنجهٔ مقایسه",
+        "advanced": "جامعهٔ سرچشمه، طرح تودرتو و مرز استنباط"
       },
       "exercise_ids": {
         "beginner": [
-          "M03-L01-B01"
+          "M03-L01-B01",
+          "M03-L01-B02"
         ],
         "intermediate": [
-          "M03-L01-I01"
+          "M03-L01-I01",
+          "M03-L01-I02"
         ],
         "advanced": [
-          "M03-L01-A01"
+          "M03-L01-A01",
+          "M03-L01-A02"
         ]
       },
       "status": "written_for_review",
@@ -465,46 +402,11 @@
       },
       "path": "03_study_designs/lessons/01_descriptive_cross_sectional.md",
       "exercises_path": "03_study_designs/exercises/01_exercises.md",
-      "solutions_path": "solutions/03_study_designs/01_solutions.md"
-    },
-    {
-      "id": "M03-L02",
-      "module": "M03",
-      "module_title": "طراحی مطالعه در پزشکی و زیست‌شناسی",
-      "title": "هم‌گروهی و موردـشاهدی",
-      "prerequisites": [
-        "M01"
+      "solutions_path": "solutions/03_study_designs/01_solutions.md",
+      "merged_from": [
+        "M03-L02"
       ],
-      "levels": {
-        "beginner": "تمایز مسیر انتخاب",
-        "intermediate": "انتخاب گروه مقایسه و زمان آغاز",
-        "advanced": "طرح تودرتو و موردـهم‌گروهی"
-      },
-      "exercise_ids": {
-        "beginner": [
-          "M03-L02-B01"
-        ],
-        "intermediate": [
-          "M03-L02-I01"
-        ],
-        "advanced": [
-          "M03-L02-A01"
-        ]
-      },
-      "status": "written_for_review",
-      "existing_content": "previous outline archived; current self-study lesson replaces it",
-      "source_review": "pending_human_scientific_review",
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "path": "03_study_designs/lessons/02_cohort_case_control.md",
-      "exercises_path": "03_study_designs/exercises/02_exercises.md",
-      "solutions_path": "solutions/03_study_designs/02_solutions.md"
+      "teaching_revision": "2026-11-30"
     },
     {
       "id": "M03-L03",

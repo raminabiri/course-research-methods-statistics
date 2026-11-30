@@ -5,14 +5,17 @@
   "lessons": [
     {
       "id": "M03-L01",
-      "title": "مطالعات توصیفی و مقطعی",
+      "title": "طرح‌های مشاهده‌ای: مقطعی، هم‌گروهی و موردـشاهدی",
       "path": "03_study_designs/lessons/01_descriptive_cross_sectional.md",
       "exercises_path": "03_study_designs/exercises/01_exercises.md",
       "solutions_path": "solutions/03_study_designs/01_solutions.md",
       "exercise_ids": [
         "M03-L01-B01",
+        "M03-L01-B02",
         "M03-L01-I01",
-        "M03-L01-A01"
+        "M03-L01-I02",
+        "M03-L01-A01",
+        "M03-L01-A02"
       ],
       "levels": [
         "beginner",
@@ -22,59 +25,14 @@
       "references": [
         "STROBE",
         "WHO_STEPS",
-        "NHANES"
-      ],
-      "videos": [
-        "YT_RANDOM",
-        "YT_COMPLEX"
-      ],
-      "status": "written_for_review",
-      "human_scientific_review": "pending",
-      "supplementary_video_ids": [],
-      "resource_requirements": {
-        "min_references": 3,
-        "min_direct_youtube_videos": 2,
-        "allowed_languages": [
-          "fa",
-          "en"
-        ]
-      },
-      "teaching_revision": "2026-11-27",
-      "pedagogy": {
-        "plain_language_before_technical_term": true,
-        "worked_walkthrough": true,
-        "formative_feedback": true,
-        "reading_route": true
-      },
-      "navigation": {
-        "previous": "03_study_designs/README.md",
-        "next": "03_study_designs/lessons/02_cohort_case_control.md"
-      }
-    },
-    {
-      "id": "M03-L02",
-      "title": "هم‌گروهی و موردـشاهدی",
-      "path": "03_study_designs/lessons/02_cohort_case_control.md",
-      "exercises_path": "03_study_designs/exercises/02_exercises.md",
-      "solutions_path": "solutions/03_study_designs/02_solutions.md",
-      "exercise_ids": [
-        "M03-L02-B01",
-        "M03-L02-I01",
-        "M03-L02-A01"
-      ],
-      "levels": [
-        "beginner",
-        "intermediate",
-        "advanced"
-      ],
-      "references": [
+        "NHANES",
         "COHORT_GRIMES",
         "CASE_CONTROL_GRIMES",
-        "STROBE",
         "HERNAN"
       ],
       "videos": [
         "YT_RANDOM",
+        "YT_COMPLEX",
         "YT_EXPERIMENT"
       ],
       "status": "written_for_review",
@@ -88,7 +46,7 @@
           "en"
         ]
       },
-      "teaching_revision": "2026-11-27",
+      "teaching_revision": "2026-11-30",
       "pedagogy": {
         "plain_language_before_technical_term": true,
         "worked_walkthrough": true,
@@ -96,9 +54,12 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "03_study_designs/lessons/01_descriptive_cross_sectional.md",
+        "previous": "03_study_designs/README.md",
         "next": "03_study_designs/lessons/03_clinical_trials.md"
-      }
+      },
+      "merged_from": [
+        "M03-L02"
+      ]
     },
     {
       "id": "M03-L03",
@@ -144,7 +105,7 @@
         "reading_route": true
       },
       "navigation": {
-        "previous": "03_study_designs/lessons/02_cohort_case_control.md",
+        "previous": "03_study_designs/lessons/01_descriptive_cross_sectional.md",
         "next": "03_study_designs/lessons/04_laboratory_animal.md"
       }
     },

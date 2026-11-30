@@ -29,16 +29,11 @@
     },
     "01_foundations/lessons/04_question_hypothesis.md": {
       "previous": "01_foundations/lessons/03_paradigms_approaches.md",
-      "next": "01_foundations/lessons/05_variables_frameworks.md",
-      "home": "01_foundations/README.md"
-    },
-    "01_foundations/lessons/05_variables_frameworks.md": {
-      "previous": "01_foundations/lessons/04_question_hypothesis.md",
       "next": "01_foundations/exercises/01_exercises.md",
       "home": "01_foundations/README.md"
     },
     "01_foundations/exercises/01_exercises.md": {
-      "previous": "01_foundations/lessons/05_variables_frameworks.md",
+      "previous": "01_foundations/lessons/04_question_hypothesis.md",
       "next": "01_foundations/exercises/02_exercises.md",
       "home": "01_foundations/README.md"
     },
@@ -54,16 +49,11 @@
     },
     "01_foundations/exercises/04_exercises.md": {
       "previous": "01_foundations/exercises/03_exercises.md",
-      "next": "01_foundations/exercises/05_exercises.md",
-      "home": "01_foundations/README.md"
-    },
-    "01_foundations/exercises/05_exercises.md": {
-      "previous": "01_foundations/exercises/04_exercises.md",
       "next": "solutions/01_foundations/README.md",
       "home": "01_foundations/README.md"
     },
     "solutions/01_foundations/README.md": {
-      "previous": "01_foundations/exercises/05_exercises.md",
+      "previous": "01_foundations/exercises/04_exercises.md",
       "next": "solutions/01_foundations/01_solutions.md",
       "home": "01_foundations/README.md"
     },
@@ -84,16 +74,11 @@
     },
     "solutions/01_foundations/04_solutions.md": {
       "previous": "solutions/01_foundations/03_solutions.md",
-      "next": "solutions/01_foundations/05_solutions.md",
-      "home": "01_foundations/README.md"
-    },
-    "solutions/01_foundations/05_solutions.md": {
-      "previous": "solutions/01_foundations/04_solutions.md",
       "next": "01_foundations/resources/claim_audit.md",
       "home": "01_foundations/README.md"
     },
     "01_foundations/resources/claim_audit.md": {
-      "previous": "solutions/01_foundations/05_solutions.md",
+      "previous": "solutions/01_foundations/04_solutions.md",
       "next": "01_foundations/resources/question_workbook.md",
       "home": "01_foundations/README.md"
     },
@@ -154,7 +139,7 @@
     },
     "01_foundations/06_lesson_variables_and_frameworks.md": {
       "previous": "01_foundations/README.md",
-      "next": "01_foundations/lessons/05_variables_frameworks.md",
+      "next": "01_foundations/exercises/01_exercises.md",
       "home": "01_foundations/README.md"
     },
     "01_foundations/07_exercises.md": {
@@ -354,16 +339,11 @@
     },
     "02_literature_review/lessons/01_search_strategy.md": {
       "previous": "02_literature_review/README.md",
-      "next": "02_literature_review/lessons/02_screening.md",
-      "home": "02_literature_review/README.md"
-    },
-    "02_literature_review/lessons/02_screening.md": {
-      "previous": "02_literature_review/lessons/01_search_strategy.md",
       "next": "02_literature_review/lessons/03_review_types.md",
       "home": "02_literature_review/README.md"
     },
     "02_literature_review/lessons/03_review_types.md": {
-      "previous": "02_literature_review/lessons/02_screening.md",
+      "previous": "02_literature_review/lessons/01_search_strategy.md",
       "next": "02_literature_review/lessons/04_critical_appraisal.md",
       "home": "02_literature_review/README.md"
     },
@@ -379,16 +359,11 @@
     },
     "02_literature_review/exercises/01_exercises.md": {
       "previous": "02_literature_review/lessons/05_synthesis_meta_analysis.md",
-      "next": "02_literature_review/exercises/02_exercises.md",
-      "home": "02_literature_review/README.md"
-    },
-    "02_literature_review/exercises/02_exercises.md": {
-      "previous": "02_literature_review/exercises/01_exercises.md",
       "next": "02_literature_review/exercises/03_exercises.md",
       "home": "02_literature_review/README.md"
     },
     "02_literature_review/exercises/03_exercises.md": {
-      "previous": "02_literature_review/exercises/02_exercises.md",
+      "previous": "02_literature_review/exercises/01_exercises.md",
       "next": "02_literature_review/exercises/04_exercises.md",
       "home": "02_literature_review/README.md"
     },
@@ -409,16 +384,11 @@
     },
     "solutions/02_literature_review/01_solutions.md": {
       "previous": "solutions/02_literature_review/README.md",
-      "next": "solutions/02_literature_review/02_solutions.md",
-      "home": "02_literature_review/README.md"
-    },
-    "solutions/02_literature_review/02_solutions.md": {
-      "previous": "solutions/02_literature_review/01_solutions.md",
       "next": "solutions/02_literature_review/03_solutions.md",
       "home": "02_literature_review/README.md"
     },
     "solutions/02_literature_review/03_solutions.md": {
-      "previous": "solutions/02_literature_review/02_solutions.md",
+      "previous": "solutions/02_literature_review/01_solutions.md",
       "next": "solutions/02_literature_review/04_solutions.md",
       "home": "02_literature_review/README.md"
     },
@@ -484,16 +454,11 @@
     },
     "03_study_designs/lessons/01_descriptive_cross_sectional.md": {
       "previous": "03_study_designs/README.md",
-      "next": "03_study_designs/lessons/02_cohort_case_control.md",
-      "home": "03_study_designs/README.md"
-    },
-    "03_study_designs/lessons/02_cohort_case_control.md": {
-      "previous": "03_study_designs/lessons/01_descriptive_cross_sectional.md",
       "next": "03_study_designs/lessons/03_clinical_trials.md",
       "home": "03_study_designs/README.md"
     },
     "03_study_designs/lessons/03_clinical_trials.md": {
-      "previous": "03_study_designs/lessons/02_cohort_case_control.md",
+      "previous": "03_study_designs/lessons/01_descriptive_cross_sectional.md",
       "next": "03_study_designs/lessons/04_laboratory_animal.md",
       "home": "03_study_designs/README.md"
     },
@@ -524,16 +489,11 @@
     },
     "03_study_designs/exercises/01_exercises.md": {
       "previous": "03_study_designs/lessons/08_implementation.md",
-      "next": "03_study_designs/exercises/02_exercises.md",
-      "home": "03_study_designs/README.md"
-    },
-    "03_study_designs/exercises/02_exercises.md": {
-      "previous": "03_study_designs/exercises/01_exercises.md",
       "next": "03_study_designs/exercises/03_exercises.md",
       "home": "03_study_designs/README.md"
     },
     "03_study_designs/exercises/03_exercises.md": {
-      "previous": "03_study_designs/exercises/02_exercises.md",
+      "previous": "03_study_designs/exercises/01_exercises.md",
       "next": "03_study_designs/exercises/04_exercises.md",
       "home": "03_study_designs/README.md"
     },
@@ -569,16 +529,11 @@
     },
     "solutions/03_study_designs/01_solutions.md": {
       "previous": "solutions/03_study_designs/README.md",
-      "next": "solutions/03_study_designs/02_solutions.md",
-      "home": "03_study_designs/README.md"
-    },
-    "solutions/03_study_designs/02_solutions.md": {
-      "previous": "solutions/03_study_designs/01_solutions.md",
       "next": "solutions/03_study_designs/03_solutions.md",
       "home": "03_study_designs/README.md"
     },
     "solutions/03_study_designs/03_solutions.md": {
-      "previous": "solutions/03_study_designs/02_solutions.md",
+      "previous": "solutions/03_study_designs/01_solutions.md",
       "next": "solutions/03_study_designs/04_solutions.md",
       "home": "03_study_designs/README.md"
     },

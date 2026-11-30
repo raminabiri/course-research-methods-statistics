@@ -14,8 +14,7 @@
 
 | شناسه | درس | تمرین | پاسخ |
 |---|---|---|---|
-| M02-L01 | [جست‌وجوی ساختاریافته برای پاسخ‌گویی به پرسش پژوهش](lessons/01_search_strategy.md) | [تمرین](exercises/01_exercises.md) | [پاسخ تشریحی](../solutions/02_literature_review/01_solutions.md) |
-| M02-L02 | [مدیریت رکوردها و غربالگری شفاف](lessons/02_screening.md) | [تمرین](exercises/02_exercises.md) | [پاسخ تشریحی](../solutions/02_literature_review/02_solutions.md) |
+| M02-L01 | [از راهبرد جست‌وجو تا غربالگری و ثبت تصمیم](lessons/01_search_strategy.md) | پرسش، مفهوم جست‌وجو و شناسهٔ رکورد، راهبرد قابل تکرار، رفع تکرار و دو مرحلهٔ غربالگری، رد تصمیم، چند گزارش یک مطالعه و بررسی شواهد ازدست‌رفته |
 | M02-L03 | [گونه‌های مرور شواهد و انتخاب روش مناسب](lessons/03_review_types.md) | [تمرین](exercises/03_exercises.md) | [پاسخ تشریحی](../solutions/02_literature_review/03_solutions.md) |
 | M02-L04 | [ارزیابی نقادانه، خطر سوگیری و قطعیت شواهد](lessons/04_critical_appraisal.md) | [تمرین](exercises/04_exercises.md) | [پاسخ تشریحی](../solutions/02_literature_review/04_solutions.md) |
 | M02-L05 | [تلفیق شواهد و خواندن فراتحلیل](lessons/05_synthesis_meta_analysis.md) | [تمرین](exercises/05_exercises.md) | [پاسخ تشریحی](../solutions/02_literature_review/05_solutions.md) |
@@ -44,7 +43,7 @@
 
 ---
 
-[صفحهٔ پیشین: نقشهٔ جامع دوره](../curriculum/README.md) · [فهرست](README.md) · [صفحهٔ پسین: جست‌وجوی ساختاریافته برای پاسخ‌گویی به پرسش پژوهش](lessons/01_search_strategy.md)
+[صفحهٔ پیشین: نقشهٔ جامع دوره](../curriculum/README.md) · [فهرست](README.md) · [صفحهٔ پسین: از راهبرد جست‌وجو تا غربالگری و ثبت تصمیم](lessons/01_search_strategy.md)
 
 <!-- COURSE_NAV_END -->
 
