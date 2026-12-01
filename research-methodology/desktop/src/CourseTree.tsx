@@ -53,19 +53,37 @@ type Props = {
   downloadFile: (path: string) => void;
 };
 
-function Branch({ label, open, onToggle, active, children }: {
-  label: string; open: boolean; onToggle: () => void; active?: boolean; children: ReactNode;
+type BranchOptions = {
+  onSelect?: () => void;
+  role?: 'module' | 'lesson';
+  active?: boolean;
+  current?: boolean;
+  complete?: boolean;
+};
+
+function Branch({ label, open, onToggle, options, children }: {
+  label: string; open: boolean; onToggle: () => void; options?: BranchOptions; children: ReactNode;
 }) {
+  const arrow = <span className="tree-chevron" aria-hidden="true">‹</span>;
   return <li className="tree-branch">
-    <button className={'tree-toggle' + (active ? ' tree-ancestor' : '')} aria-expanded={open} onClick={onToggle}>
-      <span className="tree-chevron" aria-hidden="true">‹</span><span>{label}</span>
-    </button>
+    {options?.onSelect
+      ? <div className="tree-row" data-current-branch={options.active ? options.role : undefined}>
+          <button type="button" className="tree-label" onClick={options.onSelect}
+            aria-current={options.current ? 'page' : undefined}>
+            <span>{label}</span>
+            {options.complete && <span className="tree-check" aria-label="خوانده شده">✓</span>}
+          </button>
+          <button type="button" className="tree-disclosure" aria-expanded={open} onClick={onToggle}
+            aria-label={(open ? 'بستن شاخهٔ ' : 'باز کردن شاخهٔ ') + label}>{arrow}</button>
+        </div>
+      : <button type="button" className={'tree-toggle' + (options?.active ? ' tree-ancestor' : '')}
+          aria-expanded={open} onClick={onToggle}>{arrow}<span>{label}</span></button>}
     {open && <ul className="tree-children">{children}</ul>}
   </li>;
 }
 
 export default function CourseTree(props: Props) {
-  const [shown, setShown] = useState(false);
+  const [shown, setShown] = useState(() => !window.matchMedia('(max-width: 650px)').matches);
   const [expanded, setExpanded] = useState<string[]>([]);
   const container = useRef<HTMLElement>(null);
   const lesson = props.practiceLesson ?? byRelatedPath.get(props.activePath);
@@ -97,18 +115,27 @@ export default function CourseTree(props: Props) {
   }, [activeModule, lesson, group, props.activePath]);
 
   useEffect(() => {
-    if (!shown || !position) return;
-    const current = container.current?.querySelector('[aria-current="location"]');
-    if (!current) return;
+    if (!shown) return;
     const panel = container.current?.querySelector('.tree-scroll');
-    if (!panel) return;
-    const outer = panel.getBoundingClientRect();
-    const inner = current.getBoundingClientRect();
-    if (inner.top < outer.top || inner.bottom > outer.bottom) panel.scrollTop += inner.top - outer.top - 18;
-  }, [position, expanded, shown]);
+    const moduleRow = panel?.querySelector('[data-current-branch="module"]');
+    const lessonRow = panel?.querySelector('[data-current-branch="lesson"]');
+    const first = moduleRow ?? lessonRow;
+    if (!panel || !first) return;
+    const bounds = panel.getBoundingClientRect();
+    const start = first.getBoundingClientRect().top;
+    const end = (lessonRow ?? first).getBoundingClientRect().bottom;
+    const focus = end - start <= bounds.height - 16 ? start : (lessonRow ?? first).getBoundingClientRect().top;
+    if (focus < bounds.top || end > bounds.bottom) panel.scrollTop += focus - bounds.top - 8;
+  }, [activeModule, lesson, expanded, shown]);
 
-  const branch = (key: string, label: string, children: ReactNode, active = false) =>
-    <Branch key={key} label={label} active={active} open={expanded.includes(key)}
+  function select(key: string, pick: () => void) {
+    setExpanded(previous => previous.includes(key) ? previous : [...previous, key]);
+    pick();
+    if (window.matchMedia('(max-width: 650px)').matches) setShown(false);
+  }
+
+  const branch = (key: string, label: string, children: ReactNode, options?: BranchOptions) =>
+    <Branch key={key} label={label} options={options} open={expanded.includes(key)}
       onToggle={() => setExpanded(current => current.includes(key)
         ? current.filter(item => item !== key) : [...current, key])}>{children}</Branch>;
 
@@ -136,7 +163,7 @@ export default function CourseTree(props: Props) {
       ? branch('resource:' + path, label, <>
         {item(courseKey.page(path), 'باز کردن صفحه', () => props.openPage(path))}
         {external.map(resourceLink)}
-      </>, props.activePath === path)
+      </>, { active: props.activePath === path })
       : item(courseKey.page(path), label, () => props.openPage(path));
   }
 
@@ -153,7 +180,6 @@ export default function CourseTree(props: Props) {
     const sections = lesson?.id === row.id && props.activePath === row.path ? props.headings : [];
     const sources = links.get(row.path) ?? [];
     return branch(row.id, row.title, <>
-      {item(courseKey.page(row.path), 'متن درس', () => props.openPage(row.path), read.has(row.id))}
       {sections.length > 0 && branch(row.id + ':sections', 'بخش‌های درس', sections.map(section =>
         item(courseKey.section(row.path, section.id), section.title, () => props.jumpToHeading(section.id))))}
       {row.exercises.length > 0 && (['exercise', 'answer'] as const).map(kind => {
@@ -170,21 +196,26 @@ export default function CourseTree(props: Props) {
       })}
       {sources.length > 0 && branch(row.id + ':links', 'منابع و پیوندهای درس',
         sources.map(resourceLink))}
-    </>, lesson?.id === row.id);
+    </>, {
+      role: 'lesson', active: lesson?.id === row.id, current: props.activePath === row.path,
+      complete: read.has(row.id), onSelect: () => select(row.id, () => props.openPage(row.path)),
+    });
   }
 
   return <nav ref={container} className="course-tree" aria-label="فهرست کامل دوره">
     <button className="course-tree-title" aria-expanded={shown} onClick={() => setShown(previous => !previous)}>
-      <span className="tree-chevron" aria-hidden="true">‹</span><strong>فهرست کامل دوره</strong>
+      <span className="tree-chevron" aria-hidden="true">‹</span><strong>درس‌ها و ماژول‌ها</strong>
     </button>
     {shown && <div className="tree-scroll"><ul className="tree-root">
       {course.modules.map(mod => branch(mod.id, exerciseNumber.format(Number(mod.id.slice(1))) + ' · ' + mod.title, <>
-        {item(courseKey.page(mod.path), 'ورودی ماژول', () => props.openPage(mod.path))}
         {mod.lessons.map(id => entriesFor(byId.get(id)!))}
         {assetsFor(mod)}
-      </>, mod.id === activeModule))}
+      </>, {
+        role: 'module', active: mod.id === activeModule, current: props.activePath === mod.path,
+        onSelect: () => select(mod.id, () => props.openPage(mod.path)),
+      }))}
       {branch('shared', 'منابع و پیوندهای دوره', ['curriculum/README.md', 'references/README.md', 'glossary.md', 'STYLE_GUIDE.md']
-        .map(resourcePage), ['curriculum/README.md', 'references/README.md', 'glossary.md', 'STYLE_GUIDE.md'].includes(props.activePath))}
+        .map(resourcePage), { active: ['curriculum/README.md', 'references/README.md', 'glossary.md', 'STYLE_GUIDE.md'].includes(props.activePath) })}
     </ul></div>}
   </nav>;
 }

@@ -36,8 +36,6 @@ const empty: Saved = { last: '', read: [], answers: {}, reviewed: [], bookmarks:
 const number = new Intl.NumberFormat('fa-IR');
 const levelNames: Level[] = ['all', 'مقدماتی', 'متوسط', 'پیشرفته'];
 const routes: { id: View; label: string; icon: string }[] = [
-  { id: 'home', label: 'پیشخوان', icon: 'home' },
-  { id: 'lessons', label: 'درس‌ها', icon: 'book' },
   { id: 'practice', label: 'تمرین و پاسخ', icon: 'practice' },
   { id: 'glossary', label: 'واژه‌نامهٔ دوزبانه', icon: 'glossary' },
   { id: 'project', label: 'پروژهٔ پایانی', icon: 'project' },
@@ -376,10 +374,10 @@ function App() {
     </header>
     <div className="layout">
       <aside className="sidebar" aria-label="فهرست اصلی">
-        {routes.map(route => <button key={route.id} className={view === route.id ? 'selected' : ''}
-          aria-current={view === route.id ? 'page' : undefined} onClick={() => go(route.id)}>
-          <Icon name={route.icon} /><span>{route.label}</span>
-        </button>)}
+        <button className={view === 'home' ? 'selected' : ''}
+          aria-current={view === 'home' ? 'page' : undefined} onClick={() => go('home')}>
+          <Icon name="home" /><span>پیشخوان</span>
+        </button>
         <CourseTree activePath={view === 'lessons' ? path : ''}
           practiceLesson={view === 'practice' ? practiceLesson : undefined}
           position={position} headings={headings} seen={saved.seen ?? []}
@@ -387,6 +385,10 @@ function App() {
           openPage={open} jumpToHeading={goToHeading}
           openPractice={openPractice} openLink={openResourceLink}
           downloadFile={path => void downloadResource(path)} />
+        {routes.map(route => <button key={route.id} className={view === route.id ? 'selected' : ''}
+          aria-current={view === route.id ? 'page' : undefined} onClick={() => go(route.id)}>
+          <Icon name={route.icon} /><span>{route.label}</span>
+        </button>)}
         <div className="sidebar-footer">
           <button onClick={() => open('STYLE_GUIDE.md')}><Icon name="book" size={17} />شیوه‌نامهٔ نویسنده</button>
           <span>نسخهٔ آفلاین درس‌نامه</span>
