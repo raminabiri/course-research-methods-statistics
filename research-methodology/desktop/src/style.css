@@ -199,3 +199,39 @@ progress { width: 100%; height: 6px; accent-color: var(--accent); margin-block-s
 @media (max-width: 460px) {
   .gloss-grid { grid-template-columns: 1fr; }
 }
+
+.layout { grid-template-columns: 278px minmax(0, 1fr); }
+.sidebar > button { flex-shrink: 0; }
+.sidebar .course-tree { display: flex; flex-direction: column; min-height: 0; border-block-start: 1px solid var(--line); padding-block-start: .3rem; }
+.sidebar .course-tree-title { min-height: 40px; flex-shrink: 0; color: var(--accent); }
+.tree-scroll { overflow-y: auto; scrollbar-gutter: stable; }
+.tree-root, .tree-children { list-style: none; padding: 0; margin: 0; }
+.tree-children { border-inline-start: 1px solid var(--line); margin-inline-start: .55rem; padding-inline-start: .3rem; }
+.sidebar .tree-toggle, .sidebar .tree-item {
+  min-height: 31px; align-items: flex-start; gap: .38rem; padding: .18rem .4rem; font-size: .87rem;
+}
+.tree-toggle > span:last-child, .tree-item > span:first-child { overflow-wrap: anywhere; }
+.tree-chevron { display: inline-block; color: var(--muted); transition: transform .12s; }
+[aria-expanded="true"] > .tree-chevron { transform: rotate(-90deg); }
+.sidebar .tree-ancestor { color: var(--accent); font-weight: 700; }
+.sidebar .tree-item.tree-seen { background: color-mix(in srgb, var(--accent-soft) 60%, var(--paper)); }
+.tree-check { color: var(--accent); margin-inline-start: auto; }
+.sidebar .tree-item[aria-current="location"] {
+  color: var(--primary-ink); background: var(--accent); font-weight: 700;
+}
+.sidebar .tree-item[aria-current="location"] .tree-check { color: inherit; }
+.reading :is(h2,h3)[id], [data-study-position] { scroll-margin-top: 110px; }
+.sidebar-footer { flex-shrink: 0; }
+
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 230px minmax(0, 1fr); }
+}
+@media (max-width: 650px) {
+  .layout { grid-template-columns: 1fr; }
+  .sidebar .course-tree { flex: 0 0 auto; min-width: max-content; border: 0; padding: 0; }
+  .sidebar .course-tree-title { width: auto; }
+  .tree-scroll { position: fixed; inset: 116px 0 auto auto; width: min(292px, 85vw); max-height: 65vh; padding: .4rem;
+    background: var(--paper); border: 1px solid var(--line); box-shadow: 0 8px 16px var(--shade); }
+  .sidebar .tree-scroll button { width: 100%; white-space: normal; }
+  .reading :is(h2,h3)[id], [data-study-position] { scroll-margin-top: 135px; }
+}

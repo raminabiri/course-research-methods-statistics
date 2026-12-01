@@ -64,7 +64,7 @@ jobs:
 
   release:
     needs: bundle
-    if: ${{ !cancelled() && (needs.bundle.result == 'success' || inputs.artifact_run != '') }}
+    if: ${{ github.event_name == 'workflow_dispatch' && !cancelled() && (needs.bundle.result == 'success' || inputs.artifact_run != '') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

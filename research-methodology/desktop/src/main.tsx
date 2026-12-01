@@ -12,6 +12,7 @@ import { openUrl } from '@tauri-apps/plugin-opener';
 import { save } from '@tauri-apps/plugin-dialog';
 import { writeFile } from '@tauri-apps/plugin-fs';
 import course from './course.generated.json';
+import CourseTree, { courseKey, type CoursePosition, type ReadingHeading } from './CourseTree';
 import 'katex/dist/katex.min.css';
 import './style.css';
 
@@ -21,7 +22,7 @@ type Lesson = typeof course.lessons[number];
 type Saved = {
   last: string; read: string[]; answers: Record<string, string>; reviewed: string[];
   bookmarks: string[]; notes: Record<string, string>; project: Record<string, string>;
-  checkpoints: string[]; dark: boolean;
+  checkpoints: string[]; dark: boolean; seen?: string[];
 };
 
 const pages: Record<string, string> = course.pages;
@@ -31,7 +32,7 @@ const byPath = new Map(course.lessons.map(lesson => [lesson.path, lesson]));
 const assets = new Set(course.assets);
 const storageKey = 'research-methodology:profile:1';
 const empty: Saved = { last: '', read: [], answers: {}, reviewed: [], bookmarks: [],
-  notes: {}, project: {}, checkpoints: [], dark: false };
+  notes: {}, project: {}, checkpoints: [], dark: false, seen: [] };
 const number = new Intl.NumberFormat('fa-IR');
 const levelNames: Level[] = ['all', 'مقدماتی', 'متوسط', 'پیشرفته'];
 const routes: { id: View; label: string; icon: string }[] = [
@@ -65,6 +66,7 @@ function validProfile(value: unknown): value is Saved {
   if (!value || typeof value !== 'object') return false;
   const x = value as Record<string, unknown>;
   return typeof x.last === 'string' && typeof x.dark === 'boolean' &&
+    (x.seen === undefined || strings(x.seen)) &&
     [x.read, x.reviewed, x.bookmarks, x.checkpoints].every(strings) &&
     [x.answers, x.notes, x.project].every(stringMap);
 }
@@ -144,8 +146,9 @@ function lessonBody(text: string, level: Level, lesson: boolean) {
   }).join('');
 }
 
-function Text({ text, path, onNavigate }: {
+function Text({ text, path, onNavigate, onExternal = external }: {
   text: string; path: string; onNavigate: (path: string, fragment?: string) => void;
+  onExternal?: (url: string) => void;
 }) {
   return <div className="reading">
     <Markdown remarkPlugins={[remarkGfm, remarkMath]}
@@ -168,9 +171,9 @@ function Text({ text, path, onNavigate }: {
             }}>{children}</a>;
             if (local) return <a href={'https://github.com/raminabiri/course-research-methods-statistics/blob/main/research-methodology/' +
               local.path.split('/').map(encodeURIComponent).join('/') + local.fragment}
-              onClick={event => { event.preventDefault(); external(event.currentTarget.href); }}>{children}</a>;
+              onClick={event => { event.preventDefault(); onExternal(event.currentTarget.href); }}>{children}</a>;
             if (/^https?:\/\//i.test(href)) return <a href={href} onClick={event => {
-              event.preventDefault(); external(href);
+              event.preventDefault(); onExternal(href);
             }}>{children}</a>;
           } catch { /* A malformed link remains plain text. */ }
           return <span>{children}</span>;
@@ -199,6 +202,11 @@ function App() {
   const [gloss, setGloss] = useState('');
   const [notice, setNotice] = useState('');
   const [saveFailed, setSaveFailed] = useState(false);
+  const [position, setPosition] = useState<CoursePosition | null>(null);
+  const [headings, setHeadings] = useState<ReadingHeading[]>([]);
+  const [jump, setJump] = useState<{ key: string } | null>(null);
+  const lessonContent = useRef<HTMLElement>(null);
+  const practiceContent = useRef<HTMLElement>(null);
   const searchInput = useRef<HTMLInputElement>(null);
   const fragmentRef = useRef('');
   const active = byPath.get(path);
@@ -249,6 +257,91 @@ function App() {
     }
     setView('lessons'); setPath(path); setSearch('');
   }
+  function remember(key: string) {
+    setSaved(previous => (previous.seen ?? []).includes(key) ? previous
+      : { ...previous, seen: [...(previous.seen ?? []), key] });
+  }
+
+  function openResourceLink(url: string) {
+    remember(courseKey.link(url));
+    external(url);
+  }
+
+  async function downloadResource(path: string) {
+    try {
+      const response = await fetch(assetUrl(path));
+      if (!response.ok) throw new Error();
+      await saveDownload(path.split('/').pop()!, await response.blob());
+      remember('file:' + path);
+    } catch { window.alert('فایل همراه باز نشد.'); }
+  }
+
+  function openPractice(lesson: Lesson, id: string, mode: 'exercise' | 'answer') {
+    setPractice(lesson.id);
+    if (mode === 'answer') setRevealed(previous => previous.includes(id) ? previous : [...previous, id]);
+    setJump({ key: courseKey[mode](id) });
+    go('practice');
+  }
+
+  function goToHeading(id: string) {
+    setJump({ key: id });
+  }
+
+  useEffect(() => {
+    if (!jump) return;
+    requestAnimationFrame(() => document.getElementById(jump.key)?.scrollIntoView({
+      block: 'start',
+    }));
+  }, [jump]);
+
+  useEffect(() => {
+    const current = view === 'lessons' && path ? lessonContent.current : view === 'practice' ? practiceContent.current : null;
+    if (!current) { setPosition(null); setHeadings([]); return; }
+    const lessonHeadings = view === 'lessons' && active
+      ? Array.from(current.querySelectorAll<HTMLElement>('.reading h2[id], .reading h3[id]'))
+      : [];
+    setHeadings(lessonHeadings.map(node => ({ id: node.id, title: node.textContent?.trim() ?? node.id })));
+    const anchors = view === 'practice'
+      ? Array.from(current.querySelectorAll<HTMLElement>('[data-study-position]')).map(node => ({
+          node, key: node.id, kind: node.dataset.studyPosition as 'exercise' | 'answer',
+        }))
+      : lessonHeadings.map(node => ({ node, key: courseKey.section(path, node.id), kind: 'section' as const }));
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const marker = (document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 70) +
+        (window.innerWidth <= 650 ? 68 : 56);
+      let selected: CoursePosition | null = view === 'lessons'
+        ? { key: courseKey.page(path), kind: 'page' }
+        : anchors[0] ? { key: anchors[0].key, kind: anchors[0].kind } : null;
+      for (const anchor of anchors) {
+        if (anchor.node.getBoundingClientRect().top <= marker) {
+          selected = { key: anchor.key, kind: anchor.kind };
+        } else break;
+      }
+      setPosition(previous => previous?.key === selected?.key ? previous : selected);
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(measure); };
+    schedule();
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+    };
+  }, [active, path, view, level, practiceLesson, revealed]);
+
+  useEffect(() => {
+    const key = position?.key;
+    if (!key) return;
+    const timer = window.setTimeout(() => {
+      setSaved(previous => (previous.seen ?? []).includes(key) ? previous
+        : { ...previous, seen: [...(previous.seen ?? []), key] });
+    }, 1600);
+    return () => window.clearTimeout(timer);
+  }, [position]);
+
   const hits = useMemo(() => search.trim().length < 2 ? [] : course.lessons.filter(row =>
     includes(row.title, search) || includes(row.module_title, search) ||
     includes(pages[row.path], search)).slice(0, 8), [search]);
@@ -287,6 +380,13 @@ function App() {
           aria-current={view === route.id ? 'page' : undefined} onClick={() => go(route.id)}>
           <Icon name={route.icon} /><span>{route.label}</span>
         </button>)}
+        <CourseTree activePath={view === 'lessons' ? path : ''}
+          practiceLesson={view === 'practice' ? practiceLesson : undefined}
+          position={position} headings={headings} seen={saved.seen ?? []}
+          read={saved.read} reviewed={saved.reviewed}
+          openPage={open} jumpToHeading={goToHeading}
+          openPractice={openPractice} openLink={openResourceLink}
+          downloadFile={path => void downloadResource(path)} />
         <div className="sidebar-footer">
           <button onClick={() => open('STYLE_GUIDE.md')}><Icon name="book" size={17} />شیوه‌نامهٔ نویسنده</button>
           <span>نسخهٔ آفلاین درس‌نامه</span>
@@ -324,7 +424,7 @@ function App() {
             </button>;
           })}</div>
         </section>}
-        {view === 'lessons' && path && <article className="card lesson">
+        {view === 'lessons' && path && <article className="card lesson" ref={lessonContent}>
           <div className="breadcrumbs"><button onClick={() => go('lessons')}>درس‌ها</button>
             {active && <button onClick={() => open(moduleRows.path)}>{moduleRows.title}</button>}</div>
           {active && <>
@@ -340,7 +440,7 @@ function App() {
               </button>
             </div>
           </>}
-          <Text text={lessonBody(pages[path] ?? '', level, !!active)} path={path} onNavigate={open} />
+          <Text text={lessonBody(pages[path] ?? '', level, !!active)} path={path} onNavigate={open} onExternal={openResourceLink} />
           {active && <div className="lesson-end">
             <label>یادداشت درس<textarea value={saved.notes[path] ?? ''} onChange={event => changeNotes(path, event.target.value)} /></label>
             <div className="actions"><button className="primary" aria-pressed={saved.read.includes(active.id)}
@@ -353,27 +453,30 @@ function App() {
             {pages[nav[path].next] && <button className="outline" onClick={() => open(nav[path].next)}>صفحهٔ پسین <Icon name="arrow" size={16} /></button>}
           </nav>}
         </article>}
-        {view === 'practice' && <section className="section-content">
+        {view === 'practice' && <section className="section-content" ref={practiceContent}>
           <h1>تمرین و پاسخ</h1>
           <label className="picker">درس<select value={practiceLesson.id} onChange={event => setPractice(event.target.value)}>
             {course.modules.map(row => <optgroup key={row.id} label={row.title}>{row.lessons.map(id => {
               const item = byId.get(id)!;
               return <option key={id} value={id} disabled={!item.exercises.length}>{item.title}</option>;
             })}</optgroup>)}</select></label>
-          {practiceLesson.exercises.map(ex => <article key={ex.id} className="card exercise">
+          {practiceLesson.exercises.map(ex => <article key={ex.id} className="card exercise" id={courseKey.exercise(ex.id)} data-study-position="exercise">
             <div className="section-heading"><h2>{ex.id.includes('-B') ? 'مقدماتی' : ex.id.includes('-I') ? 'متوسط' : 'پیشرفته'}</h2><code dir="ltr">{ex.id}</code></div>
-            <Text text={ex.question} path={practiceLesson.exercises_path ?? practiceLesson.path} onNavigate={open} />
+            <Text text={ex.question} path={practiceLesson.exercises_path ?? practiceLesson.path} onNavigate={open} onExternal={openResourceLink} />
             <label>پاسخ من<textarea value={saved.answers[ex.id] ?? ''} onChange={event =>
               setSaved(previous => ({ ...previous, answers: { ...previous.answers, [ex.id]: event.target.value } }))} /></label>
             <div className="actions"><button className="outline" aria-expanded={revealed.includes(ex.id)}
-              onClick={() => setRevealed(previous => toggle(previous, ex.id))}>
+              onClick={() => {
+                if (!revealed.includes(ex.id)) setJump({ key: courseKey.answer(ex.id) });
+                setRevealed(previous => toggle(previous, ex.id));
+              }}>
               {revealed.includes(ex.id) ? 'بستن پاسخ تشریحی' : 'دیدن پاسخ تشریحی'}
             </button><button className="outline" aria-pressed={saved.reviewed.includes(ex.id)}
               onClick={() => setSaved(previous => ({ ...previous, reviewed: toggle(previous.reviewed, ex.id) }))}>
               {saved.reviewed.includes(ex.id) ? 'مرور شد ✓' : 'ثبت مرور'}
             </button></div>
-            {revealed.includes(ex.id) && <div className="answer"><Text text={ex.answer}
-              path={practiceLesson.solutions_path ?? practiceLesson.path} onNavigate={open} /></div>}
+            {revealed.includes(ex.id) && <div className="answer" id={courseKey.answer(ex.id)} data-study-position="answer"><Text text={ex.answer}
+              path={practiceLesson.solutions_path ?? practiceLesson.path} onNavigate={open} onExternal={openResourceLink} /></div>}
           </article>)}
         </section>}
         {view === 'glossary' && <section className="section-content">
