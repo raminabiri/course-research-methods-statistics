@@ -171,16 +171,24 @@ gantt
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Project Management، فصل 10](https://opentextbc.ca/projectmanagement/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [NIH. Application Guide.](https://grants.nih.gov/grants/how-to-apply-application-guide.html) — ساختار و پیوست‌های درخواست گرنت در آمریکا؛ فرم هر فراخوان را جدا بخوانید.
 - [Chan A-W, et al. SPIRIT 2025 statement.](https://doi.org/10.1136/bmj-2024-081477) — وارسی کامل‌بودن پروتکل کارآزمایی.
 - [International Council for Harmonisation. ICH E6(R3) Good Clinical Practice.](https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf) — مسئولیت‌ها و کیفیت در کارآزمایی؛ دامنهٔ مقرراتی را بررسی کنید.
 
 ## فیلم‌های آموزشی
 
-- [How to use a Gantt Chart to plan your dissertation research](https://www.youtube.com/watch?v=IMWmomc_YZA) — LSE LIFE.
-- [Budgets – NIH Grant Applications](https://www.youtube.com/watch?v=zyRfNYjN8Ic) — University of Michigan Medical School Office of Research.
+- [How to use a Gantt Chart to plan your dissertation research ST 2020](https://www.youtube.com/watch?v=IMWmomc_YZA) — LSE LIFE
+- [Budgets – NIH Grant Applications](https://www.youtube.com/watch?v=zyRfNYjN8Ic) — University of Michigan Medical School Office of Research
 
-عنوان و ناشر با فرادادهٔ YouTube بررسی شدند؛ پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

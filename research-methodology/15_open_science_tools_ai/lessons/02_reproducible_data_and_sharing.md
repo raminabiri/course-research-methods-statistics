@@ -92,16 +92,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Scientific Inquiry in Social Work، فصل 16](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 18](https://opentextbc.ca/projectmanagement/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
 - [راهنمای ثبت OSF](https://help.osf.io/article/330-registrations)
 - [جعبه‌ابزار پژوهش بالینی NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
 
 ## فیلم‌های آموزشی
 
-- [ثبت و ثبت پیشینی](https://www.youtube.com/watch?v=1fsqW-9MwNw)
-- [مراحل تشکیل پرونده و پیوست‌ها با ASSIST](https://www.youtube.com/watch?v=Dx6ok21D044)
+- [Registration & Preregistration](https://www.youtube.com/watch?v=1fsqW-9MwNw) — Center for Open Science
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

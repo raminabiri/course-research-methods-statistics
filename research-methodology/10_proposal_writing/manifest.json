@@ -28,7 +28,10 @@
         "OSMAN_2016",
         "SPIRIT_2025",
         "TIDIER_2014",
-        "ICH_E6R3_2025"
+        "ICH_E6R3_2025",
+        "READ-P2",
+        "READ-S8",
+        "READ-M9"
       ],
       "videos": [
         "DR_AMINA_PROPOSAL",
@@ -80,7 +83,10 @@
       "references": [
         "NIH_APPLICATION_GUIDE",
         "SPIRIT_2025",
-        "ICH_E6R3_2025"
+        "ICH_E6R3_2025",
+        "READ-P11",
+        "READ-M10",
+        "READ-D"
       ],
       "videos": [
         "LSE_GANTT",

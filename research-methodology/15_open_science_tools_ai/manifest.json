@@ -28,7 +28,10 @@
       "references": [
         "M15-L01-R1",
         "M15-L01-R2",
-        "M15-L01-R3"
+        "M15-L01-R3",
+        "READ-P2",
+        "READ-C1",
+        "READ-D"
       ],
       "videos": [
         "M15-L01-V1",
@@ -67,7 +70,10 @@
       "references": [
         "M15-L02-R1",
         "M15-L02-R2",
-        "M15-L02-R3"
+        "M15-L02-R3",
+        "READ-S16",
+        "READ-M18",
+        "READ-D"
       ],
       "videos": [
         "M15-L02-V1",
@@ -106,7 +112,10 @@
       "references": [
         "M15-L04-R1",
         "M15-L04-R2",
-        "M15-L04-R3"
+        "M15-L04-R3",
+        "READ-P3",
+        "READ-S5",
+        "READ-D"
       ],
       "videos": [
         "M15-L04-V1",

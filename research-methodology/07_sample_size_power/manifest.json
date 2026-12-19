@@ -28,7 +28,10 @@
         "GPOWER",
         "HOENIG",
         "CONSORT_2025",
-        "SPIRIT_2013"
+        "SPIRIT_2013",
+        "READ-P13",
+        "READ-S8",
+        "READ-M11"
       ],
       "videos": [
         "POWER_CLEAR",
@@ -79,7 +82,10 @@
       "references": [
         "WHO_SIZE",
         "COCHRAN",
-        "LAKENS"
+        "LAKENS",
+        "READ-P12",
+        "READ-S10",
+        "READ-C6"
       ],
       "videos": [
         "NREF_CALC",
@@ -132,7 +138,10 @@
         "LAKENS",
         "ELDRIDGE",
         "HAYES",
-        "CAMPBELL"
+        "CAMPBELL",
+        "READ-P13",
+        "READ-S12",
+        "READ-C6"
       ],
       "videos": [
         "POWER_CLEAR",
@@ -184,7 +193,10 @@
       "references": [
         "SCHOENFELD",
         "BUDERER",
-        "STARD"
+        "STARD",
+        "READ-P13",
+        "READ-S9",
+        "READ-C6"
       ],
       "videos": [
         "JHM_POWER",
@@ -231,7 +243,10 @@
       "references": [
         "RILEY_BMJ",
         "RILEY_II",
-        "COSMIN"
+        "COSMIN",
+        "READ-P5",
+        "READ-S9",
+        "READ-D"
       ],
       "videos": [
         "PRED_AI",
@@ -279,7 +294,10 @@
         "ARRIVE",
         "JULIOUS",
         "HERTZOG",
-        "LAZIC"
+        "LAZIC",
+        "READ-P6",
+        "READ-S12",
+        "READ-M11"
       ],
       "videos": [
         "BIO_REPLICATES",

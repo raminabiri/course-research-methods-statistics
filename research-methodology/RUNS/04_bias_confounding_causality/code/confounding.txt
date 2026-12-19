@@ -1,0 +1,26 @@
+Crude OR    : 2.71 
+Adjusted OR : 0.98  95%CI 0.51 1.89 
+OR in age 18-35 = 0 
+OR in age 36-50 = 0.76 
+OR in age 51-65 = 1.57 
+
+	Mantel-Haenszel chi-squared test with continuity correction
+
+data:  st
+Mantel-Haenszel X-squared = 0.030946, df = 1, p-value = 0.8604
+alternative hypothesis: true common odds ratio is not equal to 1
+95 percent confidence interval:
+ 0.5905062 2.1130571
+sample estimates:
+common odds ratio 
+         1.117038 
+
+
+Correlation in population: -0.002 
+Correlation among hired  : -0.592 
+
+Worst 10% at time 1: 78.4 -> time 2: 86 (no intervention!)
+
+Small stones: 0.93 0.87 
+Large stones: 0.73 0.69 
+Pooled      : 0.78 0.83 

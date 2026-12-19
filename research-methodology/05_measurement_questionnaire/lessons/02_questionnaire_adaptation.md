@@ -210,6 +210,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 9](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 11](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 18](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - Beaton DE, et al. Guidelines for the process of cross-cultural adaptation of self-report measures. [Spine, 2000](https://doi.org/10.1097/00007632-200012150-00014)
 - Willis GB. Cognitive Interviewing: A Tool for Improving Questionnaire Design. [مشخصات کتاب در NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK144065/)
 - Wild D, et al. Principles of good practice for the translation and cultural adaptation process for patient-reported outcomes measures. [Value in Health, 2005](https://doi.org/10.1111/j.1524-4733.2005.04054.x)
@@ -221,12 +229,12 @@
 
 ## فیلم‌های آموزشی
 
-- [How to Develop a Conceptual Framework — with a REAL Example](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr؛ پیوند سازه و پرسش، مکمل طراحی ابزار.
-- [Qualitative Sampling](https://www.youtube.com/watch?v=-Dn4u9DPmDs) — Chris Flipp؛ نمونه‌گیری کیفی، مکمل انتخاب شرکت‌کنندگان در مصاحبهٔ شناختی.
-- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — National Academies؛ بازتولیدپذیری، مکمل سنجش تکرارپذیری.
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ واحد و تکرار سنجش.
+- [Thematic analysis - an introduction](https://www.youtube.com/watch?v=5zFcC10vOVY) — Professor Victoria Clarke
+- [How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
+- [The importance of experimental units](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society
 
-پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

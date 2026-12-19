@@ -2,6 +2,8 @@
 
 # فیلم‌های آموزشی ماژول ۱۱
 
+[فهرست به‌روز عنوان‌ها و ناشران](../../reports/videos.md) · بخش زیر سابقهٔ بررسی پیشین است.
+
 ## رهنمود گزارش‌دهی
 
 - [EQUATOR Network – PAHO: Transparent reporting of health research is essential](https://www.youtube.com/watch?v=hndKp3ITmKg) — PAHO TV؛ نشست دربارهٔ گزارش شفاف پژوهش سلامت.

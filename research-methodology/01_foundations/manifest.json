@@ -29,7 +29,10 @@
         "KNOW",
         "DEMAR",
         "METHOD",
-        "NASEM"
+        "NASEM",
+        "READ-P1",
+        "READ-S1",
+        "READ-C7"
       ],
       "videos": [
         "YT_POPPER",
@@ -93,7 +96,10 @@
         "REAL",
         "METHOD",
         "EMP",
-        "VALUES"
+        "VALUES",
+        "READ-P4",
+        "READ-S6",
+        "READ-C7"
       ],
       "videos": [
         "YT_POPPER",
@@ -151,7 +157,10 @@
         "NIH-MM",
         "MM-DESIGN",
         "AMEE",
-        "METHOD"
+        "METHOD",
+        "READ-P7",
+        "READ-S6",
+        "READ-C17"
       ],
       "videos": [
         "YT_ONTOLOGY",
@@ -224,7 +233,10 @@
         "FRAME",
         "EDA-U",
         "COSMIN",
-        "CAUSAL"
+        "CAUSAL",
+        "READ-P2",
+        "READ-S8",
+        "READ-C3"
       ],
       "videos": [
         "YT_QUESTION",

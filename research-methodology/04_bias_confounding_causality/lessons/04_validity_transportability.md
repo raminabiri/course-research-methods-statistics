@@ -124,6 +124,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 6](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 10](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 16](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - Shadish WR, Cook TD, Campbell DT. Experimental and quasi-experimental designs for generalized causal inference. [صفحهٔ کتاب](https://www.worldcat.org/title/47825254)
 - Hernán MA, Robins JM. Causal Inference: What If. [کتاب آزاد](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/)
 - VanderWeele TJ, Ding P. Sensitivity Analysis in Observational Research: Introducing the E-Value. [Annals of Internal Medicine, 2017](https://doi.org/10.7326/M16-2607)
@@ -131,8 +139,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — National Academies؛ بازتولیدپذیری و احتیاط در تعمیم.
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ نمونه‌گیری و دامنهٔ تعمیم.
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
+- [Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

@@ -229,6 +229,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 7](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 11](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 25](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - STROBE. The STROBE Statement: guidelines for reporting observational studies. [متن مقاله](https://doi.org/10.1371/journal.pmed.0040296) — راهنمای گزارش است، نه جایگزین طراحی خوب.
 - WHO. STEPwise approach to NCD risk factor surveillance: instrument and methods. [راهنمای WHO STEPS](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/instrument)
 - CDC/NCHS. NHANES survey design and analytic guidance. [راهنمای طراحی نمونه](https://wwwn.cdc.gov/nchs/nhanes/tutorials/SampleDesign.aspx)
@@ -239,12 +247,11 @@
 
 ## فیلم‌های آموزشی
 
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ نمونه‌گیری و سوگیری انتخاب؛ مکمل این درس، نه جایگزین راهنمای پیمایش.
-- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — NCRM؛ طرح‌های نمونه‌گیری پیچیده و پیامد آن‌ها برای برآورد.
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ انتخاب نمونه و سوگیری؛ مکمل برای فهم گزینش گروه‌ها.
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ تخصیص در طرح آزمایشی؛ برای مقایسه با طرح‌های غیرمداخله‌ای.
+- [Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy
+- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — National Centre for Research Methods (NCRM)
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
 
-پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

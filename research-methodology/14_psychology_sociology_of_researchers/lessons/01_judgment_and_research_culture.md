@@ -86,6 +86,14 @@
 
 **بازبینی پیشرفته** — اگر دلیل تازه به کیفیت سنجش مربوط است، آن را در همهٔ مراکز بجویید و اثر تصمیم بر نتیجه را با و بدون حذف گزارش کنید.
 
+### از خواندن جدول تا دفاع از تصمیم
+
+**دو خوانش از یک جدول** — در [خروجی ساختگی](../code/practice.txt)، در ۳ پرونده مخالفت به موافقت و در ۶ پرونده موافقت به مخالفت تبدیل شده است. اگر فقط تفاوت شمار موافقت‌ها را گزارش کنید، بخشی از بازنگری‌ها پنهان می‌ماند. برای شناخت ناپایداری تصمیم، هر دو جهت را نگه دارید. سهم تغییر رأی در این تمرین ۰٫۳۷۵ است.
+
+**توضیح رقیب** — آیا داور به جایگاه نویسنده واکنش نشان داده است؟ در این چیدمان نام در بازخوانی آشکار شده است. داور در بازخوانی فرصت بیشتری برای یافتن خطای روش دارد. تا هنگامی که ترتیب و آشکار بودن نام با هم تغییر می‌کنند، از جدول نمی‌توان سهم جداگانهٔ هرکدام را خواند.
+
+**بازطراحی** — نسخه‌های هم‌محتوا را میان داوران هم‌تراز توزیع کنید. وضعیت نمایش نام را به قرعه بسپارید و برای هر داور از نمایش دوبارهٔ همان پرونده بپرهیزید. دشواری پرونده و تفاوت سخت‌گیری داوران را در تحلیل پیش‌بینی کنید. پیش از گشودن نام‌ها، ملاک داوری و شیوهٔ رسیدگی به اختلاف را بنویسید. در گزارش، انگیزه‌ای به افراد نسبت ندهید که طرح توان سنجش آن را ندارد.
+
 ## واژه‌نامهٔ کوتاه
 
 | واژه | معنا |
@@ -96,16 +104,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 1](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 5](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [آیین پژوهش درست ALLEA](https://allea.org/code-of-conduct/)
 - [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
 - [راهنمای داوری EQUATOR](https://equator-network.org/toolkits/peer-reviewing-research/index.html)
 
 ## فیلم‌های آموزشی
 
-- [جلسهٔ نمونهٔ داوری NIH برای بررسی شیوهٔ گفت‌وگو](https://www.youtube.com/watch?v=Vx6qO8z9swQ)
-- [گردش کار جذب و همکاری در پروژهٔ PRESS](https://www.youtube.com/watch?v=lZY41asYZJ8)
+- [Responding to Reviewer Comments](https://www.youtube.com/watch?v=51GpdIlKzRY) — OSU Center for Clinical and Translational Science
+- [Reducing barriers to SWAT adoption: practical recruitment and retention resources from PRESS](https://www.youtube.com/watch?v=lZY41asYZJ8) — HRB TMRN
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

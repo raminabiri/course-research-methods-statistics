@@ -112,6 +112,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 6](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 3](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Cochrane Handbook، فصل ۸: RoB 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) — قضاوت دامنه‌ای برای نتیجهٔ کارآزمایی.
 - [ROBINS-I](https://www.bmj.com/content/355/bmj.i4919) — خطر سوگیری در پژوهش‌های مداخله‌ای غیرتصادفی.
 - [QUADAS-2](https://pubmed.ncbi.nlm.nih.gov/22007046/) — ارزیابی مطالعه‌های دقت تشخیصی.
@@ -120,8 +128,10 @@
 
 ## فیلم‌های آموزشی
 
-- [RoB 2.0 tool: Part 1](https://www.youtube.com/watch?v=k57cuf0z9sw) — راهنمای ابزاری مرتبط با RoB 2؛ پخش آزموده نشده است.
-- [RoB 2.0 tool: Part 2](https://www.youtube.com/watch?v=PnNNP8EuCv4) — بخش دوم راهنمای ابزار؛ پخش آزموده نشده است.
+- [EQUATOR Network Strobe webinar recording 20140319](https://www.youtube.com/watch?v=j6kNhhgQTrc) — PAHO TV
+- [EQUATOR Network - PAHO: Transparent reporting of health research is essential](https://www.youtube.com/watch?v=hndKp3ITmKg) — PAHO TV
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

@@ -210,6 +210,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 3](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Think. Check. Submit. Journals.](https://thinkchecksubmit.org/journals/) — چک‌لیست بررسی هویت، داوری، نمایه، هزینه و سیاست؛ صفحهٔ رسمی بررسی شد.
 - [Directory of Open Access Journals. Guide to applying.](https://doaj.org/apply/guide/) — معیارهای گزینش دسترسی آزاد و سیاست شفافیت؛ صفحهٔ رسمی در ۲۰۲۶ بررسی شد.
 - [Clarivate. Master Journal List.](https://mjl.clarivate.com/home) — وارسی مجلات Web of Science در منبع رسمی Clarivate.
@@ -223,12 +231,12 @@
 
 ## فیلم‌های آموزشی
 
-- [Publishing your research? How to avoid predatory journals](https://www.youtube.com/watch?v=sIbpmkh5ORs) — The Royal Society.
-- [Understanding Predatory Publishing and How Think. Check. Submit.](https://www.youtube.com/watch?v=AdYjDZzTTGw) — Research4Life.
-- [Finding Traditional Metrics: Journal Impact Factor & Author h-index](https://www.youtube.com/watch?v=AKyX1knAVA8) — UofL Research Assistance & Instruction, University of Louisville.
-- [Research Impact 101: Understanding and Calculating Your h Index](https://www.youtube.com/watch?v=T4GnfGLpC60) — LSU Health Libraries.
+- [Publishing your research? How to avoid predatory journals | The Royal Society](https://www.youtube.com/watch?v=sIbpmkh5ORs) — The Royal Society
+- [Understanding Predatory Publishing and How Think. Check. Submit.](https://www.youtube.com/watch?v=AdYjDZzTTGw) — Research4Life
+- [Finding Traditional Metrics: Journal Impact Factor & Author h-index](https://www.youtube.com/watch?v=AKyX1knAVA8) — UofL Research Assistance & Instruction (University of Louisville)
+- [Research Impact 101: Understanding and Calculating Your h Index](https://www.youtube.com/watch?v=T4GnfGLpC60) — LSU Health Libraries
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

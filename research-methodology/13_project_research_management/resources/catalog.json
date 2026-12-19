@@ -108,80 +108,154 @@
       "url": "https://ec.europa.eu/assets/pm2/PgM/pm2-pgm-overview-edition2025.v.1.0.html",
       "language": "en",
       "verification": "صفحه یا نمایهٔ رسمی در جست‌وجو بررسی شد."
+    },
+    "READ-M10": {
+      "title": "Project Management، فصل 10",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P2": {
+      "title": "Research Methods in Psychology، فصل 2",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-D": {
+      "title": "Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510",
+      "url": "https://doi.org/10.1371/journal.pcbi.1005510",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M15": {
+      "title": "Project Management، فصل 15",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S5": {
+      "title": "Scientific Inquiry in Social Work، فصل 5",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P3": {
+      "title": "Research Methods in Psychology، فصل 3",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M16": {
+      "title": "Project Management، فصل 16",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C5": {
+      "title": "Cochrane Handbook، فصل 5",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "M13-L01-V1": {
-      "title": "ساختار شکست کار، ProjectManager",
+      "title": "How to Create a Work Breakdown Structure: A WBS Masterclass",
       "url": "https://www.youtube.com/watch?v=PyR2VLP3xnA",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Online PM Courses - Mike Clayton",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L01-V2": {
-      "title": "وابستگی کارها و مسیر بحرانی در MS Project",
+      "title": "MS Project For Beginners, Task Relationships, Work Breakdown Structure, Intro to Critical Path Setup",
       "url": "https://www.youtube.com/watch?v=idlVvooq3qY",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Tom Stephenson",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L02-V1": {
-      "title": "وابستگی کارها و مسیر بحرانی در MS Project",
+      "title": "MS Project For Beginners, Task Relationships, Work Breakdown Structure, Intro to Critical Path Setup",
       "url": "https://www.youtube.com/watch?v=idlVvooq3qY",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Tom Stephenson",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L02-V2": {
-      "title": "چرخهٔ اعطای حمایت پژوهشی، NIH Funding",
+      "title": "NIH Grant Basics and Need-to-Know Resources",
       "url": "https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NIH Funding",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L03-V1": {
-      "title": "ساختار شکست کار، ProjectManager",
+      "title": "How to Create a Work Breakdown Structure: A WBS Masterclass",
       "url": "https://www.youtube.com/watch?v=PyR2VLP3xnA",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Online PM Courses - Mike Clayton",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L03-V2": {
-      "title": "جلسهٔ نمونهٔ داوری NIH، برای تمرین ثبت استدلال تصمیم",
-      "url": "https://www.youtube.com/watch?v=Vx6qO8z9swQ",
-      "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=51GpdIlKzRY",
+      "title": "Responding to Reviewer Comments",
+      "channel": "OSU Center for Clinical and Translational Science",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L04-V1": {
-      "title": "وابستگی کارها و مسیر بحرانی در MS Project",
+      "title": "MS Project For Beginners, Task Relationships, Work Breakdown Structure, Intro to Critical Path Setup",
       "url": "https://www.youtube.com/watch?v=idlVvooq3qY",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Tom Stephenson",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L04-V2": {
-      "title": "درس‌آموخته‌های جذب و نگهداشت در PROMETHEUS",
+      "title": "Studies Within A Trial to test recruitment and retention strategies: lessons learnt from PROMETHEUS",
       "url": "https://www.youtube.com/watch?v=FnEoVa03iak",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "HRB TMRN",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L05-V1": {
-      "title": "راهبردهای جذب و نگهداشت در پروژهٔ PRESS",
+      "title": "Reducing barriers to SWAT adoption: practical recruitment and retention resources from PRESS",
       "url": "https://www.youtube.com/watch?v=lZY41asYZJ8",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "HRB TMRN",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L05-V2": {
-      "title": "درس‌آموخته‌های جذب و نگهداشت در PROMETHEUS",
+      "title": "Studies Within A Trial to test recruitment and retention strategies: lessons learnt from PROMETHEUS",
       "url": "https://www.youtube.com/watch?v=FnEoVa03iak",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "HRB TMRN",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L06-V1": {
-      "title": "جلسهٔ نمونهٔ داوری NIH، برای تمرین ثبت استدلال تصمیم",
-      "url": "https://www.youtube.com/watch?v=Vx6qO8z9swQ",
-      "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=51GpdIlKzRY",
+      "title": "Responding to Reviewer Comments",
+      "channel": "OSU Center for Clinical and Translational Science",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M13-L06-V2": {
-      "title": "چرخهٔ اعطای حمایت پژوهشی، NIH Funding",
+      "title": "NIH Grant Basics and Need-to-Know Resources",
       "url": "https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NIH Funding",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

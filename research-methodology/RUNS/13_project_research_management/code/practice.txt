@@ -1,0 +1,22 @@
+         accepted
+submitted FALSE TRUE
+    FALSE     3   11
+    TRUE      5    5
+   id submitted accepted
+2   2     FALSE     TRUE
+3   3      TRUE    FALSE
+4   4     FALSE     TRUE
+5   5     FALSE     TRUE
+6   6     FALSE     TRUE
+7   7      TRUE    FALSE
+8   8     FALSE     TRUE
+12 12     FALSE     TRUE
+13 13     FALSE     TRUE
+14 14     FALSE     TRUE
+17 17      TRUE    FALSE
+18 18      TRUE    FALSE
+20 20      TRUE    FALSE
+21 21     FALSE     TRUE
+22 22     FALSE     TRUE
+23 23     FALSE     TRUE
+[1] 0.5

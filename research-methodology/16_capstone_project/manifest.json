@@ -28,7 +28,10 @@
       "references": [
         "M16-L01-R1",
         "M16-L01-R2",
-        "M16-L01-R3"
+        "M16-L01-R3",
+        "READ-P2",
+        "READ-S8",
+        "READ-M14"
       ],
       "videos": [
         "M16-L01-V1",
@@ -67,7 +70,10 @@
       "references": [
         "M16-L03-R1",
         "M16-L03-R2",
-        "M16-L03-R3"
+        "M16-L03-R3",
+        "READ-P11",
+        "READ-S16",
+        "READ-D"
       ],
       "videos": [
         "M16-L03-V1",

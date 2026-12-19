@@ -279,6 +279,14 @@ SPIRIT 2025 حداقل موارد گزارش پروتکل کارآزمایی ت�
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 8](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 9](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - [Ratan SK, Anand T, Ratan J. Formulation of research question – Stepwise approach. Journal of Indian Association of Pediatric Surgeons. 2019;24:15–20.](https://doi.org/10.4103/jiaps.JIAPS_76_18) — ساخت تدریجی پرسش پژوهش.
 - [Fandino W. Formulating a good research question: Pearls and pitfalls. Indian Journal of Anaesthesia. 2019;63:611–616.](https://doi.org/10.4103/ija.IJA_198_19) — ویژگی‌ها و خطاهای صورت‌بندی پرسش.
 - [Osman Z. Research Proposal Writing. Current Therapeutic Research. 2016;78:S4.](https://doi.org/10.1016/j.curtheres.2016.05.010) — نگارش پروپوزال پژوهشی.
@@ -288,12 +296,12 @@ SPIRIT 2025 حداقل موارد گزارش پروتکل کارآزمایی ت�
 
 ## فیلم‌های آموزشی
 
-- [How To Write A Strong Research Proposal](https://www.youtube.com/watch?v=Hp8eCzYYxbg) — Dr Amina Yonis.
-- [NIH Specific Aims Page: A Step by Step Approach](https://www.youtube.com/watch?v=IaHKO4Nb5Ro) — Stacy Chin, PhD.
-- [Introduction to Writing a Protocol: Using the protocol template](https://www.youtube.com/watch?v=FJpObe-lE20) — NIH VideoCast.
-- [Research Protocol (Part 6): SPIRIT Guidelines, Trial Registration and Publishing a Protocol](https://www.youtube.com/watch?v=6kZactUo6mY) — Farooq Rathore's Channel.
+- [How To Write A Strong Research Proposal | Thesis or Dissertation](https://www.youtube.com/watch?v=Hp8eCzYYxbg) — Dr Amina Yonis
+- [NIH Specific Aims Page: A Step by Step Approach](https://www.youtube.com/watch?v=IaHKO4Nb5Ro) — Stacy Chin, PhD
+- [Introduction to Writing a Protocol: Using the protocol template](https://www.youtube.com/watch?v=FJpObe-lE20) — NIH VideoCast
+- [Research Protocol ( Part 6) -SPIRIT Guidelines, Trial Registration and Publishing a Protocol](https://www.youtube.com/watch?v=6kZactUo6mY) — Farooq Rathore's Channel
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

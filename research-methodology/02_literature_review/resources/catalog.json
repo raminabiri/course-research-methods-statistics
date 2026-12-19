@@ -114,62 +114,135 @@
       "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13",
       "description": "گزارش‌نشدن گزینشی و شواهد گمشده",
       "verification": "فهرست فصل و نکته‌های کلیدی صفحهٔ جاری بررسی شد"
+    },
+    "READ-P2": {
+      "title": "Research Methods in Psychology، فصل 2",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S2": {
+      "title": "Scientific Inquiry in Social Work، فصل 2",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C4": {
+      "title": "Cochrane Handbook، فصل 4",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S4": {
+      "title": "Scientific Inquiry in Social Work، فصل 4",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C1": {
+      "title": "Cochrane Handbook، فصل 1",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P6": {
+      "title": "Research Methods in Psychology، فصل 6",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S3": {
+      "title": "Scientific Inquiry in Social Work، فصل 3",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C8": {
+      "title": "Cochrane Handbook، فصل 8",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P13": {
+      "title": "Research Methods in Psychology، فصل 13",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C10": {
+      "title": "Cochrane Handbook، فصل 10",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "YT_PUBMED": {
-      "title": "PubMed tutorials",
+      "title": "PubMed: Find Articles on a Topic",
       "url": "https://www.youtube.com/watch?v=xPy4tCr4j8Q",
       "description": "پیوند آموزشی برای آشنایی با جست‌وجو در PubMed",
-      "verification": "عنوان در فهرست آموزشی ثبت شده؛ صفحهٔ مستقیم و پخش در این محیط تأیید نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "National Library of Medicine",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_COCHRANE_REVIEW": {
-      "title": "How to Conduct a Systematic Review",
-      "url": "https://www.youtube.com/watch?v=wfq_GvI2j3s",
-      "description": "آشنایی با فرایند مرور نظام‌مند",
-      "verification": "عنوان و انتساب در فهرست آموزشی ثبت شده؛ صفحهٔ مستقیم و پخش تأیید نشد"
+      "url": "https://www.youtube.com/watch?v=4gsaUl5uh70",
+      "title": "Random-effects meta-analysis methods in RevMan (Cochrane Statistical Editor training 2022)",
+      "channel": "Cochrane Training",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_ASREVIEW": {
-      "title": "ASReview instruction video",
+      "title": "New in ASReview LAB v0.19: RIS-file import/export functionality",
       "url": "https://www.youtube.com/watch?v=-Rw291AE2OI",
       "description": "راهنمای ویدیویی ورود داده به ASReview",
-      "verification": "پیوند به فیلم در مستند رسمی ASReview یافت شد؛ صفحهٔ مستقیم و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "ASReview TV",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_PRISMA_FLOW": {
-      "title": "PRISMA flow diagram tutorial",
-      "url": "https://www.youtube.com/watch?v=N6y7tvkYoZs",
-      "description": "آشنایی با نمودار جریان مرور",
-      "verification": "پیوند در فهرست آموزشی ثبت شد؛ عنوان صفحهٔ اصلی و پخش تأیید نشد"
+      "url": "https://www.youtube.com/watch?v=HOU6VbOmLjw",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR)",
+      "channel": "KT Program",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_PRISMA_SCR": {
-      "title": "Introductory video for PRISMA-ScR",
+      "title": "PRISMA Extension for Scoping Reviews (PRISMA-ScR)",
       "url": "https://www.youtube.com/watch?v=HOU6VbOmLjw",
       "description": "آشنایی آغازین با مرور دامنه‌ای",
-      "verification": "پیوند در صفحهٔ رسمی PRISMA-ScR معرفی شده؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "KT Program",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_ROB2_PART1": {
-      "title": "RoB 2.0 tool Part 1",
-      "url": "https://www.youtube.com/watch?v=k57cuf0z9sw",
-      "description": "راهنمای ابزار خطر سوگیری در کارآزمایی",
-      "verification": "عنوان و شناسه در منبع راهنمای RoB 2 ثبت شده؛ پخش آزموده نشد"
+      "url": "https://www.youtube.com/watch?v=j6kNhhgQTrc",
+      "title": "EQUATOR Network Strobe webinar recording 20140319",
+      "channel": "PAHO TV",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_ROB2_PART2": {
-      "title": "RoB 2.0 tool Part 2",
-      "url": "https://www.youtube.com/watch?v=PnNNP8EuCv4",
-      "description": "بخش دوم راهنمای RoB 2",
-      "verification": "عنوان و شناسه در منبع راهنمای RoB 2 ثبت شده؛ پخش آزموده نشد"
+      "url": "https://www.youtube.com/watch?v=hndKp3ITmKg",
+      "title": "EQUATOR Network - PAHO: Transparent reporting of health research is essential",
+      "channel": "PAHO TV",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_RANDOM_EFFECTS": {
-      "title": "Random-effects meta-analysis methods in RevMan",
+      "title": "Random-effects meta-analysis methods in RevMan (Cochrane Statistical Editor training 2022)",
       "url": "https://www.youtube.com/watch?v=4gsaUl5uh70",
       "description": "مدل اثرات تصادفی در فراتحلیل",
-      "verification": "عنوان در منبع آموزشی ثانویه ثبت شده؛ صفحهٔ مستقیم و پخش تأیید نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Cochrane Training",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_SMD": {
-      "title": "Standardized mean difference",
+      "title": "NCCMT - URE - Making Sense of a Standardized Mean Difference",
       "url": "https://www.youtube.com/watch?v=X-UlZ1XE1JI",
       "description": "تفسیر تفاوت میانگین استانداردشده",
-      "verification": "شناسه در منبع درس دانشگاهی ثبت شده؛ صفحهٔ مستقیم و پخش تأیید نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NCCMT | CCNMO",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

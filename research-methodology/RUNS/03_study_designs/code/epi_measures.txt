@@ -1,0 +1,30 @@
+      disease
+smoker   1   0
+     1  40 140
+     0  21 199
+   estimate lower upper
+RR    2.328 1.426 3.800
+OR    2.707 1.530 4.791
+RD    0.127 0.055 0.199
+NNT/NNH = 7.9 
+
+	Pearson's Chi-squared test with Yates' continuity correction
+
+data:  tab
+X-squared = 11.348, df = 1, p-value = 0.0007552
+
+   estimate lower upper
+RR    1.333 1.018 1.746
+OR    1.833 1.046 3.214
+RD    0.150 0.013 0.287
+NNT/NNH = 6.7 
+sensitivity specificity         PPV         NPV      LR_pos      LR_neg 
+      0.900       0.900       0.750       0.964       9.000       0.111 
+   accuracy 
+      0.900 
+  prevalence   PPV
+1       0.01 0.083
+2       0.05 0.321
+3       0.10 0.500
+4       0.30 0.794
+5       0.50 0.900

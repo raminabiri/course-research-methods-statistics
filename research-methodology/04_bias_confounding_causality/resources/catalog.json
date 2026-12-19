@@ -72,48 +72,113 @@
       "url": "https://doi.org/10.1111/j.1467-985X.2010.00673.x",
       "description": "انتقال نتیجهٔ کارآزمایی به جمعیت هدف",
       "verification": "عنوان و DOI ثبت شد؛ متن کامل در این نوبت بازبینی نشد"
+    },
+    "READ-P5": {
+      "title": "Research Methods in Psychology، فصل 5",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S9": {
+      "title": "Scientific Inquiry in Social Work، فصل 9",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C7": {
+      "title": "Cochrane Handbook، فصل 7",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P7": {
+      "title": "Research Methods in Psychology، فصل 7",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S12": {
+      "title": "Scientific Inquiry in Social Work، فصل 12",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C25": {
+      "title": "Cochrane Handbook، فصل 25",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P6": {
+      "title": "Research Methods in Psychology، فصل 6",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S10": {
+      "title": "Scientific Inquiry in Social Work، فصل 10",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C16": {
+      "title": "Cochrane Handbook، فصل 16",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "YT_RANDOM": {
-      "title": "Techniques for random sampling and avoiding bias",
+      "title": "Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy",
       "provider": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=PdXDLNNXPik",
       "topic": "نمونه‌گیری و سوگیری انتخاب",
       "level": "مقدماتی",
-      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "Khan Academy",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_EXPERIMENT": {
-      "title": "Introduction to experimental design",
+      "title": "Introduction to experimental design | High school biology | Khan Academy",
       "provider": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=ceWyayKg3QY",
       "topic": "تخصیص و منطق طراحی آزمایشی",
       "level": "مقدماتی",
-      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "Khan Academy",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_FRAMEWORK": {
-      "title": "How to Develop a Conceptual Framework — with a REAL Example",
+      "title": "How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓",
       "provider": "Scribbr",
       "url": "https://www.youtube.com/watch?v=MnfRdTCUIsc",
       "topic": "چارچوب مفهومی و نقش متغیرها",
       "level": "مقدماتی",
-      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "Scribbr",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_QUESTION": {
       "title": "IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials",
-      "provider": "NIH VideoCast / John Powers III",
+      "provider": "NIH VideoCast",
       "url": "https://www.youtube.com/watch?v=tOj9TimZU7k",
       "topic": "صورت‌بندی پرسش پژوهش و طراحی کارآزمایی",
       "level": "مقدماتی و متوسط",
-      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "NIH VideoCast",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_REPRO": {
       "title": "Reproducibility and Replicability in Science",
-      "provider": "National Academies of Sciences, Engineering, and Medicine",
+      "provider": "The National Academies of Sciences, Engineering, and Medicine",
       "url": "https://www.youtube.com/watch?v=Y6hhJvIZhls",
       "topic": "بازتولیدپذیری و تکرارپذیری",
       "level": "مقدماتی و متوسط",
-      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست پیشین بازیابی شد؛ پخش و محتوای کنونی آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "The National Academies of Sciences, Engineering, and Medicine",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

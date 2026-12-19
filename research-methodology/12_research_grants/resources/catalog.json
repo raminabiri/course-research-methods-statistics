@@ -54,44 +54,89 @@
       "url": "https://www.niddk.nih.gov/research-funding/process/apply",
       "language": "en",
       "verification": "صفحه یا نمایهٔ رسمی در جست‌وجو بررسی شد"
+    },
+    "READ-M12": {
+      "title": "Project Management، فصل 12",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P2": {
+      "title": "Research Methods in Psychology، فصل 2",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S8": {
+      "title": "Scientific Inquiry in Social Work، فصل 8",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M14": {
+      "title": "Project Management، فصل 14",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P11": {
+      "title": "Research Methods in Psychology، فصل 11",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S3": {
+      "title": "Scientific Inquiry in Social Work، فصل 3",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "M12-L01-V1": {
-      "title": "NIH Funding، آشنایی با گرنت و یافتن فرصت",
+      "title": "NIH Grant Basics and Need-to-Know Resources",
       "url": "https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=869s",
       "language": "en",
-      "verification": "عنوان و نشانی بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NIH Funding",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M12-L01-V2": {
-      "title": "NIH Funding، مراحل ارسال با ASSIST، گام نخست یافتن فرصت",
-      "url": "https://www.youtube.com/watch?v=Dx6ok21D044&t=55s",
-      "language": "en",
-      "verification": "عنوان و نشانی بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=zyRfNYjN8Ic",
+      "title": "Budgets – NIH Grant Applications",
+      "channel": "University of Michigan Medical School Office of Research",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M12-L02-V1": {
-      "title": "NIH Funding، آشنایی با فرایند درخواست گرنت",
+      "title": "NIH Grant Basics and Need-to-Know Resources",
       "url": "https://www.youtube.com/watch?v=YWSB4Mjsk2M",
       "language": "en",
-      "verification": "عنوان و نشانی بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NIH Funding",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M12-L02-V2": {
-      "title": "NIH Funding، بخش‌های فرم و پیوست‌های درخواست در ASSIST",
-      "url": "https://www.youtube.com/watch?v=Dx6ok21D044",
-      "language": "en",
-      "verification": "عنوان و نشانی بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=zyRfNYjN8Ic",
+      "title": "Budgets – NIH Grant Applications",
+      "channel": "University of Michigan Medical School Office of Research",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M12-L03-V1": {
-      "title": "NIH Funding، نمونهٔ جلسهٔ داوری",
-      "url": "https://www.youtube.com/watch?v=Vx6qO8z9swQ",
-      "language": "en",
-      "verification": "عنوان و نشانی بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=51GpdIlKzRY",
+      "title": "Responding to Reviewer Comments",
+      "channel": "OSU Center for Clinical and Translational Science",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M12-L03-V2": {
-      "title": "NIH Funding، مسیر پس از داوری تا اعطا",
+      "title": "NIH Grant Basics and Need-to-Know Resources",
       "url": "https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s",
       "language": "en",
-      "verification": "عنوان و نشانی بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NIH Funding",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

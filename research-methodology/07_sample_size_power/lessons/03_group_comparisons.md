@@ -183,6 +183,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 13](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 12](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Chow SC, et al. Sample Size Calculations in Clinical Research.](https://www.routledge.com/Sample-Size-Calculations-in-Clinical-Research/Chow-Shao-Wang-Lokhnygina/p/book/9780367574728) — محاسبات مقایسهٔ میانگین‌ها و نسبت‌ها.
 - [Faul F, et al. Statistical power analyses using G*Power 3.1.](https://doi.org/10.3758/BRM.41.4.1149) — آزمون‌های توان در طرح‌های پایه.
 - [Lakens D. Sample Size Justification.](https://doi.org/10.1525/collabra.33267) — اهمیت تفاوت هدف و توجیه پیشینی.
@@ -192,13 +200,12 @@
 
 ## فیلم‌های آموزشی
 
-- [Statistical Power, Clearly Explained!!!](https://www.youtube.com/watch?v=Rsc5znwR5FA) — StatQuest with Josh Starmer؛ منطق توان.
-- [How To Calculate Sample Size Using Power Analysis](https://www.youtube.com/watch?v=PnWBh-mOrpM) — GraphPad Software؛ اجرای محاسبهٔ توان و نمونه.
-- [How Cluster RCTs Work](https://www.youtube.com/watch?v=T1uitUnZBgc) — NEJM Group؛ ساختار کارآزمایی خوشه‌ای.
-- [G*Power Sample Size Calculations: 5 Min Demo](https://www.youtube.com/watch?v=veaEDIM13Ks) — Stuart McErlain-Naylor؛ نمایش نرم‌افزار برای محاسبهٔ پایه.
-- [Power Analysis, Clearly Explained!!!](https://www.youtube.com/watch?v=VX_M3tIyiYk) — StatQuest with Josh Starmer؛ توضیح توان؛ پوشش خوشه‌ای ندارد.
+- [Statistical Power, Clearly Explained!!!](https://www.youtube.com/watch?v=Rsc5znwR5FA) — StatQuest with Josh Starmer
+- [How To Calculate Sample Size Using Power Analysis](https://www.youtube.com/watch?v=PnWBh-mOrpM) — GraphPad Software
+- [How Cluster RCTs Work | NEJM Evidence](https://www.youtube.com/watch?v=T1uitUnZBgc) — NEJM Group
+- [G*Power Sample Size Calculations: 5 Min Demo](https://www.youtube.com/watch?v=veaEDIM13Ks) — Stuart McErlain-Naylor
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

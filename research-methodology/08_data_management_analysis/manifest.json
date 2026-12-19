@@ -28,7 +28,10 @@
         "NIH_DMS",
         "RUBIN1976",
         "STERNE2009",
-        "WHITE2011"
+        "WHITE2011",
+        "READ-P12",
+        "READ-C5",
+        "READ-D"
       ],
       "videos": [
         "REDCAP_NIHR",
@@ -86,7 +89,10 @@
         "SPIRIT2013",
         "ASA2016",
         "GREENLAND2016",
-        "GARDNER1986"
+        "GARDNER1986",
+        "READ-P13",
+        "READ-C10",
+        "READ-D"
       ],
       "videos": [
         "ANALYSIS_OXFORD",
@@ -139,7 +145,10 @@
         "BRAUN_CLARKE2006",
         "COREQ2007",
         "MIQE2009",
-        "FAIR2016"
+        "FAIR2016",
+        "READ-P7",
+        "READ-S13",
+        "READ-D"
       ],
       "videos": [
         "THEMATIC_CLARKE",

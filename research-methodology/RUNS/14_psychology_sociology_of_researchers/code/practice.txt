@@ -1,0 +1,16 @@
+       identified
+blind   FALSE TRUE
+  FALSE    11    3
+  TRUE      6    4
+   id blind identified
+2   2  TRUE      FALSE
+5   5  TRUE      FALSE
+7   7  TRUE      FALSE
+10 10  TRUE      FALSE
+14 14 FALSE       TRUE
+18 18 FALSE       TRUE
+20 20 FALSE       TRUE
+22 22  TRUE      FALSE
+23 23  TRUE      FALSE
+     blind identified    changed 
+ 0.4166667  0.2916667  0.3750000 

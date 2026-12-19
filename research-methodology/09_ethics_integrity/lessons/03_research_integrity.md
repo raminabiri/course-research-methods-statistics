@@ -137,6 +137,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 3](https://opentextbc.ca/researchmethods/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [National Academies of Sciences, Engineering, and Medicine. Fostering Integrity in Research. 2017.](https://doi.org/10.17226/21896) — فرهنگ و مسئولیت‌پذیری پژوهش.
 - [U.S. Office of Research Integrity. Definition of Research Misconduct.](https://ori.hhs.gov/definition-misconduct) — تعریف جعل، تحریف و سرقت ادبی در چارچوب آمریکا.
 - [International Committee of Medical Journal Editors. Recommendations.](https://www.icmje.org/recommendations/) — نویسندگی، تعارض منافع و گزارش علمی پزشکی.
@@ -145,10 +153,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Research Misconduct & Detrimental Research Practices: Overview and Case Studies](https://www.youtube.com/watch?v=vkKDUkXNk5I) — NIH Funding.
-- [Research Misconduct: Fabrication & Falsification](https://www.youtube.com/watch?v=oLE9HzjgJf4) — Lone Star College North Harris Library.
+- [RESEARCH MISCONDUCT & DETRIMENTAL RESEARCH PRACTICES - Overview and Case Studies](https://www.youtube.com/watch?v=vkKDUkXNk5I) — NIH Funding
+- [Research Misconduct: Fabrication & Falsification](https://www.youtube.com/watch?v=oLE9HzjgJf4) — Lone Star College North Harris Library
 
-عنوان و ناشر با فرادادهٔ YouTube بررسی شدند؛ پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

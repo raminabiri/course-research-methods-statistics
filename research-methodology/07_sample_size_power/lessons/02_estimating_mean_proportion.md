@@ -107,16 +107,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 12](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 10](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Lwanga SK, Lemeshow S. Sample Size Determination in Health Studies: A Practical Manual. WHO.](https://iris.who.int/handle/10665/40062) — راهنمای سازمان جهانی بهداشت برای برآوردهای سلامت.
 - [Cochran WG. Sampling Techniques. 3rd ed. Wiley; 1977.](https://www.wiley.com/en-us/Sampling+Techniques%2C+3rd+Edition-p-9780471162407) — مرجع طراحی نمونه و تصحیح جامعهٔ محدود.
 - [Lakens D. Sample Size Justification.](https://doi.org/10.1525/collabra.33267) — توجیه ورودی‌ها و پیوند آن‌ها با هدف پژوهش.
 
 ## فیلم‌های آموزشی
 
-- [Calculating Sample Size](https://www.youtube.com/watch?v=ZdvycATHF00) — NREF؛ نمونهٔ آموزشی برای محاسبهٔ حجم نمونه.
-- [Understanding Power and Sample Size Calculations for Vision Research](https://www.youtube.com/watch?v=B_dnBP6aEyM) — Johns Hopkins Medicine؛ نمونهٔ بالینی دربارهٔ حجم نمونه و توان.
+- [Calculating Sample Size](https://www.youtube.com/watch?v=ZdvycATHF00) — NREF
+- [Understanding Power and Sample Size Calculations for Vision Research](https://www.youtube.com/watch?v=B_dnBP6aEyM) — Johns Hopkins Medicine
 
-فیلم‌ها مکمل‌اند و دامنهٔ هرکدام با موضوع این درس یکسان نیست؛ پخش در این بازبینی آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

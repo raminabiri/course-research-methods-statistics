@@ -156,17 +156,70 @@
       "url": "https://miguelhernan.org/whatifbook",
       "description": "مرجع مطالعهٔ بیشتر برای نقش‌های علّی و نمودارها",
       "verification": "صفحهٔ نویسنده و پیوند کتاب بررسی شد؛ متن کامل کتاب در این مرحله خوانده نشده است"
+    },
+    "READ-P1": {
+      "title": "Research Methods in Psychology، فصل 1",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S1": {
+      "title": "Scientific Inquiry in Social Work، فصل 1",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C7": {
+      "title": "Cochrane Handbook، فصل 7",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P4": {
+      "title": "Research Methods in Psychology، فصل 4",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S6": {
+      "title": "Scientific Inquiry in Social Work، فصل 6",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P7": {
+      "title": "Research Methods in Psychology، فصل 7",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C17": {
+      "title": "Cochrane Handbook، فصل 17",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P2": {
+      "title": "Research Methods in Psychology، فصل 2",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S8": {
+      "title": "Scientific Inquiry in Social Work، فصل 8",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C3": {
+      "title": "Cochrane Handbook، فصل 3",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "V1": {
-      "title": "Karl Popper, Science, & Pseudoscience — Crash Course Philosophy #8",
-      "provider": "Crash Course",
+      "title": "Karl Popper, Science, & Pseudoscience: Crash Course Philosophy #8",
+      "provider": "CrashCourse",
       "url": "https://www.youtube.com/watch?v=-X8Xfl0JdTQ",
       "topic": "آشنایی آغازین با ابطال‌پذیری و مرزبندی؛ جایگزین بحث تفصیلی درس نیست",
       "level": "مقدماتی",
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان در نتیجهٔ وب تأیید شد؛ صفحهٔ YouTube متن محدود نمایش داد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "CrashCourse",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "V2": {
       "title": "Understanding science: what we cannot know",
@@ -235,47 +288,52 @@
       "verification": "صفحهٔ رسمی، عنوان و معرفی دانشگاهی بررسی شد؛ پخش آزموده نشد"
     },
     "V9": {
-      "title": "Experimental Unit",
-      "provider": "British Pharmacological Society؛ معرفی در NC3Rs",
+      "title": "The importance of experimental units",
+      "provider": "British Pharmacological Society",
       "url": "https://www.youtube.com/watch?v=WQSWJLDcy5M",
       "host": "https://eda.nc3rs.org.uk/experimental-design-unit",
       "topic": "واحد آزمایشی و سطح ثبت؛ مکمل بخش پایانی درس متغیرها",
       "level": "مقدماتی و متوسط",
       "duration": "در این بررسی ثبت نشد",
-      "verification": "پیوند و عنوان در صفحهٔ رسمی NC3Rs طی بررسی پروژه تأیید شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "British Pharmacological Society",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_POPPER": {
-      "title": "Karl Popper, Science, & Pseudoscience — Crash Course Philosophy #8",
-      "provider": "Crash Course",
+      "title": "Karl Popper, Science, & Pseudoscience: Crash Course Philosophy #8",
+      "provider": "CrashCourse",
       "url": "https://www.youtube.com/watch?v=-X8Xfl0JdTQ",
       "host": "https://www.youtube.com/watch?v=-X8Xfl0JdTQ",
       "topic": "ابطال‌پذیری و مرزبندی علم",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان و صفحهٔ ناشر بررسی شد؛ پخش آزموده نشد",
-      "status": "عنوان و صفحهٔ ناشر بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان و صفحهٔ ناشر بررسی شد؛ پخش آزموده نشد",
+      "channel": "CrashCourse"
     },
     "YT_REPRO": {
       "title": "Reproducibility and Replicability in Science",
-      "provider": "National Academies of Sciences, Engineering, and Medicine",
+      "provider": "The National Academies of Sciences, Engineering, and Medicine",
       "url": "https://www.youtube.com/watch?v=Y6hhJvIZhls",
       "host": "https://www.youtube.com/watch?v=Y6hhJvIZhls",
       "topic": "تمایز بازتولید و تکرار با دادهٔ تازه",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان، سازنده و شرح فیلم در نمایهٔ وب بررسی شد؛ بازکردن مستقیم خطا داشت و پخش آزموده نشد",
-      "status": "عنوان، سازنده و شرح فیلم در نمایهٔ وب بررسی شد؛ بازکردن مستقیم خطا داشت و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان، سازنده و شرح فیلم در نمایهٔ وب بررسی شد؛ بازکردن مستقیم خطا داشت و پخش آزموده نشد",
+      "channel": "The National Academies of Sciences, Engineering, and Medicine"
     },
     "YT_INDUCTION": {
-      "title": "Hume: Skepticism and Induction, Part 1",
+      "title": "PHILOSOPHY - Epistemology: Hume's Skepticism and Induction, Part 1 [HD]",
       "provider": "Wireless Philosophy",
       "url": "https://www.youtube.com/watch?v=-QpUrSn3cWU",
       "host": "https://www.khanacademy.org/v/humes-skepticism-part-1",
@@ -283,74 +341,79 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان در صفحهٔ شریک رسمی Khan Academy و شناسه در برنامهٔ دانشگاهی بررسی شد؛ YouTube مستقیم باز نشد؛ پخش آزموده نشد",
-      "status": "عنوان در صفحهٔ شریک رسمی Khan Academy و شناسه در برنامهٔ دانشگاهی بررسی شد؛ YouTube مستقیم باز نشد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان در صفحهٔ شریک رسمی Khan Academy و شناسه در برنامهٔ دانشگاهی بررسی شد؛ YouTube مستقیم باز نشد؛ پخش آزموده نشد",
+      "channel": "Wireless Philosophy"
     },
     "YT_ONTOLOGY": {
       "title": "Ontology, Epistemology, Methodology and Methods in Research Simplified!",
-      "provider": "NurseKillam / Laura Killam",
+      "provider": "NurseKillam",
       "url": "https://www.youtube.com/watch?v=hCOsY5rkRs8",
       "host": "https://www.youtube.com/watch?v=hCOsY5rkRs8",
       "topic": "چهار لایهٔ پیش‌فرض تا روش در پژوهش",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان صفحهٔ YouTube و معرفی دانشگاهی بررسی شد؛ پخش آزموده نشد",
-      "status": "عنوان صفحهٔ YouTube و معرفی دانشگاهی بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان صفحهٔ YouTube و معرفی دانشگاهی بررسی شد؛ پخش آزموده نشد",
+      "channel": "NurseKillam"
     },
     "YT_MIXED": {
-      "title": "Creative Research Methods — Technology and mixed methods research",
-      "provider": "NCRM / Helen Kara",
+      "title": "Creative Research Methods - Technology and mixed methods research (part 2 of 3)",
+      "provider": "National Centre for Research Methods (NCRM)",
       "url": "https://www.youtube.com/watch?v=4vhXUJQecVA",
       "host": "https://repository.ncrm.ac.uk/resources/video/?id=4026",
       "topic": "تنوع روش‌ها و پیوند بخش‌های پژوهش",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان، سازنده و شناسهٔ فیلم از صفحهٔ رسمی NCRM استخراج شد؛ پخش آزموده نشد",
-      "status": "عنوان، سازنده و شناسهٔ فیلم از صفحهٔ رسمی NCRM استخراج شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان، سازنده و شناسهٔ فیلم از صفحهٔ رسمی NCRM استخراج شد؛ پخش آزموده نشد",
+      "channel": "National Centre for Research Methods (NCRM)"
     },
     "YT_QUESTION": {
       "title": "IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials",
-      "provider": "NIH VideoCast / John Powers III",
+      "provider": "NIH VideoCast",
       "url": "https://www.youtube.com/watch?v=tOj9TimZU7k",
       "host": "https://medschool.vanderbilt.edu/career-development/wp-content/uploads/sites/5/public_files/course-schedule.pdf",
       "topic": "صورت‌بندی پرسش و پیامد آن برای طراحی کارآزمایی",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "شناسه، موضوع و سخنران در برنامهٔ دانشگاهی بررسی شد؛ دسترسی مستقیم YouTube خطا داشت و پخش آزموده نشد",
-      "status": "شناسه، موضوع و سخنران در برنامهٔ دانشگاهی بررسی شد؛ دسترسی مستقیم YouTube خطا داشت و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "شناسه، موضوع و سخنران در برنامهٔ دانشگاهی بررسی شد؛ دسترسی مستقیم YouTube خطا داشت و پخش آزموده نشد",
+      "channel": "NIH VideoCast"
     },
     "YT_FINER": {
       "title": "Framework for Developing a Research Question",
-      "provider": "PearlCasts / H. Lee Higdon III",
+      "provider": "PearlCasts",
       "url": "https://www.youtube.com/watch?v=LHPe9F0LGEQ",
       "host": "https://www.youtube.com/watch?v=LHPe9F0LGEQ",
       "topic": "چارچوب PICO و FINER برای پژوهش پزشکی",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان، سخنران و شرح فیلم در نمایهٔ ناشر بررسی شد؛ پخش آزموده نشد",
-      "status": "عنوان، سخنران و شرح فیلم در نمایهٔ ناشر بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان، سخنران و شرح فیلم در نمایهٔ ناشر بررسی شد؛ پخش آزموده نشد",
+      "channel": "PearlCasts"
     },
     "YT_FRAMEWORK": {
-      "title": "How to Develop a Conceptual Framework — with a REAL Example",
+      "title": "How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓",
       "provider": "Scribbr",
       "url": "https://www.youtube.com/watch?v=MnfRdTCUIsc",
       "host": "https://www.scribbr.com/methodology/conceptual-framework/",
@@ -358,14 +421,15 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان و شناسه در نمایه‌های معرفی فیلم و صفحهٔ مرتبط سازنده بررسی شد؛ بازکردن مستقیم زمان پاسخ را گذراند و پخش آزموده نشد",
-      "status": "عنوان و شناسه در نمایه‌های معرفی فیلم و صفحهٔ مرتبط سازنده بررسی شد؛ بازکردن مستقیم زمان پاسخ را گذراند و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان و شناسه در نمایه‌های معرفی فیلم و صفحهٔ مرتبط سازنده بررسی شد؛ بازکردن مستقیم زمان پاسخ را گذراند و پخش آزموده نشد",
+      "channel": "Scribbr"
     },
     "YT_UNIT": {
-      "title": "Experimental Unit",
+      "title": "The importance of experimental units",
       "provider": "British Pharmacological Society",
       "url": "https://www.youtube.com/watch?v=WQSWJLDcy5M",
       "host": "https://eda.nc3rs.org.uk/experimental-design-unit",
@@ -373,11 +437,12 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "شناسهٔ فیلم و موضوع در صفحهٔ رسمی NC3Rs بررسی شد؛ پخش آزموده نشد",
-      "status": "شناسهٔ فیلم و موضوع در صفحهٔ رسمی NC3Rs بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "شناسهٔ فیلم و موضوع در صفحهٔ رسمی NC3Rs بررسی شد؛ پخش آزموده نشد",
+      "channel": "British Pharmacological Society"
     }
   }
 }

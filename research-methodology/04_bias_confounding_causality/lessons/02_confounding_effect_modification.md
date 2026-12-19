@@ -246,6 +246,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 7](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 12](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 25](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - Hernán MA, Robins JM. Causal Inference: What If. [کتاب آزاد](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/)
 - Greenland S, Pearl J, Robins JM. Causal diagrams for epidemiologic research. [Epidemiology, 1999](https://doi.org/10.1097/00001648-199901000-00008)
 - VanderWeele TJ, Ding P. Sensitivity Analysis in Observational Research: Introducing the E-Value. [Annals of Internal Medicine, 2017](https://doi.org/10.7326/M16-2607)
@@ -255,12 +263,11 @@
 
 ## فیلم‌های آموزشی
 
-- [How to Develop a Conceptual Framework — with a REAL Example](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr؛ نقش متغیرها در چارچوب، مکمل بحث علّی.
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ تخصیص و مقایسه، مکمل بحث کنترل در طراحی.
-- [How to Develop a Conceptual Framework — with a REAL Example](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr؛ ساخت چارچوب مفهومی، مکمل تمرین رسم گراف.
-- [IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials](https://www.youtube.com/watch?v=tOj9TimZU7k) — NIH VideoCast؛ صورت‌بندی پرسش و طرح، مکمل بحث برآورد هدف.
+- [How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
+- [IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials](https://www.youtube.com/watch?v=tOj9TimZU7k) — NIH VideoCast
 
-پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

@@ -114,6 +114,61 @@
       "url": "https://www.thematicanalysis.net/designing-for-reflexive-ta/",
       "description": "همسویی طراحی و کفایت داده با تحلیل مضمون بازاندیشانه",
       "verification": "عنوان و توضیح مرتبط در جست‌وجوی وب بررسی شد؛ بازکردن مستقیم با خطای زمان پاسخ روبه‌رو شد"
+    },
+    "READ-P9": {
+      "title": "Research Methods in Psychology، فصل 9",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S10": {
+      "title": "Scientific Inquiry in Social Work، فصل 10",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C16": {
+      "title": "Cochrane Handbook، فصل 16",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M11": {
+      "title": "Project Management، فصل 11",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P8": {
+      "title": "Research Methods in Psychology، فصل 8",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C23": {
+      "title": "Cochrane Handbook، فصل 23",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P7": {
+      "title": "Research Methods in Psychology، فصل 7",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S13": {
+      "title": "Scientific Inquiry in Social Work، فصل 13",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P6": {
+      "title": "Research Methods in Psychology، فصل 6",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S12": {
+      "title": "Scientific Inquiry in Social Work، فصل 12",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C8": {
+      "title": "Cochrane Handbook، فصل 8",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
@@ -174,14 +229,18 @@
       "status": "پیوند و عنوان در صفحهٔ دانشگاه تأیید شد؛ بازکردن مستقیم خطای حافظهٔ واسط داشت؛ پخش آزموده نشد"
     },
     "V7": {
-      "title": "Experimental Unit",
-      "provider": "British Pharmacological Society؛ معرفی در NC3Rs",
+      "title": "The importance of experimental units",
+      "provider": "British Pharmacological Society",
       "url": "https://www.youtube.com/watch?v=WQSWJLDcy5M",
       "host": "https://eda.nc3rs.org.uk/experimental-design-unit",
       "topic": "واحد آزمایشی و تکرار",
       "level": "مقدماتی و متوسط",
       "duration": "ثبت نشد",
-      "status": "شناسهٔ فیلم از صفحهٔ رسمی NC3Rs استخراج شد؛ پخش مستقیم آزموده نشد"
+      "status": "شناسهٔ فیلم از صفحهٔ رسمی NC3Rs استخراج شد؛ پخش مستقیم آزموده نشد",
+      "channel": "British Pharmacological Society",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "V8": {
       "title": "Who decides what treatment I get? (randomisation)",
@@ -193,7 +252,7 @@
       "status": "صفحهٔ رسمی دارای فیلم و زبان‌ها بررسی شد؛ پخش آزموده نشد"
     },
     "YT_RANDOM": {
-      "title": "Techniques for random sampling and avoiding bias",
+      "title": "Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy",
       "provider": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=PdXDLNNXPik",
       "host": "https://www.youtube.com/watch?v=PdXDLNNXPik",
@@ -201,29 +260,31 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان، سازنده و صفحهٔ YouTube بررسی شد؛ پخش آزموده نشد",
-      "status": "عنوان، سازنده و صفحهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان، سازنده و صفحهٔ YouTube بررسی شد؛ پخش آزموده نشد",
+      "channel": "Khan Academy"
     },
     "YT_COMPLEX": {
       "title": "Introduction to Complex Samples",
-      "provider": "NCRM / Roxanne Connelly",
+      "provider": "National Centre for Research Methods (NCRM)",
       "url": "https://www.youtube.com/watch?v=6RuRSZIUcn8",
       "host": "https://repository.ncrm.ac.uk/resources/video/?id=4512",
       "topic": "خوشه، طرح پیچیده و پیامد آن برای تحلیل",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان و شناسه از صفحهٔ رسمی NCRM استخراج شد؛ YouTube مستقیم خطا داشت و پخش آزموده نشد",
-      "status": "عنوان و شناسه از صفحهٔ رسمی NCRM استخراج شد؛ YouTube مستقیم خطا داشت و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان و شناسه از صفحهٔ رسمی NCRM استخراج شد؛ YouTube مستقیم خطا داشت و پخش آزموده نشد",
+      "channel": "National Centre for Research Methods (NCRM)"
     },
     "YT_SYSTEMATIC": {
-      "title": "Systematic random sampling",
+      "title": "Systematic random sampling | AP Statistics | Khan Academy",
       "provider": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=TrOS8OnM1u4",
       "host": "https://www.youtube.com/watch?v=TrOS8OnM1u4",
@@ -231,59 +292,55 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان و سازنده در نمایهٔ ناشر و درس رسمی Khan Academy بررسی شد؛ پخش آزموده نشد",
-      "status": "عنوان و سازنده در نمایهٔ ناشر و درس رسمی Khan Academy بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان و سازنده در نمایهٔ ناشر و درس رسمی Khan Academy بررسی شد؛ پخش آزموده نشد",
+      "channel": "Khan Academy"
     },
     "YT_WEIGHTS": {
-      "title": "What is Survey Weights?",
-      "provider": "NCRM / Natalie Shlomo",
+      "title": "What is Survey Weights? by Natalie Shlomo",
+      "provider": "methodsMcr",
       "url": "https://www.youtube.com/watch?v=ZAeWaB7JYn4",
       "host": "https://repository.ncrm.ac.uk/resources/video/?id=9593",
       "topic": "وزن پیمایش و بی‌پاسخی",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان و شناسه از صفحهٔ رسمی NCRM استخراج شد؛ YouTube مستقیم خطا داشت و پخش آزموده نشد",
-      "status": "عنوان و شناسه از صفحهٔ رسمی NCRM استخراج شد؛ YouTube مستقیم خطا داشت و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان و شناسه از صفحهٔ رسمی NCRM استخراج شد؛ YouTube مستقیم خطا داشت و پخش آزموده نشد",
+      "channel": "methodsMcr"
     },
     "YT_QUAL": {
-      "title": "Qualitative Sampling",
-      "provider": "Chris Flipp",
-      "url": "https://www.youtube.com/watch?v=-Dn4u9DPmDs",
-      "host": "https://study.sagepub.com/bloomberg4e/student-resources/additional-online-dissertation-resources",
-      "topic": "انتخاب نمونه در پژوهش کیفی",
-      "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
-      "language": "English",
-      "platform": "YouTube",
-      "checked_on": "2026-11-14",
-      "playback_verified": false,
-      "duration": "در این بررسی ثبت نشد",
-      "verification": "شناسه و موضوع در صفحهٔ ناشر SAGE و برنامهٔ University of Florida بررسی شد؛ پخش آزموده نشد",
-      "status": "شناسه و موضوع در صفحهٔ ناشر SAGE و برنامهٔ University of Florida بررسی شد؛ پخش آزموده نشد"
+      "url": "https://www.youtube.com/watch?v=5zFcC10vOVY",
+      "title": "Thematic analysis - an introduction",
+      "channel": "Professor Victoria Clarke",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_PURPOSIVE": {
-      "title": "Qualitative Sampling Techniques: Convenience, Purposive, Snowball & Quota",
-      "provider": "Research on Wheels",
+      "title": "QUALITATIVE SAMPLING TECHNIQUES, CONVENIENCE, PURPOSIVE, SNOWBALL & QUOTA",
+      "provider": "RESEARCH ON WHEELS",
       "url": "https://www.youtube.com/watch?v=X_ufLyJbQjU",
       "host": "https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/sample-size-and-sampling-techniques/",
       "topic": "گونه‌های انتخاب غیراحتمالی؛ معیار کفایت مطابق توضیح همین درس بررسی شود",
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان و شناسه در منبع آموزشی دانشگاهی بررسی شد؛ YouTube مستقیم محدودیت دسترسی داشت و پخش آزموده نشد",
-      "status": "عنوان و شناسه در منبع آموزشی دانشگاهی بررسی شد؛ YouTube مستقیم محدودیت دسترسی داشت و پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان و شناسه در منبع آموزشی دانشگاهی بررسی شد؛ YouTube مستقیم محدودیت دسترسی داشت و پخش آزموده نشد",
+      "channel": "RESEARCH ON WHEELS"
     },
     "YT_UNIT": {
-      "title": "Experimental Unit",
+      "title": "The importance of experimental units",
       "provider": "British Pharmacological Society",
       "url": "https://www.youtube.com/watch?v=WQSWJLDcy5M",
       "host": "https://eda.nc3rs.org.uk/experimental-design-unit",
@@ -291,14 +348,15 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "شناسهٔ فیلم و موضوع در صفحهٔ رسمی NC3Rs بررسی شد؛ پخش آزموده نشد",
-      "status": "شناسهٔ فیلم و موضوع در صفحهٔ رسمی NC3Rs بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "شناسهٔ فیلم و موضوع در صفحهٔ رسمی NC3Rs بررسی شد؛ پخش آزموده نشد",
+      "channel": "British Pharmacological Society"
     },
     "YT_EXPERIMENT": {
-      "title": "Introduction to experimental design",
+      "title": "Introduction to experimental design | High school biology | Khan Academy",
       "provider": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=ceWyayKg3QY",
       "host": "https://www.youtube.com/watch?v=ceWyayKg3QY",
@@ -306,11 +364,12 @@
       "level": "مقدماتی و متوسط؛ بخش تکمیلی با توجه به درس",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-14",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
       "duration": "در این بررسی ثبت نشد",
-      "verification": "عنوان، سازنده و شرح فیلم در نمایهٔ YouTube بررسی شد؛ پخش آزموده نشد",
-      "status": "عنوان، سازنده و شرح فیلم در نمایهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "status": "عنوان، سازنده و شرح فیلم در نمایهٔ YouTube بررسی شد؛ پخش آزموده نشد",
+      "channel": "Khan Academy"
     }
   }
 }

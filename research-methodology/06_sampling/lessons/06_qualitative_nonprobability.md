@@ -144,6 +144,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 7](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 13](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 16](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Statistics Canada. Non-probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/nonprob/5214898-eng.htm) — راهنمای باز؛ روش‌های غیراحتمالی.
 - [Malterud K, Siersma VD, Guassora AD. Sample Size in Qualitative Interview Studies: Guided by Information Power. Qual Health Res. 2016;26(13):1753–1760. doi:10.1177/1049732315617444.](https://pubmed.ncbi.nlm.nih.gov/26613970/) — مقالهٔ چارچوب قدرت اطلاعاتی.
 - [Moser A, Korstjens I. Series: Practical guidance to qualitative research. Part 3: Sampling, data collection and analysis. Eur J Gen Pract. 2018;24(1):9–18. doi:10.1080/13814788.2017.1375091.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5774281/) — راهنمای پژوهش کیفی.
@@ -155,12 +163,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Qualitative Sampling](https://www.youtube.com/watch?v=-Dn4u9DPmDs) — Chris Flipp؛ زبان انگلیسی؛ موضوع: انتخاب نمونه در پژوهش کیفی.
-  [صفحهٔ معرفی و بررسی پیوند](https://study.sagepub.com/bloomberg4e/student-resources/additional-online-dissertation-resources).
-- [Qualitative Sampling Techniques: Convenience, Purposive, Snowball & Quota](https://www.youtube.com/watch?v=X_ufLyJbQjU) — Research on Wheels؛ زبان انگلیسی؛ موضوع: گونه‌های انتخاب غیراحتمالی؛ معیار کفایت مطابق توضیح همین درس بررسی شود.
-  [صفحهٔ معرفی و بررسی پیوند](https://advancing-evidence-based-nursing-research.pressbooks.tru.ca/chapter/sample-size-and-sampling-techniques/).
+- [Thematic analysis - an introduction](https://www.youtube.com/watch?v=5zFcC10vOVY) — Professor Victoria Clarke
+- [QUALITATIVE SAMPLING TECHNIQUES, CONVENIENCE, PURPOSIVE, SNOWBALL & QUOTA](https://www.youtube.com/watch?v=X_ufLyJbQjU) — RESEARCH ON WHEELS
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

@@ -111,6 +111,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Project Management، فصل 16](https://opentextbc.ca/projectmanagement/)
+- [Cochrane Handbook، فصل 5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [کاربرگ‌های PM²، کمیسیون اروپا](https://pm2.europa.eu/pm2-artefacts_en)
 - [جعبه‌ابزار پژوهش بالینی NCCIH](https://www.nccih.nih.gov/grants/toolbox)
 - [فرم‌های گردآوری و ثبت انحراف NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
@@ -118,11 +126,11 @@
 
 ## فیلم‌های آموزشی
 
-- [وابستگی کارها و مسیر بحرانی در MS Project](https://www.youtube.com/watch?v=idlVvooq3qY)
-- [درس‌آموخته‌های جذب و نگهداشت در PROMETHEUS](https://www.youtube.com/watch?v=FnEoVa03iak)
-- [راهبردهای جذب و نگهداشت در پروژهٔ PRESS](https://www.youtube.com/watch?v=lZY41asYZJ8)
+- [MS Project For Beginners, Task Relationships, Work Breakdown Structure, Intro to Critical Path Setup](https://www.youtube.com/watch?v=idlVvooq3qY) — Tom Stephenson
+- [Studies Within A Trial to test recruitment and retention strategies: lessons learnt from PROMETHEUS](https://www.youtube.com/watch?v=FnEoVa03iak) — HRB TMRN
+- [Reducing barriers to SWAT adoption: practical recruitment and retention resources from PRESS](https://www.youtube.com/watch?v=lZY41asYZJ8) — HRB TMRN
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

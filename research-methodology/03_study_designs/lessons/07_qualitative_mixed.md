@@ -134,14 +134,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 7](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 13](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 17](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - Tong A, et al. COREQ: a 32-item checklist for interviews and focus groups. [International Journal for Quality in Health Care](https://doi.org/10.1093/intqhc/mzm042)
 - O’Brien BC, et al. Standards for Reporting Qualitative Research (SRQR). [Academic Medicine](https://doi.org/10.1097/ACM.0000000000000388)
 - Fetters MD, Curry LA, Creswell JW. Achieving integration in mixed methods designs. [Health Services Research](https://doi.org/10.1111/1475-6773.12117)
 
 ## فیلم‌های آموزشی
 
-- [Creative Research Methods — Technology and mixed methods research](https://www.youtube.com/watch?v=4vhXUJQecVA) — NCRM / Helen Kara؛ نمونه‌هایی از پیوند روش‌ها.
-- [Qualitative Sampling](https://www.youtube.com/watch?v=-Dn4u9DPmDs) — Chris Flipp؛ نمونه‌گیری کیفی به‌عنوان مکمل این درس.
+- [Creative Research Methods - Technology and mixed methods research (part 2 of 3)](https://www.youtube.com/watch?v=4vhXUJQecVA) — National Centre for Research Methods (NCRM)
+- [Thematic analysis - an introduction](https://www.youtube.com/watch?v=5zFcC10vOVY) — Professor Victoria Clarke
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

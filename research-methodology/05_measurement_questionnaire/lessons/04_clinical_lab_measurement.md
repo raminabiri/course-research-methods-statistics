@@ -129,6 +129,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 5](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 14](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - Clinical and Laboratory Standards Institute. Quality Management System: A Model for Laboratory Services. [فهرست استانداردها](https://clsi.org/standards/products/quality-management-systems/)
 - Bland JM, Altman DG. Statistical methods for assessing agreement between two methods of clinical measurement. [The Lancet, 1986](https://doi.org/10.1016/S0140-6736(86)90837-8)
 - Lazic SE, et al. What exactly is ‘N’ in cell culture and animal experiments? [PLOS Biology, 2018](https://doi.org/10.1371/journal.pbio.2005282)
@@ -136,8 +144,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ واحد آزمایشی و تکرار.
-- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — National Academies؛ تکرارپذیری روش و گزارش.
+- [The importance of experimental units](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

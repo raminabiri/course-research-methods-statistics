@@ -1,0 +1,76 @@
+Synthetic participants: 400 
+Duplicate participant identifiers: 0 
+Missing week-12 outcomes: 21 
+
+Missing week-12 outcomes by group:
+              outcome_missing
+group          FALSE TRUE
+  control        186   14
+  intervention   193    7
+
+Mean baseline pressure by observed follow-up status:
+   FALSE     TRUE 
+141.1269 146.4381 
+
+Descriptive model of follow-up missingness (not a test of MCAR/MAR/MNAR):
+                     Estimate Std. Error    z value   Pr(>|z|)
+(Intercept)       -6.15810731 2.83550597 -2.1717843 0.02987194
+groupintervention -0.73558645 0.48449486 -1.5182544 0.12895028
+age_years         -0.02043711 0.02041202 -1.0012289 0.31671616
+baseline_sbp_mmhg  0.03001343 0.01785842  1.6806322 0.09283438
+site_idS02        -0.19666747 0.78249542 -0.2513337 0.80155612
+site_idS03         1.01323698 0.62831187  1.6126338 0.10682409
+site_idS04         0.32546700 0.69855368  0.4659155 0.64127597
+
+Complete-case Welch t-test (demonstration only):
+
+	Welch Two Sample t-test
+
+data:  week12_sbp_mmhg by group
+t = 2.9992, df = 372.95, p-value = 0.002888
+alternative hypothesis: true difference in means between group control and group intervention is not equal to 0
+95 percent confidence interval:
+ 1.611752 7.748441
+sample estimates:
+     mean in group control mean in group intervention 
+                  139.7941                   135.1140 
+
+
+Complete-case adjusted linear model (demonstration only):
+
+Call:
+lm(formula = week12_sbp_mmhg ~ group + baseline_sbp_mmhg + age_years + 
+    site_id, data = complete)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-23.2856  -5.6662  -0.5989   5.1325  23.0380 
+
+Coefficients:
+                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)        6.90503    5.53133   1.248   0.2127    
+groupintervention -2.22675    0.90842  -2.451   0.0147 *  
+baseline_sbp_mmhg  0.95651    0.03476  27.519   <2e-16 ***
+age_years         -0.05634    0.04175  -1.350   0.1780    
+site_idS02        -1.44214    1.26013  -1.144   0.2532    
+site_idS03         0.13690    1.28089   0.107   0.9149    
+site_idS04         0.55635    1.26917   0.438   0.6614    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 8.724 on 372 degrees of freedom
+Multiple R-squared:  0.6812,	Adjusted R-squared:  0.676 
+F-statistic: 132.5 on 6 and 372 DF,  p-value: < 2.2e-16
+
+
+95% confidence intervals for model coefficients:
+                       2.5 %      97.5 %
+(Intercept)       -3.9715678 17.78163182
+groupintervention -4.0130311 -0.44047409
+baseline_sbp_mmhg  0.8881666  1.02486044
+age_years         -0.1384348  0.02574696
+site_idS02        -3.9200040  1.03572094
+site_idS03        -2.3817817  2.65558663
+site_idS04        -1.9392907  3.05198557
+
+Interpret the complete-case results only under justified assumptions; this script does not perform multiple imputation or MNAR sensitivity analysis.

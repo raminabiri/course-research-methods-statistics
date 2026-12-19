@@ -117,6 +117,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 13](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - Collins GS, et al. TRIPOD+AI statement. [BMJ](https://doi.org/10.1136/bmj-2023-078378)
 - PROBAST. Prediction model Risk Of Bias ASsessment Tool. [ابزار و راهنما](https://www.probast.org/)
 - Brazma A, et al. Minimum information about a microarray experiment (MIAME). [راهنمای GEO/NLM](https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html)
@@ -124,8 +132,10 @@
 
 ## فیلم‌های آموزشی
 
-- [How to Develop a Conceptual Framework — with a REAL Example](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr؛ چارچوب مفهومی و نقش متغیرها؛ مکمل تعریف مسئلهٔ پیش‌بینی.
-- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — National Academies؛ بازتولیدپذیری؛ مکمل بحث اعتبارسنجی.
+- [How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

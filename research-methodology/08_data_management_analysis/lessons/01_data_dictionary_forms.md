@@ -213,6 +213,14 @@ python3 summarize.py review.csv
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 12](https://opentextbc.ca/researchmethods/)
+- [Cochrane Handbook، فصل 5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [Wickham H. Tidy Data. Journal of Statistical Software. 2014;59(10).](https://doi.org/10.18637/jss.v059.i10) — ساختاردهی داده برای تحلیل.
 - [Harris PA, et al. Research electronic data capture (REDCap). Journal of Biomedical Informatics. 2009;42(2):377–381.](https://doi.org/10.1016/j.jbi.2008.08.010) — سامانه و گردش کار گردآوری داده.
 - [NIH. Data Management and Sharing Policy.](https://sharing.nih.gov/data-management-and-sharing-policy) — سیاست مدیریت و اشتراک‌گذاری داده.
@@ -222,12 +230,12 @@ python3 summarize.py review.csv
 
 ## فیلم‌های آموزشی
 
-- [Guide on how to input data into REDCap](https://www.youtube.com/watch?v=tVd_VH3sdnM) — NIHR Global Health Research Unit on Global Surgery؛ ورود داده.
-- [REDCap Training Series - REDCap Beginner Course](https://www.youtube.com/watch?v=PL7VjUB_-8g) — UA CB2: REDCap؛ معرفی گردش کار REDCap.
-- [Missing Data Assumptions (MCAR, MAR, MNAR)](https://www.youtube.com/watch?v=YpqUbirqFxQ) — Stats with Mia؛ معرفی فرض‌های دادهٔ گمشده.
-- [Missing Data Mechanisms](https://www.youtube.com/watch?v=XnnA9z7lv4Q) — ritvikmath؛ سازوکارهای نبود داده.
+- [Guide on how to input data into REDCap](https://www.youtube.com/watch?v=tVd_VH3sdnM) — NIHR Global Health Research Unit on Global Surgery
+- [REDCap Training Series - REDCap Beginner Course](https://www.youtube.com/watch?v=PL7VjUB_-8g) — UA CB2: REDCap
+- [Missing Data Assumptions (MCAR, MAR, MNAR)](https://www.youtube.com/watch?v=YpqUbirqFxQ) — Stats with Mia
+- [Missing Data Mechanisms](https://www.youtube.com/watch?v=XnnA9z7lv4Q) — ritvikmath
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

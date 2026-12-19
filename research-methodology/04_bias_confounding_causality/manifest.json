@@ -23,7 +23,10 @@
         "SELECTION_HERNAN",
         "COCHRANE_ROB",
         "STROBE",
-        "MODERN_EPI"
+        "MODERN_EPI",
+        "READ-P5",
+        "READ-S9",
+        "READ-C7"
       ],
       "videos": [
         "YT_RANDOM",
@@ -78,7 +81,10 @@
         "MODERN_EPI",
         "TARGET_TRIAL",
         "TEXTOR_DAG",
-        "DAGITTY"
+        "DAGITTY",
+        "READ-P7",
+        "READ-S12",
+        "READ-C25"
       ],
       "videos": [
         "YT_FRAMEWORK",
@@ -131,7 +137,10 @@
         "SHADISH",
         "HERNAN_WHATIF",
         "E_VALUE",
-        "STUART_GENERALIZABILITY"
+        "STUART_GENERALIZABILITY",
+        "READ-P6",
+        "READ-S10",
+        "READ-C16"
       ],
       "videos": [
         "YT_REPRO",

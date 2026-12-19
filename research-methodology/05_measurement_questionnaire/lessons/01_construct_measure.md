@@ -128,14 +128,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 5](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 18](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - DeVellis RF, Thorpe CT. Scale Development: Theory and Applications. [صفحهٔ ناشر](https://us.sagepub.com/en-us/nam/scale-development/book269156)
 - AERA, APA, NCME. Standards for Educational and Psychological Testing. [وبگاه رسمی استانداردها](https://www.testingstandards.net/)
 - Mokkink LB, et al. The COSMIN study reached international consensus on taxonomy, terminology, and definitions of measurement properties for health-related patient-reported outcomes. [Journal of Clinical Epidemiology, 2010](https://doi.org/10.1016/j.jclinepi.2010.02.006)
 
 ## فیلم‌های آموزشی
 
-- [How to Develop a Conceptual Framework — with a REAL Example](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr؛ پیوند سازه و متغیر در چارچوب مفهومی.
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ واحد سنجش و آزمایش، مکمل بحث سنجه.
+- [How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr
+- [The importance of experimental units](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

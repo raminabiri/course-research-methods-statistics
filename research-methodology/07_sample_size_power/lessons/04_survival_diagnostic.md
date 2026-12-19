@@ -107,16 +107,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 13](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Schoenfeld DA. Sample-Size Formula for the Proportional-Hazards Regression Model. Biometrics. 1983;39(2):499–503.](https://doi.org/10.2307/2531021) — شمار رویداد برای آزمون نسبت مخاطره.
 - [Buderer NM. Statistical Methodology: I. Incorporating the Prevalence of Disease into the Sample Size Calculation for Sensitivity and Specificity. Acad Emerg Med. 1996;3(9):895–900.](https://doi.org/10.1111/j.1553-2712.1996.tb03538.x) — محاسبهٔ نمونه برای دقت تشخیصی و شیوع.
 - [STARD 2015: An Updated List of Essential Items for Reporting Diagnostic Accuracy Studies.](https://doi.org/10.1136/bmj.h5527) — چک‌لیست گزارش پژوهش دقت تشخیصی.
 
 ## فیلم‌های آموزشی
 
-- [Understanding Power and Sample Size Calculations for Vision Research](https://www.youtube.com/watch?v=B_dnBP6aEyM) — Johns Hopkins Medicine؛ نمونهٔ پژوهش بالینی.
-- [Calculating Sample Size](https://www.youtube.com/watch?v=ZdvycATHF00) — NREF؛ نمونهٔ محاسبهٔ حجم نمونه.
+- [Understanding Power and Sample Size Calculations for Vision Research](https://www.youtube.com/watch?v=B_dnBP6aEyM) — Johns Hopkins Medicine
+- [Calculating Sample Size](https://www.youtube.com/watch?v=ZdvycATHF00) — NREF
 
-این فیلم‌ها محاسبهٔ دقیق بقا یا تشخیص را جایگزین نمی‌کنند؛ منبع‌های مکتوب و فرض‌های درس را دنبال کنید. پخش آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

@@ -1,0 +1,1 @@
+Wrote 400 synthetic rows to <course>/08_data_management_analysis/data/synthetic_followup.csv; missing week-12 outcomes: 21

@@ -28,7 +28,10 @@
       "references": [
         "M14-L01-R1",
         "M14-L01-R2",
-        "M14-L01-R3"
+        "M14-L01-R3",
+        "READ-P1",
+        "READ-S5",
+        "READ-C7"
       ],
       "videos": [
         "M14-L01-V1",
@@ -67,7 +70,10 @@
       "references": [
         "M14-L02-R1",
         "M14-L02-R2",
-        "M14-L02-R3"
+        "M14-L02-R3",
+        "READ-M11",
+        "READ-S5",
+        "READ-P3"
       ],
       "videos": [
         "M14-L02-V1",

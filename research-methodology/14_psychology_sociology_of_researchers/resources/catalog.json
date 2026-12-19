@@ -36,32 +36,68 @@
       "url": "https://adphealth.org/irtoolkit/",
       "language": "en",
       "verification": "نشانی و دامنهٔ راهنمای سازمانی ثبت شد."
+    },
+    "READ-P1": {
+      "title": "Research Methods in Psychology، فصل 1",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S5": {
+      "title": "Scientific Inquiry in Social Work، فصل 5",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C7": {
+      "title": "Cochrane Handbook، فصل 7",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M11": {
+      "title": "Project Management، فصل 11",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P3": {
+      "title": "Research Methods in Psychology، فصل 3",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "M14-L01-V1": {
-      "title": "جلسهٔ نمونهٔ داوری NIH برای بررسی شیوهٔ گفت‌وگو",
-      "url": "https://www.youtube.com/watch?v=Vx6qO8z9swQ",
-      "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=51GpdIlKzRY",
+      "title": "Responding to Reviewer Comments",
+      "channel": "OSU Center for Clinical and Translational Science",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M14-L01-V2": {
-      "title": "گردش کار جذب و همکاری در پروژهٔ PRESS",
+      "title": "Reducing barriers to SWAT adoption: practical recruitment and retention resources from PRESS",
       "url": "https://www.youtube.com/watch?v=lZY41asYZJ8",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "HRB TMRN",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M14-L02-V1": {
-      "title": "گردش کار جذب و همکاری در پروژهٔ PRESS",
+      "title": "Reducing barriers to SWAT adoption: practical recruitment and retention resources from PRESS",
       "url": "https://www.youtube.com/watch?v=lZY41asYZJ8",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "HRB TMRN",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M14-L02-V2": {
-      "title": "تقسیم کار به بسته‌های قابل تحویل",
+      "title": "How to Create a Work Breakdown Structure: A WBS Masterclass",
       "url": "https://www.youtube.com/watch?v=PyR2VLP3xnA",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Online PM Courses - Mike Clayton",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

@@ -112,6 +112,14 @@ CRediT یک زبان ساختاریافته برای شرح ۱۴ نوع سهم،
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 16](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 15](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - [ICMJE. Recommendations.](https://www.icmje.org/recommendations/) — نویسندگی، تعارض منافع، ارسال و تصحیح پس از انتشار؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
 - [COPE. Core practices.](https://publicationethics.org/core-practices) — اصول درستکاری نشر، داوری و رسیدگی به نگرانی‌ها؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
 - [NISO. Contributor Role Taxonomy (CRediT).](https://credit.niso.org/) — ۱۴ نقش مشارکت و مرز آن با معیار نویسندگی؛ صفحهٔ رسمی بررسی شد.
@@ -119,10 +127,10 @@ CRediT یک زبان ساختاریافته برای شرح ۱۴ نوع سهم،
 
 ## فیلم‌های آموزشی
 
-- [Responding to Journal Peer Reviewers Webinar](https://www.youtube.com/watch?v=q0c_XYP9Rhc) — TCORS CAsToR: University of Michigan, Georgetown & Rutgers.
-- [Responding to Reviewer Comments](https://www.youtube.com/watch?v=51GpdIlKzRY) — OSU Center for Clinical and Translational Science.
+- [Responding to Journal Peer Reviewers Webinar](https://www.youtube.com/watch?v=q0c_XYP9Rhc) — TCORS CAsToR: U of Michigan, Georgetown & Rutgers
+- [Responding to Reviewer Comments](https://www.youtube.com/watch?v=51GpdIlKzRY) — OSU Center for Clinical and Translational Science
 
-عنوان و ناشر در فرادادهٔ YouTube بررسی شدند؛ پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

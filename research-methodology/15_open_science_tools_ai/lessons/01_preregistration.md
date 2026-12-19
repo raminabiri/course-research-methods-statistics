@@ -83,6 +83,14 @@
 
 **بازبینی پیشرفته** — در [راهنمای OSF](https://help.osf.io/article/330-registrations) تفاوت ثبت و پیش‌ثبت را بخوانید. تحلیل تازه را از برنامهٔ پیشین جدا گزارش کنید.
 
+### از خواندن جدول تا دفاع از تصمیم
+
+**تعریف موفقیت** — به [جدول اجرا](../code/practice.txt) نگاه کنید. در ۸ مورد اجرا پایان نیافته است. خانهٔ تطابق در این ردیف‌ها با `NA` مشخص شده است، چون خروجی آمادهٔ مقایسه نیست. از ۱۶ اجرای کامل، ۸ مورد با مرجع همخوان‌اند. سهم تطابق در اجراهای کامل ۰٫۵ است. سهم اجرای موفق و همخوان در کل تلاش‌ها نزدیک ۰٫۳۳۳ است. این دو پاسخ برای دو پرسش متفاوت‌اند.
+
+**ردیابی شکست** — برای اجرای ناتمام، نخست فرمان و پیام خطا را نگه دارید. برای اجرای کامل ولی ناهمخوان، نسخهٔ ورودی و خروجی نخستین تبدیل را کنار مرجع بگذارید. تغییر هم‌زمان کد و داده یافتن علت را دشوار می‌کند. هر بار یک جزء را برگردانید و نتیجه را در گزارش اجرا ثبت کنید.
+
+**ملاک پیشینی** — پیش از دیدن خروجی مشخص کنید همخوانی به چه معناست. برای جدول شمارش، یکسانی شناسه‌ها و شمار هر دسته بررسی شود. برای خروجی اعشاری، پیش از تحلیل، دامنهٔ اختلاف پذیرفتنی را بر پایهٔ دقت سنجش توجیه کنید. تغییر معیار پس از دیدن اختلاف‌ها نیازمند توضیح جداگانه است. برای تمرین انتقال این تصمیم به پروتکل، [پروندهٔ پایانی](../../16_capstone_project/lessons/03_final_research_package.md) را بخوانید.
+
 ## واژه‌نامهٔ کوتاه
 
 | واژه | معنا |
@@ -93,16 +101,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Cochrane Handbook، فصل 1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [راهنمای ثبت OSF](https://help.osf.io/article/330-registrations)
 - [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
 - [راهنماهای گزارش پژوهش EQUATOR](https://equator-network.org/about/reporting-guidelines.html)
 
 ## فیلم‌های آموزشی
 
-- [ثبت و ثبت پیشینی](https://www.youtube.com/watch?v=1fsqW-9MwNw)
-- [ثبت پیشینی و بازبینی برنامه](https://www.youtube.com/watch?v=NzZTtB2qkmg)
+- [Registration & Preregistration](https://www.youtube.com/watch?v=1fsqW-9MwNw) — Center for Open Science
+- [Preregistration: A Plan, Not a Prison](https://www.youtube.com/watch?v=NzZTtB2qkmg) — Center for Open Science
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

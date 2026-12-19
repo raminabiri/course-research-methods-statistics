@@ -2,6 +2,8 @@
 
 # فیلم‌های آموزشی ماژول ۱۰
 
+[فهرست به‌روز عنوان‌ها و ناشران](../../reports/videos.md) · بخش زیر سابقهٔ بررسی پیشین است.
+
 ## بیان مسئله و هدف‌ها
 
 - [How To Write A Strong Research Proposal](https://www.youtube.com/watch?v=Hp8eCzYYxbg) — Dr Amina Yonis.

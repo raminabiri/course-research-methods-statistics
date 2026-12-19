@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" font-family="Tahoma,sans-serif" font-size="21" fill="#114550">
+<rect width="820" height="310" rx="14" fill="#f3fbfa"/>
+<path d="M50 52v235" stroke="#bfd3ce"/>
+<text x="50" y="35" text-anchor="middle">01-01</text>
+<path d="M140 52v235" stroke="#bfd3ce"/>
+<text x="140" y="35" text-anchor="middle">01-02</text>
+<path d="M230 52v235" stroke="#bfd3ce"/>
+<text x="230" y="35" text-anchor="middle">01-03</text>
+<path d="M320 52v235" stroke="#bfd3ce"/>
+<text x="320" y="35" text-anchor="middle">01-04</text>
+<path d="M410 52v235" stroke="#bfd3ce"/>
+<text x="410" y="35" text-anchor="middle">01-05</text>
+<path d="M500 52v235" stroke="#bfd3ce"/>
+<text x="500" y="35" text-anchor="middle">01-06</text>
+<path d="M590 52v235" stroke="#bfd3ce"/>
+<text x="590" y="35" text-anchor="middle">01-07</text>
+<text x="790" y="88" text-anchor="end">طراحی فرم</text>
+<rect x="50" y="67" width="270" height="28" rx="5" fill="#16776e"/>
+<text x="790" y="145" text-anchor="end">بازخوانی</text>
+<rect x="320" y="124" width="180" height="28" rx="5" fill="#16776e"/>
+<text x="790" y="202" text-anchor="end">راهنمای ثبت</text>
+<rect x="320" y="181" width="270" height="28" rx="5" fill="#16776e"/>
+<text x="790" y="259" text-anchor="end">تحویل</text>
+<path transform="translate(590 252)" d="M0 -16L16 0L0 16L-16 0Z" fill="#b14b1d"/>
+</svg>

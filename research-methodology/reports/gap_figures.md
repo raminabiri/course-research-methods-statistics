@@ -58,3 +58,5 @@
 - M16-L03 (1) 16_capstone_project/assets/figures/03_final_research_package.svg
 
 افزون بر فایل‌ها، نمودار گانت در متن درس‌های M10-L03، M12-L01 و M13-L01 آمده است.
+
+نمای آفلاین گانت از همان برنامه در `10_proposal_writing/assets/figures/calendar.svg` ساخته می‌شود.

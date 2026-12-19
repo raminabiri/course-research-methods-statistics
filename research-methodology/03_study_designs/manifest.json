@@ -28,7 +28,10 @@
         "NHANES",
         "COHORT_GRIMES",
         "CASE_CONTROL_GRIMES",
-        "HERNAN"
+        "HERNAN",
+        "READ-P7",
+        "READ-S11",
+        "READ-C25"
       ],
       "videos": [
         "YT_RANDOM",
@@ -80,7 +83,10 @@
       "references": [
         "CONSORT2025",
         "ICH_E9R1",
-        "PRECIS2"
+        "PRECIS2",
+        "READ-P6",
+        "READ-S12",
+        "READ-C8"
       ],
       "videos": [
         "YT_QUESTION",
@@ -128,7 +134,10 @@
       "references": [
         "ARRIVE2",
         "LAZIC",
-        "SUPERPLOTS"
+        "SUPERPLOTS",
+        "READ-P8",
+        "READ-S12",
+        "READ-M14"
       ],
       "videos": [
         "YT_UNIT",
@@ -176,7 +185,10 @@
       "references": [
         "STARD",
         "QUADAS2",
-        "COCHRANE_DTA"
+        "COCHRANE_DTA",
+        "READ-P5",
+        "READ-S9",
+        "READ-C6"
       ],
       "videos": [
         "YT_RANDOM",
@@ -225,7 +237,10 @@
         "TRIPODAI",
         "PROBAST",
         "MIAME",
-        "RILEY"
+        "RILEY",
+        "READ-P13",
+        "READ-S9",
+        "READ-D"
       ],
       "videos": [
         "YT_FRAMEWORK",
@@ -273,7 +288,10 @@
       "references": [
         "COREQ",
         "SRQR",
-        "FETTERS"
+        "FETTERS",
+        "READ-P7",
+        "READ-S13",
+        "READ-C17"
       ],
       "videos": [
         "YT_MIXED",
@@ -322,7 +340,10 @@
         "CFIR",
         "REAIM",
         "PROCTOR",
-        "STARI"
+        "STARI",
+        "READ-P7",
+        "READ-S15",
+        "READ-C17"
       ],
       "videos": [
         "YT_MIXED",

@@ -140,6 +140,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 6](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 10](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 16](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [NC3Rs. Experimental Design Assistant: Experimental unit.](https://eda.nc3rs.org.uk/experimental-design-unit) — راهنمای رسمی؛ شناسایی واحد آزمایشی.
 - [Lazic SE, Clarke-Williams CJ, Munafò MR. What exactly is ‘N’ in cell culture and animal experiments? PLoS Biol. 2018;16(4):e2005282. doi:10.1371/journal.pbio.2005282.](https://doi.org/10.1371/journal.pbio.2005282) — مقالهٔ روش‌شناختی؛ سطح تکرار و استنباط.
 - [Lord SJ, Velle KB, Mullins RD, Fritz-Laylin LK. SuperPlots: Communicating reproducibility and variability in cell biology. J Cell Biol. 2020;219(6):e202001064. doi:10.1083/jcb.202001064.](https://rupress.org/jcb/article/219/6/e202001064/151717/SuperPlots-Communicating-reproducibility-and) — مقاله؛ نمایش منابع زیستی و تغییرپذیری.
@@ -148,11 +156,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ زبان انگلیسی؛ موضوع: واحد آزمایشی و تمایز آن از شمار سنجش‌ها.
-  [صفحهٔ معرفی و بررسی پیوند](https://eda.nc3rs.org.uk/experimental-design-unit).
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ زبان انگلیسی؛ موضوع: فرضیه، شاهد، کورسازی و منطق طراحی آزمایش.
+- [The importance of experimental units](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

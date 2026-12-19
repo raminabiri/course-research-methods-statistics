@@ -2,6 +2,8 @@
 
 # فیلم‌های آموزشی ماژول ۹
 
+[فهرست به‌روز عنوان‌ها و ناشران](../../reports/videos.md) · بخش زیر سابقهٔ بررسی پیشین است.
+
 ## اخلاق پژوهش انسانی
 
 - [The Principles of the Belmont Report and the Ethics of Human Research](https://www.youtube.com/watch?v=qv0CC6oT-7E) — U.S. Department of Health and Human Services.

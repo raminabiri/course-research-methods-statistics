@@ -1,0 +1,15 @@
+       matches
+runs    FALSE TRUE <NA>
+  FALSE     0    0    8
+  TRUE      8    8    0
+   id runs matches
+3   3 TRUE   FALSE
+10 10 TRUE   FALSE
+11 11 TRUE   FALSE
+12 12 TRUE   FALSE
+13 13 TRUE   FALSE
+15 15 TRUE   FALSE
+19 19 TRUE   FALSE
+20 20 TRUE   FALSE
+     success match_if_run      overall 
+   0.6666667    0.5000000    0.3333333 

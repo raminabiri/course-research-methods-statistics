@@ -22,7 +22,10 @@
       "references": [
         "DEVELLIS",
         "TESTING_STANDARDS",
-        "COSMIN_TAXONOMY"
+        "COSMIN_TAXONOMY",
+        "READ-P5",
+        "READ-S9",
+        "READ-C18"
       ],
       "videos": [
         "YT_FRAMEWORK",
@@ -78,7 +81,10 @@
         "COSMIN_TAXONOMY",
         "KOO_LI",
         "TERWEE",
-        "BLAND_ALTMAN"
+        "BLAND_ALTMAN",
+        "READ-P9",
+        "READ-S11",
+        "READ-C18"
       ],
       "videos": [
         "YT_QUAL",
@@ -132,7 +138,10 @@
         "CLSI_QMS",
         "BLAND_ALTMAN",
         "LAZIC",
-        "SUPERPLOTS"
+        "SUPERPLOTS",
+        "READ-P5",
+        "READ-S9",
+        "READ-M14"
       ],
       "videos": [
         "YT_UNIT",

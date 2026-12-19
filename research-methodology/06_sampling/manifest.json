@@ -29,7 +29,10 @@
         "SC-P",
         "WHO-M",
         "PSU",
-        "LOHR"
+        "LOHR",
+        "READ-P9",
+        "READ-S10",
+        "READ-C16"
       ],
       "videos": [
         "YT_RANDOM",
@@ -97,7 +100,10 @@
         "PSU",
         "WHO-S",
         "LOHR",
-        "WHO-M"
+        "WHO-M",
+        "READ-P9",
+        "READ-S10",
+        "READ-M11"
       ],
       "videos": [
         "YT_RANDOM",
@@ -173,7 +179,10 @@
         "WHO-M",
         "CDC-V",
         "CDC-W",
-        "AAPOR"
+        "AAPOR",
+        "READ-P8",
+        "READ-S10",
+        "READ-C23"
       ],
       "videos": [
         "YT_RANDOM",
@@ -237,7 +246,10 @@
         "MAL",
         "KOR",
         "NICE-Q",
-        "TA"
+        "TA",
+        "READ-P7",
+        "READ-S13",
+        "READ-C16"
       ],
       "videos": [
         "YT_QUAL",
@@ -294,7 +306,10 @@
       "references": [
         "EDA-U",
         "LAZ",
-        "SUPER"
+        "SUPER",
+        "READ-P6",
+        "READ-S10",
+        "READ-C16"
       ],
       "videos": [
         "YT_UNIT",
@@ -351,7 +366,10 @@
       "references": [
         "CONSORT",
         "EDA-A",
-        "WHO-S"
+        "WHO-S",
+        "READ-P6",
+        "READ-S12",
+        "READ-C8"
       ],
       "videos": [
         "YT_EXPERIMENT",

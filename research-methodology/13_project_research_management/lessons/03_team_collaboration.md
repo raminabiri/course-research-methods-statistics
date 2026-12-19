@@ -111,6 +111,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Project Management، فصل 15](https://opentextbc.ca/projectmanagement/)
+- [Scientific Inquiry in Social Work، فصل 5](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Research Methods in Psychology، فصل 3](https://opentextbc.ca/researchmethods/)
+
+**منابع تکمیلی**
+
 - [راهنمای مدیریت پروژهٔ PM²، کمیسیون اروپا](https://op.europa.eu/en/publication-detail/-/publication/b8458be2-821d-11eb-9ac9-01aa75ed71a1/language-en)
 - [کاربرگ‌های PM²، کمیسیون اروپا](https://pm2.europa.eu/pm2-artefacts_en)
 - [فرم‌های گردآوری و ثبت انحراف NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
@@ -119,11 +127,11 @@
 
 ## فیلم‌های آموزشی
 
-- [ساختار شکست کار، ProjectManager](https://www.youtube.com/watch?v=PyR2VLP3xnA)
-- [جلسهٔ نمونهٔ داوری NIH، برای تمرین ثبت استدلال تصمیم](https://www.youtube.com/watch?v=Vx6qO8z9swQ)
-- [چرخهٔ اعطای حمایت پژوهشی، NIH Funding](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s)
+- [How to Create a Work Breakdown Structure: A WBS Masterclass](https://www.youtube.com/watch?v=PyR2VLP3xnA) — Online PM Courses - Mike Clayton
+- [Responding to Reviewer Comments](https://www.youtube.com/watch?v=51GpdIlKzRY) — OSU Center for Clinical and Translational Science
+- [NIH Grant Basics and Need-to-Know Resources](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s) — NIH Funding
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

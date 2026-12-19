@@ -260,6 +260,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 8](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 10](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 23](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Statistics Canada. Probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm) — راهنمای باز؛ مبانی روش‌های احتمالی.
 - [Penn State. STAT 506, Lesson 03: Unequal Probability Sampling.](https://online.stat.psu.edu/stat506/Lesson03) — یادداشت دانشگاهی؛ احتمال نابرابر و برآوردگرها.
 - [WHO. STEPS planning and sampling tools.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/planning-sampling) — ابزارهای برنامه‌ریزی و انتخاب نمونه.
@@ -271,11 +279,11 @@
 
 ## فیلم‌های آموزشی
 
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ زبان انگلیسی؛ موضوع: انتخاب احتمالی، طبقه، خوشه و مرز سوگیری انتخاب.
-- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — NCRM / Roxanne Connelly؛ زبان انگلیسی؛ موضوع: خوشه، طرح پیچیده و پیامد آن برای تحلیل.
-- [What is Survey Weights?](https://www.youtube.com/watch?v=ZAeWaB7JYn4) — NCRM / Natalie Shlomo؛ زبان انگلیسی؛ موضوع: وزن پیمایش و بی‌پاسخی.
+- [Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy
+- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — National Centre for Research Methods (NCRM)
+- [What is Survey Weights? by Natalie Shlomo](https://www.youtube.com/watch?v=ZAeWaB7JYn4) — methodsMcr
 
-پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

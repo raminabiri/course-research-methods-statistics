@@ -154,6 +154,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 6](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 12](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124. doi:10.1136/bmj-2024-081124.](https://www.bmj.com/content/bmj/389/bmj-2024-081124.full.pdf) — رهنمود گزارش کارآزمایی؛ منبع جاری در تاریخ بررسی.
 - [NC3Rs. Experimental Design Assistant: Allocation.](https://eda.nc3rs.org.uk/experimental-design-allocation) — راهنمای رسمی؛ تخصیص در آزمایش زیستی.
 - [WHO. STEPS planning and sampling tools.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/planning-sampling) — ابزارهای برنامه‌ریزی و انتخاب نمونه.
@@ -162,11 +170,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ زبان انگلیسی؛ موضوع: فرضیه، شاهد، کورسازی و منطق طراحی آزمایش.
-- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — NCRM / Roxanne Connelly؛ زبان انگلیسی؛ موضوع: خوشه، طرح پیچیده و پیامد آن برای تحلیل.
-  [صفحهٔ معرفی و بررسی پیوند](https://repository.ncrm.ac.uk/resources/video/?id=4512).
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
+- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — National Centre for Research Methods (NCRM)
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

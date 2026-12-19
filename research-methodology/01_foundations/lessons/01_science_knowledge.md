@@ -203,6 +203,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 1](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 1](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Stanford Encyclopedia of Philosophy. The Analysis of Knowledge.](https://plato.stanford.edu/entries/knowledge-analysis/) — دانش گزاره‌ای و نقد تعریف‌های سادهٔ دانش.
 - [Stanford Encyclopedia of Philosophy. Science and Pseudo-Science.](https://plato.stanford.edu/entries/pseudo-science/) — مسئلهٔ مرزبندی و محدودیت معیارهای یگانه.
 - [Stanford Encyclopedia of Philosophy. Scientific Method.](https://plato.stanford.edu/entries/scientific-method/) — تاریخ روش، فرضیه و گوناگونی کار علمی.
@@ -212,10 +220,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Karl Popper, Science, & Pseudoscience — Crash Course Philosophy #8](https://www.youtube.com/watch?v=-X8Xfl0JdTQ) — Crash Course؛ زبان انگلیسی؛ موضوع: ابطال‌پذیری و مرزبندی علم.
-- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — National Academies of Sciences, Engineering, and Medicine؛ زبان انگلیسی؛ موضوع: تمایز بازتولید و تکرار با دادهٔ تازه.
+- [Karl Popper, Science, & Pseudoscience: Crash Course Philosophy #8](https://www.youtube.com/watch?v=-X8Xfl0JdTQ) — CrashCourse
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

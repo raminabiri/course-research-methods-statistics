@@ -224,6 +224,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 3](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 5](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [World Medical Association. Declaration of Helsinki, revised 2024.](https://www.wma.net/policies-post/wma-declaration-of-helsinki/) — اصول اخلاقی پژوهش پزشکی با انسان و داده یا نمونهٔ شناسایی‌پذیر.
 - [CIOMS. International Ethical Guidelines for Health-related Research Involving Humans, 4th ed., 2016.](https://cioms.ch/publications/product/international-ethical-guidelines-for-health-related-research-involving-humans/) — راهنمای بین‌المللی پژوهش سلامت.
 - [U.S. HHS, Office for Human Research Protections. The Belmont Report.](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html) — متن بنیادین دربارهٔ احترام، سودرسانی و عدالت؛ قانون جهان‌شمول نیست.
@@ -235,12 +243,12 @@
 
 ## فیلم‌های آموزشی
 
-- [The Principles of the Belmont Report and the Ethics of Human Research](https://www.youtube.com/watch?v=qv0CC6oT-7E) — U.S. Department of Health and Human Services.
-- [Research Ethics](https://www.youtube.com/watch?v=jD-YCDE_5yw) — Yale University.
-- [OHRP: What is Human Subjects Research?](https://www.youtube.com/watch?v=Mtf0K2Kpt-w) — NIH Funding.
-- [Registering and Reporting Results to ClinicalTrials.gov](https://www.youtube.com/watch?v=rRawou7dZdI) — NIH Funding.
+- [The Principles of the Belmont Report and the Ethics of Human Research](https://www.youtube.com/watch?v=qv0CC6oT-7E) — U.S. Department of Health and Human Services
+- [Research Ethics](https://www.youtube.com/watch?v=jD-YCDE_5yw) — Yale University
+- [OHRP: What is Human Subjects Research?](https://www.youtube.com/watch?v=Mtf0K2Kpt-w) — NIH Funding
+- [Registering and Reporting Results to ClinicalTrials.gov](https://www.youtube.com/watch?v=rRawou7dZdI) — NIH Funding
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

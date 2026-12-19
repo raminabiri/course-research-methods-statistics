@@ -1,0 +1,13 @@
+          outcome
+population FALSE TRUE
+     FALSE     9    3
+     TRUE      5    7
+   id population outcome
+1   1       TRUE   FALSE
+2   2      FALSE    TRUE
+5   5       TRUE   FALSE
+14 14      FALSE    TRUE
+16 16       TRUE   FALSE
+20 20       TRUE   FALSE
+22 22       TRUE   FALSE
+24 24      FALSE    TRUE

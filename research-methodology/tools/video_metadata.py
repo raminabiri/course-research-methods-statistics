@@ -16,7 +16,7 @@ def lookup(key):
         return key, dict(error=str(error))
 
 if __name__ == '__main__':
-    ids=set(re.findall(r'\[([\w-]{11})\]\(https://',Path('reports/videos.md').read_text()))
+    ids=set(re.findall(r'youtube\.com/watch\?v=([\w-]{11})',Path('reports/videos.md').read_text()))
     if not ids:
         raise SystemExit('Missing video list')
     with concurrent.futures.ThreadPoolExecutor(3) as pool:

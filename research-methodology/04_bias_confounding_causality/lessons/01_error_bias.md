@@ -129,6 +129,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 5](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - Hernán MA, Hernández-Díaz S, Robins JM. A structural approach to selection bias. [Epidemiology, 2004](https://doi.org/10.1097/01.ede.0000135174.63482.43)
 - Greenland S, Lash TL. Bias analysis. In: Modern Epidemiology. [صفحهٔ کتاب](https://shop.lww.com/Modern-Epidemiology/p/9781451193282)
 - Cochrane. Risk of bias in a randomized trial. [راهنمای فصل ۸](https://training.cochrane.org/handbook/current/chapter-08)
@@ -136,8 +144,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ نمونه‌گیری و سوگیری انتخاب، مکمل بحث خطای گزینش.
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ تخصیص و طرح آزمایشی، مکمل بحث پیشگیری از سوگیری.
+- [Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

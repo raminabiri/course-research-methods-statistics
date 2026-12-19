@@ -163,6 +163,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 13](https://opentextbc.ca/researchmethods/)
+- [Cochrane Handbook، فصل 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [Gamble C, et al. Guidelines for the Content of Statistical Analysis Plans in Clinical Trials. JAMA. 2017;318(23):2337–2343.](https://doi.org/10.1001/jama.2017.18556) — اجزای گزارش‌پذیر برنامهٔ تحلیل کارآزمایی.
 - [ICH E9(R1): Addendum on Estimands and Sensitivity Analysis in Clinical Trials.](https://database.ich.org/sites/default/files/E9-R1_Step4_Guideline_2019_1203.pdf) — برآورد هدف و تحلیل حساسیت.
 - [Chan AW, et al. SPIRIT 2013 explanation and elaboration. BMJ. 2013;346:e7586.](https://doi.org/10.1136/bmj.e7586) — گزارش پروتکل کارآزمایی.
@@ -172,12 +180,12 @@
 
 ## فیلم‌های آموزشی
 
-- [NIHR Oxford BRC Statistics Hub Seminar: Statistics for Clinical Trials - Good Practice](https://www.youtube.com/watch?v=DSqdltzzgFE) — Oxford BRC؛ برنامه‌ریزی و تفسیر تحلیل.
-- [Statistical Analysis Plans video](https://www.youtube.com/watch?v=r_LyFkKku9o) — Utah Center for Clinical & Translational Science؛ معرفی SAP.
-- [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) — StatQuest with Josh Starmer؛ تفسیر مقدار p.
-- [P values and Confidence Intervals in less than 4 minutes](https://www.youtube.com/watch?v=0gMIL-s5kSU) — Dr. Rege؛ مرور کوتاه فاصله و مقدار p.
+- [NIHR Oxford BRC Statistics Hub Seminar: Statistics for Clinical Trials - Good Practice](https://www.youtube.com/watch?v=DSqdltzzgFE) — Oxford BRC
+- [Statistical Analysis Plans video](https://www.youtube.com/watch?v=r_LyFkKku9o) — UTAH Center for Clinical & Translational Science
+- [p-values: What they are and how to interpret them](https://www.youtube.com/watch?v=vemZtEM63GY) — StatQuest with Josh Starmer
+- [P values and Confidence Intervals in less than 4 minutes | Statistics | Statistical Significance](https://www.youtube.com/watch?v=0gMIL-s5kSU) — Dr. Rege
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

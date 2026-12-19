@@ -126,6 +126,61 @@
       "url": "https://doi.org/10.1136/bmj.e7586",
       "description": "رهنمود گزارش پروتکل کارآزمایی بالینی",
       "verification": "DOI و عنوان بررسی شد"
+    },
+    "READ-P13": {
+      "title": "Research Methods in Psychology، فصل 13",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S8": {
+      "title": "Scientific Inquiry in Social Work، فصل 8",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M11": {
+      "title": "Project Management، فصل 11",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P12": {
+      "title": "Research Methods in Psychology، فصل 12",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S10": {
+      "title": "Scientific Inquiry in Social Work، فصل 10",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C6": {
+      "title": "Cochrane Handbook، فصل 6",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S12": {
+      "title": "Scientific Inquiry in Social Work، فصل 12",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S9": {
+      "title": "Scientific Inquiry in Social Work، فصل 9",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P5": {
+      "title": "Research Methods in Psychology، فصل 5",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-D": {
+      "title": "Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510",
+      "url": "https://doi.org/10.1371/journal.pcbi.1005510",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P6": {
+      "title": "Research Methods in Psychology، فصل 6",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
@@ -137,9 +192,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "StatQuest with Josh Starmer"
     },
     "POWER_ANALYSIS": {
       "title": "Power Analysis, Clearly Explained!!!",
@@ -149,9 +205,10 @@
       "level": "مقدماتی و متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "StatQuest with Josh Starmer"
     },
     "NREF_CALC": {
       "title": "Calculating Sample Size",
@@ -161,9 +218,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NREF"
     },
     "JHM_POWER": {
       "title": "Understanding Power and Sample Size Calculations for Vision Research",
@@ -173,9 +231,10 @@
       "level": "مقدماتی و متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و ناشر از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Johns Hopkins Medicine"
     },
     "GRAPH_PAD": {
       "title": "How To Calculate Sample Size Using Power Analysis",
@@ -185,9 +244,10 @@
       "level": "مقدماتی و متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و ناشر از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "GraphPad Software"
     },
     "GPOWER_DEMO": {
       "title": "G*Power Sample Size Calculations: 5 Min Demo",
@@ -197,45 +257,49 @@
       "level": "متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Stuart McErlain-Naylor"
     },
     "PRED_AI": {
       "title": "Importance of sample size for AI-based prediction models in healthcare",
-      "provider": "Richard D. Riley",
+      "provider": "Richard_D_Riley",
       "url": "https://www.youtube.com/watch?v=EN8NuKBS0W4",
       "topic": "حجم نمونه در مدل‌های پیش‌بینی سلامت",
       "level": "پیشرفته",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Richard_D_Riley"
     },
     "PRED_EXTERNAL": {
       "title": "Minimum sample size for external validation of a clinical prediction model with a continuous outcome",
-      "provider": "Richard D. Riley",
+      "provider": "Richard_D_Riley",
       "url": "https://www.youtube.com/watch?v=JfYIa3ynY7I",
       "topic": "حجم نمونه برای اعتبارسنجی بیرونی مدل پیش‌بینی",
       "level": "پیشرفته",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Richard_D_Riley"
     },
     "CLUSTER_RCT": {
-      "title": "How Cluster RCTs Work",
+      "title": "How Cluster RCTs Work | NEJM Evidence",
       "provider": "NEJM Group",
       "url": "https://www.youtube.com/watch?v=T1uitUnZBgc",
       "topic": "ساختار کارآزمایی تصادفی خوشه‌ای",
       "level": "مقدماتی و متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "NEJM Group"
     },
     "BIO_REPLICATES": {
       "title": "The Difference Between Technical and Biological Replicates",
@@ -245,21 +309,23 @@
       "level": "مقدماتی و متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "StatQuest with Josh Starmer"
     },
     "KHAN_EXPERIMENT": {
-      "title": "Introduction to experimental design",
+      "title": "Introduction to experimental design | High school biology | Khan Academy",
       "provider": "Khan Academy",
       "url": "https://www.youtube.com/watch?v=ceWyayKg3QY",
       "topic": "منطق طراحی آزمایش",
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و سازنده از فرادادهٔ YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Khan Academy"
     }
   }
 }

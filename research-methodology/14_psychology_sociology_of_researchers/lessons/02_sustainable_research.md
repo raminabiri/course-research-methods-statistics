@@ -88,16 +88,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Project Management، فصل 11](https://opentextbc.ca/projectmanagement/)
+- [Scientific Inquiry in Social Work، فصل 5](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Research Methods in Psychology، فصل 3](https://opentextbc.ca/researchmethods/)
+
+**منابع تکمیلی**
+
 - [آیین پژوهش درست ALLEA](https://allea.org/code-of-conduct/)
 - [راهکارهای همکاری PM²](https://pm2.europa.eu/pm2-artefacts_en)
 - [راهنمای اجرای پژوهش TDR](https://adphealth.org/irtoolkit/)
 
 ## فیلم‌های آموزشی
 
-- [گردش کار جذب و همکاری در پروژهٔ PRESS](https://www.youtube.com/watch?v=lZY41asYZJ8)
-- [تقسیم کار به بسته‌های قابل تحویل](https://www.youtube.com/watch?v=PyR2VLP3xnA)
+- [Reducing barriers to SWAT adoption: practical recruitment and retention resources from PRESS](https://www.youtube.com/watch?v=lZY41asYZJ8) — HRB TMRN
+- [How to Create a Work Breakdown Structure: A WBS Masterclass](https://www.youtube.com/watch?v=PyR2VLP3xnA) — Online PM Courses - Mike Clayton
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

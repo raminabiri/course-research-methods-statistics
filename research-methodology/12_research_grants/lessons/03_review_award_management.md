@@ -106,16 +106,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Project Management، فصل 14](https://opentextbc.ca/projectmanagement/)
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 3](https://pressbooks.pub/scientificinquiryinsocialwork/)
+
+**منابع تکمیلی**
+
 - [NIH، مسیر پژوهشگر از درخواست تا مدیریت اعطا](https://www.grants.nih.gov/new-to-nih/information-for/researchers)
 - [NIH، مرور چرخهٔ گرنت و گزارش‌ها](https://grants.nih.gov/grants/grants-process-overview.pdf)
 - [NIDDK، ارسال و داوری درخواست](https://www.niddk.nih.gov/research-funding/process/apply)
 
 ## فیلم‌های آموزشی
 
-- [NIH Funding، نمونهٔ جلسهٔ داوری](https://www.youtube.com/watch?v=Vx6qO8z9swQ)
-- [NIH Funding، مسیر پس از داوری تا اعطا](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s)
+- [Responding to Reviewer Comments](https://www.youtube.com/watch?v=51GpdIlKzRY) — OSU Center for Clinical and Translational Science
+- [NIH Grant Basics and Need-to-Know Resources](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s) — NIH Funding
 
-پخش فیلم‌ها آزموده نشده است. برای یک گرنت واقعی، تأییدها و موعدها را از سند اعطا و راهنمای رسمی همان حامی استخراج کنید.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

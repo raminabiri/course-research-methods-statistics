@@ -1,0 +1,10 @@
+     effect  lo            hi
+[1,]     -4  -8 -4.440892e-16
+[2,]     -8 -12 -4.000000e+00
+       mu        lo        hi 
+-6.000000 -8.828427 -3.171573 
+     effect  se     v          w relative
+[1,]     14 7.0 49.00 0.02040816        1
+[2,]      4 3.5 12.25 0.08163265        4
+       week        mean   numerator denominator      pooled 
+         12           9          30           5           6 

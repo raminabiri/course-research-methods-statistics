@@ -78,40 +78,82 @@
       "url": "https://www.cosmin.nl/",
       "description": "منابع و ابزار رسمی ارزیابی ویژگی‌های سنجش",
       "verification": "وبگاه رسمی ثبت شد؛ ابزار روی سنجهٔ خاصی اجرا نشده است"
+    },
+    "READ-P5": {
+      "title": "Research Methods in Psychology، فصل 5",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S9": {
+      "title": "Scientific Inquiry in Social Work، فصل 9",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C18": {
+      "title": "Cochrane Handbook، فصل 18",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P9": {
+      "title": "Research Methods in Psychology، فصل 9",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S11": {
+      "title": "Scientific Inquiry in Social Work، فصل 11",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M14": {
+      "title": "Project Management، فصل 14",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "YT_FRAMEWORK": {
-      "title": "How to Develop a Conceptual Framework — with a REAL Example",
+      "title": "How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓",
       "provider": "Scribbr",
       "url": "https://www.youtube.com/watch?v=MnfRdTCUIsc",
       "topic": "سازه و چارچوب مفهومی",
       "level": "مقدماتی",
-      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "Scribbr",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_UNIT": {
-      "title": "Experimental Unit",
+      "title": "The importance of experimental units",
       "provider": "British Pharmacological Society",
       "url": "https://www.youtube.com/watch?v=WQSWJLDcy5M",
       "topic": "واحد آزمایشی و تکرار",
       "level": "مقدماتی و متوسط",
-      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "British Pharmacological Society",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_QUAL": {
-      "title": "Qualitative Sampling",
-      "provider": "Chris Flipp",
-      "url": "https://www.youtube.com/watch?v=-Dn4u9DPmDs",
-      "topic": "نمونه‌گیری کیفی",
-      "level": "مقدماتی",
-      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است"
+      "url": "https://www.youtube.com/watch?v=5zFcC10vOVY",
+      "title": "Thematic analysis - an introduction",
+      "channel": "Professor Victoria Clarke",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "YT_REPRO": {
       "title": "Reproducibility and Replicability in Science",
-      "provider": "National Academies of Sciences, Engineering, and Medicine",
+      "provider": "The National Academies of Sciences, Engineering, and Medicine",
       "url": "https://www.youtube.com/watch?v=Y6hhJvIZhls",
       "topic": "بازتولیدپذیری و تکرارپذیری",
       "level": "مقدماتی و متوسط",
-      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است"
+      "status": "از فهرست آموزشی پیشین بازیابی شد؛ پخش در این فاز آزموده نشده؛ مکمل بخشی از درس است",
+      "channel": "The National Academies of Sciences, Engineering, and Medicine",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

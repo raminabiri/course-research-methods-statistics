@@ -180,6 +180,41 @@
       "url": "https://sfdora.org/read/",
       "description": "توصیه‌های ارزیابی مسئولانهٔ پژوهش",
       "verification": "دامنهٔ رسمی شناسایی شد؛ دریافت خودکار صفحه در این محیط محدود بود"
+    },
+    "READ-P11": {
+      "title": "Research Methods in Psychology، فصل 11",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S16": {
+      "title": "Scientific Inquiry in Social Work، فصل 16",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C14": {
+      "title": "Cochrane Handbook، فصل 14",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C15": {
+      "title": "Cochrane Handbook، فصل 15",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M15": {
+      "title": "Project Management، فصل 15",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S3": {
+      "title": "Scientific Inquiry in Social Work، فصل 3",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C7": {
+      "title": "Cochrane Handbook، فصل 7",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
@@ -191,9 +226,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان، کانال و توضیح از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "PAHO TV"
     },
     "STROBE_PAHO_WEBINAR": {
       "title": "EQUATOR Network Strobe webinar recording 20140319",
@@ -203,9 +239,10 @@
       "level": "متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان، کانال و شرح نشست از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "PAHO TV"
     },
     "ROCHESTER_MANUSCRIPT": {
       "title": "How to Write a Scientific Manuscript",
@@ -215,9 +252,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "University of Rochester Medicine"
     },
     "AAPS_MANUSCRIPT_TIPS": {
       "title": "Ten Useful Tips for Writing a Successful Manuscript: For Beginners",
@@ -227,9 +265,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "American Association of Pharmaceutical Scientists"
     },
     "UMICH_REVIEWERS": {
       "title": "Responding to Journal Peer Reviewers Webinar",
@@ -239,9 +278,10 @@
       "level": "متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "TCORS CAsToR: U of Michigan, Georgetown & Rutgers"
     },
     "OSU_REVIEWER_COMMENTS": {
       "title": "Responding to Reviewer Comments",
@@ -251,21 +291,23 @@
       "level": "متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "OSU Center for Clinical and Translational Science"
     },
     "COCHRANE_PLS_VIDEO": {
-      "title": "What are plain language summaries?",
+      "title": "What are Cochrane Plain Language Summaries?",
       "provider": "Cochrane",
       "url": "https://www.youtube.com/watch?v=_e0KQPGrCv4",
       "topic": "چکیدهٔ ساده‌زبان",
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "پیوند مستقیم از صفحهٔ رسمی Cochrane بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Cochrane"
     },
     "UHN_PLS": {
       "title": "How to Write a Plain Language PLS Summary",
@@ -275,9 +317,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "UHN Pride in Patient Engagement in Research"
     },
     "KAPIOLANI_ARTICLE_TYPES": {
       "title": "Types of Journal Articles: Original Research vs. Research Review",
@@ -287,9 +330,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Kapiʻolani Community College Library"
     },
     "LSU_ARTICLE_TYPES": {
       "title": "How to tell an original research article from a review article",
@@ -299,21 +343,23 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "LSU Libraries"
     },
     "ROYAL_SOCIETY_PREDATORY": {
-      "title": "Publishing your research? How to avoid predatory journals",
+      "title": "Publishing your research? How to avoid predatory journals | The Royal Society",
       "provider": "The Royal Society",
       "url": "https://www.youtube.com/watch?v=sIbpmkh5ORs",
       "topic": "وارسی نشریه‌های فریبنده",
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "The Royal Society"
     },
     "RESEARCH4LIFE_PREDATORY": {
       "title": "Understanding Predatory Publishing and How Think. Check. Submit.",
@@ -323,9 +369,10 @@
       "level": "متوسط",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Research4Life"
     },
     "UOFL_METRICS": {
       "title": "Finding Traditional Metrics: Journal Impact Factor & Author h-index",
@@ -335,9 +382,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "UofL Research Assistance & Instruction (University of Louisville)"
     },
     "LSU_HINDEX": {
       "title": "Research Impact 101: Understanding and Calculating Your h Index",
@@ -347,9 +395,10 @@
       "level": "مقدماتی",
       "language": "English",
       "platform": "YouTube",
-      "checked_on": "2026-11-27",
+      "checked_on": "2026-12-19",
       "playback_verified": false,
-      "verification": "عنوان و کانال از صفحهٔ جست‌وجوی YouTube بررسی شد؛ پخش آزموده نشد"
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "LSU Health Libraries"
     }
   }
 }

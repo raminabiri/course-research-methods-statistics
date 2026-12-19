@@ -388,6 +388,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 8](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Willis LD. Formulating the Research Question and Framing the Hypothesis. Respir Care. 2023;68(8):1180–1185. doi:10.4187/respcare.10975.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10353175/) — پرسش، فرضیه و چارچوب FINER/PICO.
 - [Mitchell RD, et al. Developing a research question: A research primer for low- and middle-income countries. Afr J Emerg Med. 2020;10(Suppl 2):S109–S114. doi:10.1016/j.afjem.2020.05.004.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7718466/) — تبدیل موضوع به پرسش و امکان‌سنجی.
 - [Columbia University Irving Institute. Designing and Refining a Research Question.](https://www.irvinginstitute.columbia.edu/designing-and-refining-research-question) — چارچوب‌های پرسش و پیوند ویدئوهای دانشگاهی.
@@ -401,12 +409,12 @@
 
 ## فیلم‌های آموزشی
 
-- [IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials](https://www.youtube.com/watch?v=tOj9TimZU7k) — NIH VideoCast / John Powers III؛ زبان انگلیسی؛ موضوع: صورت‌بندی پرسش و پیامد آن برای طراحی کارآزمایی.
-- [Framework for Developing a Research Question](https://www.youtube.com/watch?v=LHPe9F0LGEQ) — PearlCasts / H. Lee Higdon III؛ زبان انگلیسی؛ موضوع: چارچوب PICO و FINER برای پژوهش پزشکی.
-- [How to Develop a Conceptual Framework — with a REAL Example](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr؛ زبان انگلیسی؛ موضوع: چارچوب مفهومی و نقش متغیرها؛ مکمل آموزشی و نه مرجع اثبات علیت.
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ زبان انگلیسی؛ موضوع: واحد آزمایشی و تمایز آن از شمار سنجش‌ها.
+- [IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials](https://www.youtube.com/watch?v=tOj9TimZU7k) — NIH VideoCast
+- [Framework for Developing a Research Question](https://www.youtube.com/watch?v=LHPe9F0LGEQ) — PearlCasts
+- [How to Develop a Conceptual Framework – with REAL Example | Scribbr 🎓](https://www.youtube.com/watch?v=MnfRdTCUIsc) — Scribbr
+- [The importance of experimental units](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society
 
-پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

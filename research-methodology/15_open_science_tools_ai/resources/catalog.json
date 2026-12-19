@@ -54,44 +54,96 @@
       "url": "https://www.unesco.org/en/legal-affairs/recommendation-open-science",
       "language": "en",
       "verification": "نشانی و دامنهٔ راهنمای سازمانی ثبت شد."
+    },
+    "READ-P2": {
+      "title": "Research Methods in Psychology، فصل 2",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-C1": {
+      "title": "Cochrane Handbook، فصل 1",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-D": {
+      "title": "Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510",
+      "url": "https://doi.org/10.1371/journal.pcbi.1005510",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S16": {
+      "title": "Scientific Inquiry in Social Work، فصل 16",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-M18": {
+      "title": "Project Management، فصل 18",
+      "url": "https://opentextbc.ca/projectmanagement/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-P3": {
+      "title": "Research Methods in Psychology، فصل 3",
+      "url": "https://opentextbc.ca/researchmethods/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
+    },
+    "READ-S5": {
+      "title": "Scientific Inquiry in Social Work، فصل 5",
+      "url": "https://pressbooks.pub/scientificinquiryinsocialwork/",
+      "verification": "فهرست فصل‌های کتاب یا صفحهٔ مقاله بررسی شد."
     }
   },
   "videos": {
     "M15-L01-V1": {
-      "title": "ثبت و ثبت پیشینی",
+      "title": "Registration & Preregistration",
       "url": "https://www.youtube.com/watch?v=1fsqW-9MwNw",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Center for Open Science",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M15-L01-V2": {
-      "title": "ثبت پیشینی و بازبینی برنامه",
+      "title": "Preregistration: A Plan, Not a Prison",
       "url": "https://www.youtube.com/watch?v=NzZTtB2qkmg",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Center for Open Science",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M15-L02-V1": {
-      "title": "ثبت و ثبت پیشینی",
+      "title": "Registration & Preregistration",
       "url": "https://www.youtube.com/watch?v=1fsqW-9MwNw",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Center for Open Science",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M15-L02-V2": {
-      "title": "مراحل تشکیل پرونده و پیوست‌ها با ASSIST",
-      "url": "https://www.youtube.com/watch?v=Dx6ok21D044",
-      "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "url": "https://www.youtube.com/watch?v=Y6hhJvIZhls",
+      "title": "Reproducibility and Replicability in Science",
+      "channel": "The National Academies of Sciences, Engineering, and Medicine",
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M15-L04-V1": {
-      "title": "ویرایشگران و کاربرد هوش مصنوعی، COPE",
+      "title": "When editors suspect AI. COPE topic discussion introduction.",
       "url": "https://www.youtube.com/watch?v=R3sxqtOHYgw",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "COPE (Committee on Publication Ethics)",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     },
     "M15-L04-V2": {
-      "title": "هوش مصنوعی در نشر پزشکی",
+      "title": "163 🤖 Artificial Intelligence in Medical Publishing | Authorship, Peer Review & Publication Ethics",
       "url": "https://www.youtube.com/watch?v=s1HFtBEhwok",
       "language": "en",
-      "verification": "عنوان و نشانی در نمایه بررسی شد. پخش آزموده نشد."
+      "verification": "عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.",
+      "channel": "Anesthesia and Perioperative Medicine",
+      "checked_on": "2026-12-19",
+      "playback_verified": false
     }
   }
 }

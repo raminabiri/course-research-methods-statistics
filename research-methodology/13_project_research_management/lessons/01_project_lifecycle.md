@@ -127,6 +127,14 @@ gantt
 
 *شکل ۲. نمودار گانت با [تقویم ساختگی](../../10_proposal_writing/code/calendar.R) و [خروجی R](../../10_proposal_writing/code/calendar.txt)*
 
+### از خواندن جدول تا دفاع از تصمیم
+
+**بازسازی گزارش مدیر** — در [جدول ساختگی](../code/practice.txt)، از میان ۱۰ کار تحویل‌شده، ۵ کار پذیرفته شده‌اند. اکنون ردیف دیگری را بخوانید. برای ۱۱ کار، پذیرش بدون تحویل ثبت شده است. آیا باید آن‌ها را هم به شمار کارهای بسته افزود؟ برای پاسخ، تعریف هر رویداد و ترتیب ثبت را بخوانید. در این تمرین، پذیرش به مدرک تحویل نیاز دارد.
+
+**رسیدگی به مغایرت** — نسخهٔ خام را کنار بگذارید و در یک دفتر جدا شناسه، وضعیت ثبت‌شده، سند تحویل، تصمیم و مسئول تصمیم را وارد کنید. اگر رسید پیدا شد، زمان تحویل را از روی رسید برگردانید. اگر رسید پیدا نشد، پرونده را باز نگه دارید. تبدیل یک‌جای همهٔ خانه‌ها به «تحویل شد» شواهد خطا را از میان می‌برد.
+
+**گزارش به راهبر پروژه** — سهم پذیرش در میان تحویل‌های ثبت‌شده برابر ۰٫۵ است. این مقدار پیشرفت کل پروژه را نشان نمی‌دهد. برای آن باید دامنهٔ مصوب، وزن بسته‌ها و سرنوشت پرونده‌های ناسازگار روشن شود. از راهبر بخواهید پیش از تصمیم دربارهٔ زمان تحویل نهایی، نخست وضعیت کارهایی را تعیین کند که آغاز کار بعدی به آن‌ها وابسته است.
+
 ## واژه‌نامهٔ کوتاه
 
 | واژه | معنا |
@@ -140,17 +148,25 @@ gantt
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Project Management، فصل 10](https://opentextbc.ca/projectmanagement/)
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [راهنمای مدیریت پروژهٔ PM²، کمیسیون اروپا](https://op.europa.eu/en/publication-detail/-/publication/b8458be2-821d-11eb-9ac9-01aa75ed71a1/language-en)
 - [کاربرگ‌های PM²، کمیسیون اروپا](https://pm2.europa.eu/pm2-artefacts_en)
 - [راهنمای پژوهش اجرایی TDR](https://adphealth.org/irtoolkit/)
 
 ## فیلم‌های آموزشی
 
-- [ساختار شکست کار، ProjectManager](https://www.youtube.com/watch?v=PyR2VLP3xnA)
-- [وابستگی کارها و مسیر بحرانی در MS Project](https://www.youtube.com/watch?v=idlVvooq3qY)
-- [چرخهٔ اعطای حمایت پژوهشی، NIH Funding](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s)
+- [How to Create a Work Breakdown Structure: A WBS Masterclass](https://www.youtube.com/watch?v=PyR2VLP3xnA) — Online PM Courses - Mike Clayton
+- [MS Project For Beginners, Task Relationships, Work Breakdown Structure, Intro to Critical Path Setup](https://www.youtube.com/watch?v=idlVvooq3qY) — Tom Stephenson
+- [NIH Grant Basics and Need-to-Know Resources](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=1848s) — NIH Funding
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

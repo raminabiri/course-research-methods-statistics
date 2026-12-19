@@ -95,16 +95,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 8](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 14](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - [راهنمای اجرای پژوهش TDR](https://adphealth.org/irtoolkit/)
 - [راهنماهای گزارش پژوهش EQUATOR](https://equator-network.org/about/reporting-guidelines.html)
 - [راهنمای داوری EQUATOR](https://equator-network.org/toolkits/peer-reviewing-research/index.html)
 
 ## فیلم‌های آموزشی
 
-- [جلسهٔ نمونهٔ داوری NIH برای بررسی شیوهٔ گفت‌وگو](https://www.youtube.com/watch?v=Vx6qO8z9swQ)
-- [تقسیم کار به بسته‌های قابل تحویل](https://www.youtube.com/watch?v=PyR2VLP3xnA)
+- [Responding to Reviewer Comments](https://www.youtube.com/watch?v=51GpdIlKzRY) — OSU Center for Clinical and Translational Science
+- [How to Create a Work Breakdown Structure: A WBS Masterclass](https://www.youtube.com/watch?v=PyR2VLP3xnA) — Online PM Courses - Mike Clayton
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

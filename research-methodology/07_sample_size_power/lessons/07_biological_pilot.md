@@ -88,6 +88,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 6](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 12](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 11](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - [Percie du Sert N, et al. The ARRIVE guidelines 2.0: Updated guidelines for reporting animal research. PLoS Biol. 2020;18(7):e3000410.](https://doi.org/10.1371/journal.pbio.3000410) — گزارش طراحی و شمار نمونهٔ پژوهش حیوانی.
 - [Julious SA. Sample size of 12 per group rule of thumb for a pilot study. Pharm Stat. 2005;4(4):287–291.](https://doi.org/10.1002/pst.185) — منشأ و دامنهٔ محدود قاعدهٔ ۱۲ نفر.
 - [Hertzog MA. Considerations in determining sample size for pilot studies. Res Nurs Health. 2008;31(2):180–191.](https://doi.org/10.1002/nur.20247) — هدف و طراحی پایلوت.
@@ -95,11 +103,10 @@
 
 ## فیلم‌های آموزشی
 
-- [The Difference Between Technical and Biological Replicates](https://www.youtube.com/watch?v=Exk0OoRG0PQ) — StatQuest with Josh Starmer؛ تمایز تکرار فنی و زیستی.
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ واحد آزمایشی.
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ منطق طراحی آزمایش.
+- [The Difference Between Technical and Biological Replicates](https://www.youtube.com/watch?v=Exk0OoRG0PQ) — StatQuest with Josh Starmer
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
 
-فیلم‌ها برای مرور مفاهیم‌اند؛ محاسبهٔ نمونه و گزارش حیوانی را از منبع‌های مکتوب دنبال کنید. پخش آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

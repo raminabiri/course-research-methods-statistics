@@ -90,6 +90,9 @@ def main():
     folders = sorted({p.split("/")[0] for p in paths})
     sections = [ROOT / f for f in folders + ["data", "solutions", "curriculum", "references", "reports"]]
     pages = {}
+    # Substitute only the exact teaching calendar, keeping other Mermaid blocks intact.
+    calendar = ROOT / "10_proposal_writing/code/calendar.txt"
+    calendar_md = "```mermaid\n" + calendar.read_text(encoding="utf-8").strip() + "\n```" if calendar.exists() else None
     assets = set()
     for path in [ROOT / "README.md", ROOT / "glossary.md", ROOT / "STYLE_GUIDE.md",
                  ROOT / "PROJECT_REQUIREMENTS.md", ROOT / "PROGRESS.md"]:
@@ -101,6 +104,11 @@ def main():
             relative = p.relative_to(ROOT).as_posix()
             if p.suffix.lower() == ".md":
                 pages[relative] = p.read_text(encoding="utf-8")
+                if calendar_md and calendar_md in pages[relative] and p.parent.name == "lessons":
+                    pages[relative] = pages[relative].replace(
+                        calendar_md,
+                        "![پس از طراحی، بازخوانی و نوشتن راهنما موازی پیش می‌روند و تحویل به هر دو وابسته است](../../10_proposal_writing/assets/figures/calendar.svg)",
+                    )
             elif p.suffix.lower() in MEDIA:
                 assets.add(relative)
     if ASSETS.exists():

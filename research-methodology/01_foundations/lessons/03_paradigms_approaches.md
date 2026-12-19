@@ -197,6 +197,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 7](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 6](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 17](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Creswell JW, Klassen AC, Plano Clark VL, Smith KC. Best Practices for Mixed Methods Research in the Health Sciences. NIH/OBSSR; 2011.](https://obssr.od.nih.gov/research-resources/mixed-methods-research) — طراحی و ارزیابی پژوهش آمیخته در سلامت.
 - [Schoonenboom J, Johnson RB. How to Construct a Mixed Methods Research Design. 2017.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5602001/) — منطق طراحی و تلفیق بخش‌های کمی و کیفی.
 - [Battista A, Torre D, Konopasky A. Essential concepts for effective mixed methods research in the health professions: AMEE Guide No. 173. Med Teach. 2025;47(5):766–778. doi:10.1080/0142159X.2024.2401464.](https://pubmed.ncbi.nlm.nih.gov/39312179/) — هدف، موضع فلسفی و تلفیق در پژوهش آمیخته.
@@ -206,11 +214,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Ontology, Epistemology, Methodology and Methods in Research Simplified!](https://www.youtube.com/watch?v=hCOsY5rkRs8) — NurseKillam / Laura Killam؛ زبان انگلیسی؛ موضوع: چهار لایهٔ پیش‌فرض تا روش در پژوهش.
-- [Creative Research Methods — Technology and mixed methods research](https://www.youtube.com/watch?v=4vhXUJQecVA) — NCRM / Helen Kara؛ زبان انگلیسی؛ موضوع: تنوع روش‌ها و پیوند بخش‌های پژوهش.
-  [صفحهٔ معرفی و بررسی پیوند](https://repository.ncrm.ac.uk/resources/video/?id=4026).
+- [Ontology, Epistemology, Methodology and Methods in Research Simplified!](https://www.youtube.com/watch?v=hCOsY5rkRs8) — NurseKillam
+- [Creative Research Methods - Technology and mixed methods research (part 2 of 3)](https://www.youtube.com/watch?v=4vhXUJQecVA) — National Centre for Research Methods (NCRM)
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

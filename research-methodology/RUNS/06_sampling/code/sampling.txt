@@ -1,0 +1,16 @@
+Teaching population mean: 55.85 
+             Center East North South West
+population       80   80    80    80   80
+proportional     16   16    16    16   16
+neyman           16   17    15    16   16
+        SRS Systematic Stratified Cluster TwoStage
+n    80.000     80.000     80.000  80.000    80.00
+mean 54.261     54.129     55.439  56.769    55.16
+Monte Carlo DEFF (this finite teaching population): 1.631 
+One PPS draw, cluster index: 3 
+Noninteger systematic example: 3 13 23 33 44 54 64 75 85 95 
+Allocation demo, n=61 (exact equal counts impossible):
+alloc
+ A  B 
+30 31 
+Last block complete: FALSE 

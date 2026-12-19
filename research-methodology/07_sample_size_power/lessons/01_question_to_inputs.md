@@ -181,6 +181,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 13](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 8](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 11](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - [Lakens D. Sample Size Justification. Collabra: Psychology. 2022;8(1):33267.](https://doi.org/10.1525/collabra.33267) — منطق توجیه اندازهٔ نمونه و آشکارسازی فرض‌ها.
 - [Chow SC, Shao J, Wang H, Lokhnygina Y. Sample Size Calculations in Clinical Research. 3rd ed.](https://www.routledge.com/Sample-Size-Calculations-in-Clinical-Research/Chow-Shao-Wang-Lokhnygina/p/book/9780367574728) — مرجع محاسبات در پژوهش بالینی.
 - [Faul F, et al. Statistical power analyses using G*Power 3.1.](https://doi.org/10.3758/BRM.41.4.1149) — روش‌های توان و نرم‌افزار G*Power.
@@ -191,12 +199,11 @@
 
 ## فیلم‌های آموزشی
 
-- [Statistical Power, Clearly Explained!!!](https://www.youtube.com/watch?v=Rsc5znwR5FA) — StatQuest with Josh Starmer؛ آشنایی با توان.
-- [Power Analysis, Clearly Explained!!!](https://www.youtube.com/watch?v=VX_M3tIyiYk) — StatQuest with Josh Starmer؛ پیوند توان و اندازهٔ نمونه.
-- [Power Analysis, Clearly Explained!!!](https://www.youtube.com/watch?v=VX_M3tIyiYk) — StatQuest with Josh Starmer؛ منطق توان.
-- [How To Calculate Sample Size Using Power Analysis](https://www.youtube.com/watch?v=PnWBh-mOrpM) — GraphPad Software؛ اجرای محاسبه.
+- [Statistical Power, Clearly Explained!!!](https://www.youtube.com/watch?v=Rsc5znwR5FA) — StatQuest with Josh Starmer
+- [Power Analysis, Clearly Explained!!!](https://www.youtube.com/watch?v=VX_M3tIyiYk) — StatQuest with Josh Starmer
+- [How To Calculate Sample Size Using Power Analysis](https://www.youtube.com/watch?v=PnWBh-mOrpM) — GraphPad Software
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

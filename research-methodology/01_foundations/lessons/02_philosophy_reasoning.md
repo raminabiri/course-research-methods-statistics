@@ -233,6 +233,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 4](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 6](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 7](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Stanford Encyclopedia of Philosophy. The Problem of Induction.](https://plato.stanford.edu/entries/induction-problem/) — مسئلهٔ توجیه استقرا.
 - [Stanford Encyclopedia of Philosophy. Karl Popper.](https://plato.stanford.edu/entries/popper/) — ابطال‌پذیری و رشد شناخت.
 - [Stanford Encyclopedia of Philosophy. Thomas Kuhn.](https://plato.stanford.edu/entries/thomas-kuhn/) — پارادایم و تغییر چارچوب.
@@ -248,11 +256,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Karl Popper, Science, & Pseudoscience — Crash Course Philosophy #8](https://www.youtube.com/watch?v=-X8Xfl0JdTQ) — Crash Course؛ زبان انگلیسی؛ موضوع: ابطال‌پذیری و مرزبندی علم.
-- [Hume: Skepticism and Induction, Part 1](https://www.youtube.com/watch?v=-QpUrSn3cWU) — Wireless Philosophy؛ زبان انگلیسی؛ موضوع: مسئلهٔ استقرا و مرز گذار از تجربه به انتظار.
-  [صفحهٔ معرفی و بررسی پیوند](https://www.khanacademy.org/v/humes-skepticism-part-1).
+- [Karl Popper, Science, & Pseudoscience: Crash Course Philosophy #8](https://www.youtube.com/watch?v=-X8Xfl0JdTQ) — CrashCourse
+- [PHILOSOPHY - Epistemology: Hume's Skepticism and Induction, Part 1 [HD]](https://www.youtube.com/watch?v=-QpUrSn3cWU) — Wireless Philosophy
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

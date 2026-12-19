@@ -88,16 +88,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 3](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 5](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [توصیه‌های هوش مصنوعی ICMJE](https://www.icmje.org/recommendations/browse/artificial-intelligence/)
 - [آیین پژوهش درست ALLEA](https://allea.org/code-of-conduct/)
 - [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
 
 ## فیلم‌های آموزشی
 
-- [ویرایشگران و کاربرد هوش مصنوعی، COPE](https://www.youtube.com/watch?v=R3sxqtOHYgw)
-- [هوش مصنوعی در نشر پزشکی](https://www.youtube.com/watch?v=s1HFtBEhwok)
+- [When editors suspect AI. COPE topic discussion introduction.](https://www.youtube.com/watch?v=R3sxqtOHYgw) — COPE (Committee on Publication Ethics)
+- [163 🤖 Artificial Intelligence in Medical Publishing | Authorship, Peer Review & Publication Ethics](https://www.youtube.com/watch?v=s1HFtBEhwok) — Anesthesia and Perioperative Medicine
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

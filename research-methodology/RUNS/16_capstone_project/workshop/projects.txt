@@ -1,0 +1,38 @@
+  group   score.n score.mean  score.sd
+1     A 20.000000  54.795000  7.295815
+2     B 20.000000  49.920000  5.631173
+A_minus_B     lower     upper 
+    4.875     0.694     9.056 
+   
+     0  1
+  A 13 27
+  B  9 31
+Call: survfit(formula = f, data = s)
+
+                group=A 
+        time       n.risk      n.event     survival      std.err lower 95% CI 
+     30.0000      17.0000      20.0000       0.5000       0.0791       0.3668 
+upper 95% CI 
+      0.6816 
+
+                group=B 
+        time       n.risk      n.event     survival      std.err lower 95% CI 
+     30.0000      14.0000      24.0000       0.3971       0.0778       0.2704 
+upper 95% CI 
+      0.5830 
+
+null device 
+          1 
+Call:
+survdiff(formula = f, data = s)
+
+         N Observed Expected (O-E)^2/E (O-E)^2/V
+group=A 40       27       32     0.770      1.77
+group=B 40       31       26     0.945      1.77
+
+ Chisq= 1.8  on 1 degrees of freedom, p= 0.2 
+          HR 2.5 % 97.5 %
+groupB 1.419 0.846  2.382
+       chisq df    p
+group   1.75  1 0.19
+GLOBAL  1.75  1 0.19

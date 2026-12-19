@@ -96,17 +96,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 5](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [Riley RD, et al. Calculating the sample size required for developing a clinical prediction model. BMJ. 2020;368:m441.](https://doi.org/10.1136/bmj.m441) — محاسبهٔ حجم نمونه در توسعهٔ مدل پیش‌بینی.
 - [Riley RD, et al. Minimum sample size for developing a multivariable prediction model: Part II—binary and time-to-event outcomes. Stat Med. 2019;38(7):1276–1296.](https://doi.org/10.1002/sim.7992) — روش‌های توسعهٔ مدل برای پیامدهای دودویی و زمان‌تا‌رویداد.
 - [Mokkink LB, et al. The COSMIN study reached international consensus on taxonomy, terminology, and definitions of measurement properties for health-related patient-reported outcomes.](https://doi.org/10.1016/j.jclinepi.2010.02.006) — تعریف ویژگی‌های سنجش و چارچوب ابزارها.
 
 ## فیلم‌های آموزشی
 
-- [Importance of sample size for AI-based prediction models in healthcare](https://www.youtube.com/watch?v=EN8NuKBS0W4) — Richard D. Riley؛ ملاحظات حجم نمونه در مدل‌های پیش‌بینی.
-- [Minimum sample size for external validation of a clinical prediction model with a continuous outcome](https://www.youtube.com/watch?v=JfYIa3ynY7I) — Richard D. Riley؛ اعتبارسنجی بیرونی مدل.
-- [Statistical Power, Clearly Explained!!!](https://www.youtube.com/watch?v=Rsc5znwR5FA) — StatQuest with Josh Starmer؛ مفاهیم پایهٔ توان، نه روش ویژهٔ مدل‌سازی.
+- [Importance of sample size for AI-based prediction models in healthcare](https://www.youtube.com/watch?v=EN8NuKBS0W4) — Richard_D_Riley
+- [Minimum sample size for external validation of a clinical prediction model with a continuous outcome](https://www.youtube.com/watch?v=JfYIa3ynY7I) — Richard_D_Riley
 
-فیلم‌های تکمیلی جایگزین روش‌های اختصاصی مدل پیش‌بینی یا روان‌سنجی نیستند. پخش آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

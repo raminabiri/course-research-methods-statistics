@@ -1,0 +1,62 @@
+# بازبینی عددهای درون درس
+
+[نیاز به بازبینی: تطبیق سطر به سطر عددها با منبع و اجرای متناظر در R]
+
+این فهرست برای بازبینی انسانی است. وجود عدد در اینجا نشانهٔ خطا نیست. شمارهٔ فصل، شناسه، زمان مطالعه، عنوان و نشانی کنار گذاشته می‌شوند. عددهای نوشته‌شده با حروف در این وارسی پیدا نمی‌شوند.
+
+- [M01-L01](../01_foundations/lessons/01_science_knowledge.md) — سطرهای 35، 95، 159، 177
+- [M01-L02](../01_foundations/lessons/02_philosophy_reasoning.md) — سطرهای 35، 72، 123، 132، 209
+- [M01-L03](../01_foundations/lessons/03_paradigms_approaches.md) — سطرهای 178
+- [M01-L04](../01_foundations/lessons/04_question_hypothesis.md) — سطرهای 70، 122، 162، 187، 192، 225، 237، 310، 348، 350، 352، 354، 356، 362، 364، 366، 368
+- [M02-L01](../02_literature_review/lessons/01_search_strategy.md) — سطرهای 93، 94، 95، 96، 97، 98، 99، 124، 126، 165، 197، 199، 201، 203، 211
+- [M02-L03](../02_literature_review/lessons/03_review_types.md) — سطرهای 15، 16، 17، 66
+- [M02-L04](../02_literature_review/lessons/04_critical_appraisal.md) — سطرهای 37، 39، 40، 51، 59، 96، 98
+- [M02-L05](../02_literature_review/lessons/05_synthesis_meta_analysis.md) — سطرهای 64، 66، 67، 69، 81، 94، 95، 96، 98، 120، 122، 124، 130، 132، 136، 138، 140، 142، 144، 146، 148، 150، 156، 158
+- [M03-L01](../03_study_designs/lessons/01_descriptive_cross_sectional.md) — سطرهای 37، 39، 63، 65، 66، 67، 68، 70، 76، 80، 81، 83، 89، 95، 96، 97، 98، 99، 107، 113، 117، 118، 120، 122، 132، 134، 152، 171، 183، 199، 202، 204، 206، 208
+- [M03-L03](../03_study_designs/lessons/03_clinical_trials.md) — سطرهای 45، 46، 47، 48، 49، 50، 72، 74، 109، 114
+- [M03-L04](../03_study_designs/lessons/04_laboratory_animal.md) — سطرهای 17، 19، 35، 51، 55، 57، 58، 59، 60، 61، 65، 67، 75، 83، 85، 94، 100، 102
+- [M03-L05](../03_study_designs/lessons/05_diagnostic_screening.md) — سطرهای 13، 40، 42، 43، 44، 54، 58، 59، 60، 62، 68، 69، 70، 71، 72، 80، 82، 84، 102، 107
+- [M03-L06](../03_study_designs/lessons/06_prediction_omics.md) — سطرهای 17، 31، 32، 33، 34، 42، 48، 54، 56، 57، 58، 59، 60، 66، 68، 92
+- [M03-L07](../03_study_designs/lessons/07_qualitative_mixed.md) — سطرهای 58، 59، 60، 61، 62، 63، 95، 96، 97، 98، 99
+- [M03-L08](../03_study_designs/lessons/08_implementation.md) — سطرهای 51، 52، 53، 54، 55، 56، 62، 63، 64، 76
+- [M04-L01](../04_bias_confounding_causality/lessons/01_error_bias.md) — سطرهای 17، 44، 81، 95، 106، 108
+- [M04-L02](../04_bias_confounding_causality/lessons/02_confounding_effect_modification.md) — سطرهای 47، 48، 50، 52، 53، 54، 56، 110، 111، 129، 130، 131، 132، 133، 163، 205، 207، 209، 211، 213، 217، 219، 221، 223
+- [M04-L04](../04_bias_confounding_causality/lessons/04_validity_transportability.md) — سطرهای 52، 62، 63، 64، 65، 66، 86، 101، 103، 105
+- [M05-L01](../05_measurement_questionnaire/lessons/01_construct_measure.md) — سطرهای 35، 36، 37، 38، 39، 40، 44، 55، 112
+- [M05-L02](../05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md) — سطرهای 29، 36، 37، 82، 83، 84، 85، 86، 87، 88، 104، 110، 114، 116، 161، 172، 174، 176، 178، 180
+- [M05-L04](../05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md) — سطرهای 55، 56، 57، 58، 59، 60، 111
+- [M06-L01](../06_sampling/lessons/01_population_frame.md) — سطرهای 57، 59، 70، 76، 78، 79، 80، 81، 113، 114، 115، 116، 117، 118، 136، 138
+- [M06-L02](../06_sampling/lessons/02_simple_systematic.md) — سطرهای 20، 36، 40، 44، 50، 62، 64، 80، 89، 91، 95، 97، 98، 99، 100، 106، 121، 123، 126، 134، 136، 137، 138، 139، 145، 150، 172، 197، 226، 228، 231
+- [M06-L04](../06_sampling/lessons/04_cluster_multistage.md) — سطرهای 56، 58، 62، 64، 76، 78، 80، 83، 85، 87، 89، 93، 95، 96، 97، 98، 117، 119، 124، 126، 134، 136، 137، 138، 139، 145، 158، 167، 169، 171، 202، 209، 211، 213، 215، 224، 238، 240، 243
+- [M06-L06](../06_sampling/lessons/06_qualitative_nonprobability.md) — سطرهای 78، 79، 80، 81
+- [M06-L07](../06_sampling/lessons/07_clinical_biological.md) — سطرهای 19، 74، 76، 77، 78، 79، 85، 127
+- [M06-L08](../06_sampling/lessons/08_protocol_randomization.md) — سطرهای 78، 79، 80، 81، 107، 108، 109، 110، 111، 112، 113، 114، 115، 116، 120، 124، 142
+- [M07-L01](../07_sample_size_power/lessons/01_question_to_inputs.md) — سطرهای 22، 48، 50، 56، 75، 77، 79، 98، 100، 102، 131، 141، 151، 153، 155، 157، 159، 162
+- [M07-L02](../07_sample_size_power/lessons/02_estimating_mean_proportion.md) — سطرهای 29، 31، 37، 39، 45، 47، 49، 51، 57، 59، 65، 70، 80، 82، 86، 95، 97
+- [M07-L03](../07_sample_size_power/lessons/03_group_comparisons.md) — سطرهای 38، 40، 52، 58، 60، 62، 68، 70، 72، 76، 78، 80، 95، 105، 118، 120، 150، 152، 154، 156، 158، 161
+- [M07-L04](../07_sample_size_power/lessons/04_survival_diagnostic.md) — سطرهای 15، 33، 41، 43، 45، 53، 59، 64، 72، 74، 76، 89، 91، 95
+- [M07-L06](../07_sample_size_power/lessons/06_prediction_psychometrics.md) — سطرهای 15، 43، 45، 55، 74، 81، 83
+- [M07-L07](../07_sample_size_power/lessons/07_biological_pilot.md) — سطرهای 15، 35، 41، 43، 47، 75
+- [M08-L01](../08_data_management_analysis/lessons/01_data_dictionary_forms.md) — سطرهای 21، 35، 45، 46، 48، 50، 54، 73، 83، 84، 85، 86، 87، 88، 110، 163، 165، 167، 169، 171، 180، 182، 185، 186، 191، 192، 194
+- [M08-L03](../08_data_management_analysis/lessons/03_analysis_plan.md) — سطرهای 38، 56، 75، 79، 100، 104، 112، 113، 114، 120، 132، 134، 136، 138، 140، 143
+- [M09-L01](../09_ethics_integrity/lessons/01_human_research_ethics.md) — سطرهای 58، 59، 60، 61، 62، 63، 83، 84، 85، 86، 87، 185، 187، 189، 191
+- [M09-L02](../09_ethics_integrity/lessons/02_animal_ethics_biosafety.md) — سطرهای 30، 40، 41، 42، 43، 44، 58
+- [M09-L03](../09_ethics_integrity/lessons/03_research_integrity.md) — سطرهای 44، 45، 46، 47، 63، 64، 65، 66، 68
+- [M10-L01](../10_proposal_writing/lessons/01_problem_rationale.md) — سطرهای 48، 49، 50، 51، 52، 53، 61، 62، 63، 64، 65، 160، 161، 162، 163، 164، 165، 181، 182، 183، 184، 185، 208، 231، 236، 238، 240، 242
+- [M10-L03](../10_proposal_writing/lessons/03_workplan_appendices.md) — سطرهای 44، 45، 46، 47، 48، 49، 59، 63، 64، 65، 66، 67، 68، 80، 81، 82، 139، 151، 152، 153، 154
+- [M11-L01](../11_reporting_publication/lessons/01_reporting_guidelines.md) — سطرهای 19، 28، 48، 49، 51، 53، 57، 65، 66، 67، 68، 108، 109، 110، 111، 112، 118، 119، 120، 121، 122، 136، 137، 138، 180، 182، 184، 186، 191
+- [M11-L02](../11_reporting_publication/lessons/02_manuscript_results.md) — سطرهای 28، 59، 60، 61، 62، 64، 81، 85، 91، 97، 99، 101، 103، 105، 106، 107، 108، 110، 112، 114، 120، 124، 134، 144، 149، 154، 155، 156، 157، 158، 159، 171، 181، 183، 185، 187، 189، 192
+- [M11-L03](../11_reporting_publication/lessons/03_submission_review.md) — سطرهای 21، 50، 58، 59، 60، 61، 62، 63، 71
+- [M11-L06](../11_reporting_publication/lessons/06_journal_selection.md) — سطرهای 19، 70، 86، 88، 89، 90، 91، 92، 93، 99، 101، 102، 103، 104، 106، 110، 132، 154، 155، 156، 157، 158، 166، 178، 180، 182، 184
+- [M12-L01](../12_research_grants/lessons/01_finding_funding.md) — سطرهای 36، 46، 48، 49، 50، 51، 60، 62، 64، 66، 68، 70، 74، 79، 85، 89، 90، 91، 92، 93، 95، 96، 97، 98، 99، 103، 107، 108، 109، 110، 112، 114، 116، 118، 122، 127، 137، 139، 145، 147، 149، 151، 153، 186، 187، 188، 189، 196
+- [M12-L03](../12_research_grants/lessons/03_review_award_management.md) — سطرهای 30، 36، 37، 38، 39، 43، 44، 45، 54، 55، 58، 60، 62، 64
+- [M13-L01](../13_project_research_management/lessons/01_project_lifecycle.md) — سطرهای 44، 45، 46، 47، 62، 64، 65، 66، 70، 75، 83، 87، 89، 122، 123، 124، 125، 132، 136
+- [M13-L03](../13_project_research_management/lessons/03_team_collaboration.md) — سطرهای 40، 41، 42، 43، 58، 59، 60، 61، 82
+- [M13-L04](../13_project_research_management/lessons/04_risk_quality_change.md) — سطرهای 20، 32، 40، 41، 42، 43، 58، 59، 60، 61، 65
+- [M14-L01](../14_psychology_sociology_of_researchers/lessons/01_judgment_and_research_culture.md) — سطرهای 35، 36، 37، 38، 57، 59، 60، 61، 62، 91
+- [M14-L02](../14_psychology_sociology_of_researchers/lessons/02_sustainable_research.md) — سطرهای 35، 36، 37، 38، 59، 60، 61، 62
+- [M15-L01](../15_open_science_tools_ai/lessons/01_preregistration.md) — سطرهای 17، 35، 36، 37، 38، 57، 59، 64، 88
+- [M15-L02](../15_open_science_tools_ai/lessons/02_reproducible_data_and_sharing.md) — سطرهای 17، 39، 40، 41، 42، 61، 63، 64، 65، 66
+- [M15-L04](../15_open_science_tools_ai/lessons/04_responsible_ai.md) — سطرهای 35، 36، 37، 38، 57، 59، 60، 61، 62، 67
+- [M16-L01](../16_capstone_project/lessons/01_design_and_peer_review.md) — سطرهای 35، 36، 37، 38، 42، 70
+- [M16-L03](../16_capstone_project/lessons/03_final_research_package.md) — سطرهای 17، 35، 36، 37، 38، 59، 61، 62، 63، 65، 70، 81، 83، 85، 87، 120

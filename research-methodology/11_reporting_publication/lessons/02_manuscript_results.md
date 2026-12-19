@@ -213,6 +213,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 16](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Lang TA, Altman DG. The SAMPL Guidelines.](https://doi.org/10.1186/1471-2288-10-37) — گزارش آماری روشن و پرهیز از گزارش گزینشی؛ عنوان و DOI با Crossref بررسی شدند.
 - [ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals.](https://www.icmje.org/recommendations/) — نگارش، گزارش و الزامات انتشار؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
 - [CONSORT 2025 statement.](https://doi.org/10.1136/bmj-2024-081123) — نمونه‌ای برای گزارش کارآزمایی و نمایش جریان افراد؛ عنوان و DOI با Crossref و EQUATOR بررسی شدند.
@@ -224,12 +232,12 @@
 
 ## فیلم‌های آموزشی
 
-- [How to Write a Scientific Manuscript](https://www.youtube.com/watch?v=u-Nd_iZT4to) — University of Rochester Medicine.
-- [Ten Useful Tips for Writing a Successful Manuscript: For Beginners](https://www.youtube.com/watch?v=jzw5g0RgM3M) — American Association of Pharmaceutical Scientists.
-- [What are plain language summaries?](https://www.youtube.com/watch?v=_e0KQPGrCv4) — Cochrane؛ ویدیویی که به صفحهٔ رسمی Cochrane پیوند شده است.
-- [How to Write a Plain Language PLS Summary](https://www.youtube.com/watch?v=RHhn0tqgKHQ) — UHN Pride in Patient Engagement in Research.
+- [How to Write a Scientific Manuscript](https://www.youtube.com/watch?v=u-Nd_iZT4to) — University of Rochester Medicine
+- [Ten Useful Tips for Writing a Successful Manuscript: For Beginners](https://www.youtube.com/watch?v=jzw5g0RgM3M) — American Association of Pharmaceutical Scientists
+- [What are Cochrane Plain Language Summaries?](https://www.youtube.com/watch?v=_e0KQPGrCv4) — Cochrane
+- [How to Write a Plain Language PLS Summary](https://www.youtube.com/watch?v=RHhn0tqgKHQ) — UHN Pride in Patient Engagement in Research
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

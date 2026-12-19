@@ -135,14 +135,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 6](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 12](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - CONSORT Group. CONSORT 2025 explanation and elaboration. [راهنمای گزارش کارآزمایی](https://doi.org/10.1136/bmj-2024-081124)
 - ICH. E9(R1) Addendum on estimands and sensitivity analysis in clinical trials. [راهنمای رسمی](https://www.ich.org/page/efficacy-guidelines)
 - Loudon K, et al. The PRECIS-2 tool. [BMJ](https://doi.org/10.1136/bmj.h2147)
 
 ## فیلم‌های آموزشی
 
-- [IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials](https://www.youtube.com/watch?v=tOj9TimZU7k) — NIH VideoCast؛ پرسش پژوهش و طراحی کارآزمایی.
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ فرضیه، شاهد و منطق طراحی آزمایشی.
+- [IPPCR 2015: A Research Question and Implications for Efficient Clinical Trials](https://www.youtube.com/watch?v=tOj9TimZU7k) — NIH VideoCast
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

@@ -1,0 +1,39 @@
+Fixed : g = 0.480  95%CI [0.363, 0.596]
+Random: g = 0.481  95%CI [0.360, 0.602]  PI [0.298, 0.665]
+Q = 7.44 (df = 7, p = 0.384), I2 = 6.0%, tau2 = 0.0018
+  omitted pooled_g
+1 Study_A    0.471
+2 Study_B    0.485
+3 Study_C    0.510
+4 Study_D    0.455
+5 Study_E    0.521
+6 Study_F    0.458
+7 Study_G    0.475
+8 Study_H    0.491
+Egger intercept p = 0.169 
+Loading required package: Matrix
+Loading required package: metadat
+Loading required package: numDeriv
+
+Loading the 'metafor' package (version 5.2-1). For an
+introduction to the package please type: help(metafor)
+
+
+Random-Effects Model (k = 8; tau^2 estimator: DL)
+
+tau^2 (estimated amount of total heterogeneity): 0.0015 (SE = 0.0163)
+tau (square root of estimated tau^2 value):      0.0387
+I^2 (total heterogeneity / total variability):   4.90%
+H^2 (total variability / sampling variability):  1.05
+
+Test for Heterogeneity:
+Q(df = 7) = 7.3609, p-val = 0.3923
+
+Model Results:
+
+estimate      se    zval    pval   ci.lb   ci.ub      
+  0.4807  0.0615  7.8161  <.0001  0.3602  0.6013  *** 
+
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+

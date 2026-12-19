@@ -191,6 +191,14 @@ gantt
 
 *شکل ۲. نمودار گانت با [تقویم ساختگی](../../10_proposal_writing/code/calendar.R) و [خروجی R](../../10_proposal_writing/code/calendar.txt)*
 
+### از خواندن جدول تا دفاع از تصمیم
+
+**گام آغازین** — از ردیف‌های درخواست‌شده آغاز کنید. هزینهٔ مجازِ درخواست‌نشده در پروندهٔ بودجه تعهدی ایجاد نکرده است. در [خروجی کارگاه](../code/practice.txt) از میان ۹ ردیف درخواستی، ۵ ردیف مجاز و ۴ ردیف نیازمند بازبینی‌اند. این سهم شمار ردیف‌ها را توصیف می‌کند. هنوز نمی‌دانیم چه سهمی از مبلغ درخواست پشتیبانی می‌شود.
+
+**تصمیم اجرایی** — تصور کنید یکی از ردیف‌های بی‌پوشش، هزینهٔ نگهداری نمونه است. حذف آن از جدول چه اثری بر روش دارد؟ زنجیرهٔ نگهداری را از گردآوری تا سنجش دنبال کنید. اگر آزمایشگاه میزبان این خدمت را می‌پذیرد، نوع خدمت، ظرفیت و مدرک تعهد را به پرونده بیفزایید. اگر تعهدی وجود ندارد، هزینه همچنان بی‌پوشش است.
+
+**نقد داور** — آیا کاهش شمار نمونه‌ها راه‌حل پذیرفتنی است؟ ابتدا برآورد هدف و دقت آن را دوباره بررسی کنید. اگر طرح کوچک‌تر پاسخ پرسش را نمی‌دهد، کاهش هزینه با تغییر دامنه یا یافتن منبع پشتیبان معنا پیدا می‌کند. سند تصمیم باید نشان دهد کدام هدف تغییر کرده و برای هر هدف باقی‌مانده چه هزینه‌ای لازم است.
+
 ## واژه‌نامهٔ کوتاه
 
 | واژه | معنا |
@@ -205,6 +213,14 @@ gantt
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Project Management، فصل 12](https://opentextbc.ca/projectmanagement/)
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 8](https://pressbooks.pub/scientificinquiryinsocialwork/)
+
+**منابع تکمیلی**
+
 - [NIH، یافتن فرصت، افراد تماس و مهلت‌ها](https://www.grants.nih.gov/grants-process/plan-to-apply/find-your-opportunity-contacts-and-due-dates)
 - [NIH، خواندن بخش‌های فراخوان](https://www.grants.nih.gov/grants-process/plan-to-apply/find-your-opportunity-contacts-and-due-dates/understand-funding-opportunities)
 - [NIH، سنجش ایده، منابع و همکاران](https://grants.nih.gov/grants-process/plan-to-apply/consider-your-idea-resources-and-collaborators)
@@ -214,12 +230,10 @@ gantt
 
 ## فیلم‌های آموزشی
 
-- [NIH Funding، آشنایی با گرنت و یافتن فرصت](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=869s)
-- [NIH Funding، مراحل ارسال با ASSIST، گام نخست یافتن فرصت](https://www.youtube.com/watch?v=Dx6ok21D044&t=55s)
-- [NIH Funding، آشنایی با فرایند درخواست گرنت](https://www.youtube.com/watch?v=YWSB4Mjsk2M)
-- [NIH Funding، بخش‌های فرم و پیوست‌های درخواست در ASSIST](https://www.youtube.com/watch?v=Dx6ok21D044)
+- [NIH Grant Basics and Need-to-Know Resources](https://www.youtube.com/watch?v=YWSB4Mjsk2M&t=869s) — NIH Funding
+- [Budgets – NIH Grant Applications](https://www.youtube.com/watch?v=zyRfNYjN8Ic) — University of Michigan Medical School Office of Research
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

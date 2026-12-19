@@ -148,6 +148,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 9](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 10](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 16](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Statistics Canada. Probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm) — راهنمای باز؛ مبانی روش‌های احتمالی.
 - [WHO. STEPS Manual.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/manuals) — راهنمای رسمی؛ بخش آماده‌سازی نمونه و بخش مدیریت و وزن‌دهی داده.
 - [Penn State. STAT 506: Sampling Theory and Methods.](https://online.stat.psu.edu/stat506/index.html) — یادداشت‌های دانشگاهی برای مطالعهٔ بیشتر.
@@ -157,11 +165,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ زبان انگلیسی؛ موضوع: انتخاب احتمالی، طبقه، خوشه و مرز سوگیری انتخاب.
-- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — NCRM / Roxanne Connelly؛ زبان انگلیسی؛ موضوع: خوشه، طرح پیچیده و پیامد آن برای تحلیل.
-  [صفحهٔ معرفی و بررسی پیوند](https://repository.ncrm.ac.uk/resources/video/?id=4512).
+- [Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy
+- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — National Centre for Research Methods (NCRM)
 
-هر دو پیوند بالا مستقیم به یوتیوب می‌روند. تاریخ بررسی عنوان و پیوند: ۲۰۲۶-۱۱-۱۴. پخش فیلم، زیرنویس و دسترسی جغرافیایی آزموده نشده‌اند. فیلم مکمل درس است؛ اگر بیان کوتاه فیلم با توضیح دقیق‌تر درس تفاوت دارد، فرض‌ها و مرز استنباط درس و منابع علمی را مبنا قرار دهید. درس و تمرین آفلاین‌اند؛ دیدن فیلم اینترنت می‌خواهد.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

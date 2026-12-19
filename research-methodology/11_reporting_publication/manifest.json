@@ -29,7 +29,10 @@
         "STROBE",
         "PUBMED_TYPES",
         "CARE",
-        "SPIRIT_2025"
+        "SPIRIT_2025",
+        "READ-P11",
+        "READ-S16",
+        "READ-C14"
       ],
       "videos": [
         "EQUATOR_PAHO_TRANSPARENT",
@@ -90,7 +93,10 @@
         "COCHRANE_PLS",
         "WHO_RISK",
         "CDC_HEALTH_LITERACY",
-        "GIGERENZER_RISK"
+        "GIGERENZER_RISK",
+        "READ-P11",
+        "READ-S16",
+        "READ-C15"
       ],
       "videos": [
         "ROCHESTER_MANUSCRIPT",
@@ -144,7 +150,10 @@
         "ICMJE",
         "COPE",
         "CREDIT_NISO",
-        "ORCID"
+        "ORCID",
+        "READ-P11",
+        "READ-S16",
+        "READ-M15"
       ],
       "videos": [
         "UMICH_REVIEWERS",
@@ -202,7 +211,10 @@
         "LEIDEN_MANIFESTO",
         "DORA",
         "CLARIVATE_JCR",
-        "SCOPUS_CITESCORE"
+        "SCOPUS_CITESCORE",
+        "READ-P11",
+        "READ-S3",
+        "READ-C7"
       ],
       "videos": [
         "ROYAL_SOCIETY_PREDATORY",

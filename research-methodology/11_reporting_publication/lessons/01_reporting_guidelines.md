@@ -211,6 +211,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 16](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [EQUATOR Network. Reporting guidelines.](https://www.equator-network.org/reporting-guidelines/) — راهنمای زنده برای یافتن رهنمود مناسب؛ این شبکه تصریح می‌کند رهنمود گزارش‌دهی ابزار طراحی یا سنجش کیفیت نیست.
 - [CONSORT 2025 statement.](https://doi.org/10.1136/bmj-2024-081123) — گزارش کارآزمایی‌های تصادفی؛ عنوان و DOI با Crossref و صفحهٔ رسمی EQUATOR بررسی شدند.
 - [PRISMA 2020 statement.](https://doi.org/10.1136/bmj.n71) — گزارش مرورهای نظام‌مند؛ DOI و عنوان با Crossref و EQUATOR بررسی شدند.
@@ -223,12 +231,12 @@
 
 ## فیلم‌های آموزشی
 
-- [EQUATOR Network – PAHO: Transparent reporting of health research is essential](https://www.youtube.com/watch?v=hndKp3ITmKg) — PAHO TV؛ ضبط نشست دربارهٔ گزارش شفاف پژوهش سلامت.
-- [EQUATOR Network STROBE webinar recording](https://www.youtube.com/watch?v=j6kNhhgQTrc) — PAHO TV؛ نشست دربارهٔ رهنمود STROBE.
-- [Types of Journal Articles: Original Research vs. Research Review](https://www.youtube.com/watch?v=lEvvMwhjaDI) — Kapiʻolani Community College Library.
-- [How to tell an original research article from a review article](https://www.youtube.com/watch?v=YE32HLlSOM0) — LSU Libraries.
+- [EQUATOR Network - PAHO: Transparent reporting of health research is essential](https://www.youtube.com/watch?v=hndKp3ITmKg) — PAHO TV
+- [EQUATOR Network Strobe webinar recording 20140319](https://www.youtube.com/watch?v=j6kNhhgQTrc) — PAHO TV
+- [Types of Journal Articles: Original Research vs. Research Review](https://www.youtube.com/watch?v=lEvvMwhjaDI) — Kapiʻolani Community College Library
+- [How to tell an original research article from a review article](https://www.youtube.com/watch?v=YE32HLlSOM0) — LSU Libraries
 
-پخش فیلم‌ها آزموده نشده است. همهٔ عددهای پرونده ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

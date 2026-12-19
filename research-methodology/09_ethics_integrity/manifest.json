@@ -29,7 +29,10 @@
         "WHO_ICTRP_PRIMARY",
         "CLINICALTRIALS_POLICY",
         "OHRP_QI",
-        "SPIRIT_2013"
+        "SPIRIT_2013",
+        "READ-P3",
+        "READ-S5",
+        "READ-C7"
       ],
       "videos": [
         "HHS_BELMONT",
@@ -81,7 +84,10 @@
       "references": [
         "NC3RS_3RS",
         "ARRIVE_2020",
-        "WHO_LBM4"
+        "WHO_LBM4",
+        "READ-P3",
+        "READ-M16",
+        "READ-S5"
       ],
       "videos": [
         "NC3RS_3RS_VIDEO",
@@ -130,7 +136,10 @@
         "ORI_MISCONDUCT",
         "ICMJE_RECOMMENDATIONS",
         "CREDIT_TAXONOMY",
-        "COPE_RETRACTION"
+        "COPE_RETRACTION",
+        "READ-P3",
+        "READ-C7",
+        "READ-D"
       ],
       "videos": [
         "NIH_MISCONDUCT_CASES",

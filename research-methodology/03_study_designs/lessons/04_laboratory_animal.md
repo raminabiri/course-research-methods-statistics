@@ -121,14 +121,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 8](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 12](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Project Management، فصل 14](https://opentextbc.ca/projectmanagement/)
+
+**منابع تکمیلی**
+
 - Percie du Sert N, et al. The ARRIVE guidelines 2.0. [راهنما و توضیح‌ها](https://arriveguidelines.org/arrive-guidelines)
 - Lazic SE, et al. What exactly is ‘N’ in cell culture and animal experiments? [PLOS Biology](https://doi.org/10.1371/journal.pbio.2005282)
 - Lord SJ, et al. SuperPlots: Communicating reproducibility and variability in cell biology. [Journal of Cell Biology](https://doi.org/10.1083/jcb.202001064)
 
 ## فیلم‌های آموزشی
 
-- [Experimental Unit](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society؛ واحد آزمایشی و شمار تکرارها.
-- [Introduction to experimental design](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy؛ فرضیه، شاهد و اصول طرح آزمایش.
+- [The importance of experimental units](https://www.youtube.com/watch?v=WQSWJLDcy5M) — British Pharmacological Society
+- [Introduction to experimental design | High school biology | Khan Academy](https://www.youtube.com/watch?v=ceWyayKg3QY) — Khan Academy
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

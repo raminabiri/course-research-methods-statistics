@@ -40,7 +40,10 @@
         "M12-L01-R3",
         "M12-L02-R1",
         "M12-L02-R2",
-        "M12-L02-R3"
+        "M12-L02-R3",
+        "READ-M12",
+        "READ-P2",
+        "READ-S8"
       ],
       "videos": [
         "M12-L01-V1",
@@ -84,7 +87,10 @@
       "references": [
         "M12-L03-R1",
         "M12-L03-R2",
-        "M12-L03-R3"
+        "M12-L03-R3",
+        "READ-M14",
+        "READ-P11",
+        "READ-S3"
       ],
       "videos": [
         "M12-L03-V1",

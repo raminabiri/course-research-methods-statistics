@@ -115,6 +115,14 @@
 |بازتولید|داور از ورودی به جدول یکسان رسیده است|بخشی از محاسبه به فایل شخصی وابسته است|
 |تفسیر|نتیجه به همین بسته محدود است|کیفیت همهٔ ابزارها داوری شده است|
 
+### از خواندن جدول تا دفاع از تصمیم
+
+**نمونهٔ گزارش داور** — طبق [اجرای پروتکل](../code/protocol.txt)، از ۱۶ اجرای موفق، ۸ اجرا خروجی همخوان داشتند. هیچ‌یک از اجرای موفق، وضعیت تطابق نامعلوم نداشت. پس هر دو کران تحلیل حساسیت به ۰٫۵ رسیدند. ۸ شکست اجرا همچنان جدا گزارش می‌شوند. یکسانی این کران‌ها به معنی نبود نااطمینانی آماری نیست. این تحلیل فقط حساسیت نتیجه به خانه‌های گمشدهٔ تطابق را نشان می‌دهد.
+
+**دفاع از مخرج** — داور می‌پرسد چرا شکست اجرا را در مخرج نیاورده‌اید. به عبارت «در میان اجرای موفق» در پرسش برگردید. سپس [شاخص تکمیلی](../../15_open_science_tools_ai/code/practice.txt) را نشان دهید که همهٔ تلاش‌ها را در مخرج دارد. برای مدیر زیرساخت، این شاخص از هزینهٔ تلاش‌های ناموفق نیز خبر می‌دهد. برای تحلیلگر، سهم تطابق مشروط به اجرا کمک می‌کند ناسازگاری خروجی را جدا پیگیری کند.
+
+**صورت‌جلسهٔ تحویل** — پرسش، تعریف موفقیت، نسخهٔ فایل، فرمان و جدول فراوانی را کنار هم قرار دهید. اگر داور فقط با جایگزینی یک فایل شخصی به همان نتیجه رسید، تحویل باز می‌ماند. فایل را به بسته بیفزایید یا راه دسترسی مجاز به آن را ثبت کنید. سپس بازسازی را در پوشهٔ خالی تکرار کنید و نام بازبین و نتیجه را در دفتر تغییر بنویسید.
+
 ## واژه‌نامهٔ کوتاه
 
 | واژه | معنا |
@@ -125,16 +133,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 11](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 16](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [راهنماهای گزارش پژوهش EQUATOR](https://equator-network.org/about/reporting-guidelines.html)
 - [جعبه‌ابزار پژوهش بالینی NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
 - [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
 
 ## فیلم‌های آموزشی
 
-- [تقسیم کار به بسته‌های قابل تحویل](https://www.youtube.com/watch?v=PyR2VLP3xnA)
-- [مراحل تشکیل پرونده و پیوست‌ها با ASSIST](https://www.youtube.com/watch?v=Dx6ok21D044)
+- [How to Create a Work Breakdown Structure: A WBS Masterclass](https://www.youtube.com/watch?v=PyR2VLP3xnA) — Online PM Courses - Mike Clayton
+- [Reproducibility and Replicability in Science](https://www.youtube.com/watch?v=Y6hhJvIZhls) — The National Academies of Sciences, Engineering, and Medicine
 
-فیلم‌ها مکمل‌اند. پخش آن‌ها آزموده نشده است. پرونده و عددهای آموزشی ساختگی‌اند.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

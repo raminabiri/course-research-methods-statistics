@@ -229,6 +229,14 @@ Zotero و نرم‌افزارهای مشابه برای نگهداشت استن�
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 2](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Cochrane Handbook، فصل ۴: جست‌وجو و گزینش مطالعه‌ها](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04) — نقش متخصص جست‌وجو، پایگاه‌ها، حساسیت و ثبت جست‌وجو.
 - [راهنمای PubMed](https://pubmed.ncbi.nlm.nih.gov/help/) — فیلدها، جست‌وجوی پیشرفته و نگاشت عبارت‌ها.
 - [صفحهٔ MeSH در کتابخانهٔ ملی پزشکی آمریکا](https://www.nlm.nih.gov/mesh/meshhome.html) — ساختار سرعنوان‌های موضوعی.
@@ -241,12 +249,12 @@ Zotero و نرم‌افزارهای مشابه برای نگهداشت استن�
 
 ## فیلم‌های آموزشی
 
-- [آموزش‌های ویدیویی PubMed](https://www.youtube.com/watch?v=xPy4tCr4j8Q) — مجموعهٔ آموزشی پیوندخورده از منبع آموزش زیست‌اطلاعاتی؛ پخش آزموده نشده است.
-- [How to Conduct a Systematic Review](https://www.youtube.com/watch?v=wfq_GvI2j3s) — ویدیوی معرفی‌شده به نام Cochrane در فهرست منابع آموزشی؛ پخش و کانال اصلی در این محیط تأیید نشده است.
-- [راهنمای ویدیویی ورود داده به ASReview](https://www.youtube.com/watch?v=-Rw291AE2OI) — پیوندی که در راهنمای ASReview برای ورود داده معرفی شده است؛ پخش آزموده نشده است.
-- [How to Use PRISMA for Systematic Reviews](https://www.youtube.com/watch?v=N6y7tvkYoZs) — راهنمای نمودار جریان در فهرست آموزشی؛ کانال اصلی و پخش در این محیط تأیید نشده است.
+- [PubMed: Find Articles on a Topic](https://www.youtube.com/watch?v=xPy4tCr4j8Q) — National Library of Medicine
+- [Random-effects meta-analysis methods in RevMan (Cochrane Statistical Editor training 2022)](https://www.youtube.com/watch?v=4gsaUl5uh70) — Cochrane Training
+- [New in ASReview LAB v0.19: RIS-file import/export functionality](https://www.youtube.com/watch?v=-Rw291AE2OI) — ASReview TV
+- [PRISMA Extension for Scoping Reviews (PRISMA-ScR)](https://www.youtube.com/watch?v=HOU6VbOmLjw) — KT Program
 
-پخش فیلم‌ها آزموده نشده است.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

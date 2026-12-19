@@ -30,7 +30,10 @@
         "PRESS",
         "PRISMA2020",
         "ASREVIEW",
-        "VANDE-SCHOOT"
+        "VANDE-SCHOOT",
+        "READ-P2",
+        "READ-S2",
+        "READ-C4"
       ],
       "videos": [
         "YT_PUBMED",
@@ -85,7 +88,10 @@
         "PRISMA2020",
         "PRISMA-SCR",
         "COCHRANE-9",
-        "SWIM"
+        "SWIM",
+        "READ-P2",
+        "READ-S4",
+        "READ-C1"
       ],
       "videos": [
         "YT_COCHRANE_REVIEW",
@@ -135,7 +141,10 @@
         "ROBINSI",
         "QUADAS2",
         "ROBIS",
-        "COCHRANE-14"
+        "COCHRANE-14",
+        "READ-P6",
+        "READ-S3",
+        "READ-C8"
       ],
       "videos": [
         "YT_ROB2_PART1",
@@ -185,7 +194,10 @@
         "COCHRANE-10",
         "SWIM",
         "COCHRANE-14",
-        "COCHRANE-13"
+        "COCHRANE-13",
+        "READ-P13",
+        "READ-S4",
+        "READ-C10"
       ],
       "videos": [
         "YT_RANDOM_EFFECTS",

@@ -127,14 +127,24 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 5](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 9](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 6](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - Bossuyt PM, et al. STARD 2015: essential items for reporting diagnostic accuracy studies. [BMJ](https://doi.org/10.1136/bmj.h5527)
 - Whiting PF, et al. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. [Journal of Clinical Epidemiology](https://doi.org/10.1016/j.jclinepi.2010.06.001)
 - Cochrane. Handbook for Systematic Reviews of Diagnostic Test Accuracy. [راهنمای روش‌شناختی](https://training.cochrane.org/handbook-diagnostic-test-accuracy/current)
 
 ## فیلم‌های آموزشی
 
-- [Techniques for random sampling and avoiding bias](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy؛ گزینش نمونه؛ مکملی برای فهم طیف جمعیت.
-- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — NCRM؛ طرح نمونه‌گیری و مخرج‌های جمعیتی؛ مکمل بحث قابلیت تعمیم.
+- [Techniques for random sampling and avoiding bias | Study design | AP Statistics | Khan Academy](https://www.youtube.com/watch?v=PdXDLNNXPik) — Khan Academy
+- [Introduction to Complex Samples](https://www.youtube.com/watch?v=6RuRSZIUcn8) — National Centre for Research Methods (NCRM)
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

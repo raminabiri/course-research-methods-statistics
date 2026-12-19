@@ -122,6 +122,14 @@ PRISMA 2020 راهنمای گزارش مرور نظام‌مند است؛ پرو
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 2](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 4](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Cochrane Handbook، فصل 1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current)
+
+**منابع تکمیلی**
+
 - [Grant و Booth، گونه‌شناسی مرورها](https://doi.org/10.1111/j.1471-1842.2009.00848.x) — تفاوت هدف‌ها و روش‌های مرور.
 - [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) — راهنمای گزارش مرورهای نظام‌مند.
 - [PRISMA-ScR](https://www.prisma-statement.org/scoping) — راهنمای گزارش مرور دامنه‌ای.
@@ -130,8 +138,10 @@ PRISMA 2020 راهنمای گزارش مرور نظام‌مند است؛ پرو
 
 ## فیلم‌های آموزشی
 
-- [How to Conduct a Systematic Review](https://www.youtube.com/watch?v=wfq_GvI2j3s) — ویدیوی معرفی‌شده به نام Cochrane در فهرست آموزشی؛ پخش آزموده نشده است.
-- [ویدیوی آغازین مرور دامنه‌ای](https://www.youtube.com/watch?v=HOU6VbOmLjw) — پیوند رسمی PRISMA-ScR؛ پخش آزموده نشده است.
+- [Random-effects meta-analysis methods in RevMan (Cochrane Statistical Editor training 2022)](https://www.youtube.com/watch?v=4gsaUl5uh70) — Cochrane Training
+- [PRISMA Extension for Scoping Reviews (PRISMA-ScR)](https://www.youtube.com/watch?v=HOU6VbOmLjw) — KT Program
+
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

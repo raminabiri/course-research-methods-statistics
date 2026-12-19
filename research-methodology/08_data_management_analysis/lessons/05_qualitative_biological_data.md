@@ -92,6 +92,14 @@
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 7](https://opentextbc.ca/researchmethods/)
+- [Scientific Inquiry in Social Work، فصل 13](https://pressbooks.pub/scientificinquiryinsocialwork/)
+- [Good enough practices in scientific computing — DOI 10.1371/journal.pcbi.1005510](https://doi.org/10.1371/journal.pcbi.1005510)
+
+**منابع تکمیلی**
+
 - [Braun V, Clarke V. Using thematic analysis in psychology. Qualitative Research in Psychology. 2006;3(2):77–101.](https://doi.org/10.1191/1478088706qp063oa) — مبانی تحلیل مضمون.
 - [Tong A, Sainsbury P, Craig J. COREQ: a 32-item checklist for interviews and focus groups. International Journal for Quality in Health Care. 2007;19(6):349–357.](https://doi.org/10.1093/intqhc/mzm042) — راهنمای گزارش مصاحبه و گروه کانونی.
 - [Bustin SA, et al. The MIQE guidelines: minimum information for publication of quantitative real-time PCR experiments. Clinical Chemistry. 2009;55(4):611–622.](https://doi.org/10.1373/clinchem.2008.112797) — اطلاعات لازم برای گزارش RT-qPCR.
@@ -99,10 +107,10 @@
 
 ## فیلم‌های آموزشی
 
-- [Thematic analysis - an introduction](https://www.youtube.com/watch?v=5zFcC10vOVY) — Professor Victoria Clarke؛ مقدمهٔ تحلیل مضمون.
-- [MIQE Guidelines and TaqMan Assays--Taq Talk Episode 28](https://www.youtube.com/watch?v=Bq_52XQ4EXA) — Thermo Fisher Scientific؛ نمونه‌ای از گزارش qPCR.
+- [Thematic analysis - an introduction](https://www.youtube.com/watch?v=5zFcC10vOVY) — Professor Victoria Clarke
+- [MIQE Guidelines and TaqMan Assays--Taq Talk Episode 28](https://www.youtube.com/watch?v=Bq_52XQ4EXA) — Thermo Fisher Scientific
 
-عنوان و کانال از فراداده بررسی شد؛ پخش آزموده نشده است. ویدیوها مکمل‌اند و برای روش کیفی و استاندارد آزمایشگاهی، متن منبع را نیز بخوانید.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 

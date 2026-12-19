@@ -38,3 +38,8 @@ package <- c(fixed$b,fit$b,fit$QE,fit$I2,fit$tau2,pred$pi.lb,pred$pi.ub)
 print(cbind(manual,package))
 print(c(k=k,W=sum(w),S=sum(w*dat$g),C=sum(w)-sum(w^2)/sum(w),WR=sum(wr),SR=sum(wr*dat$g),se=se_re,t=qt(.975,k-2)))
 stopifnot(max(abs(manual-package))<1e-8)
+# Recompute the effect and variance directly from the reported summaries.
+es <- escalc("SMD",m1i=mean1,sd1i=sd1,n1i=n1,m2i=mean2,sd2i=sd2,n2i=n2,data=dat)
+raw_fit <- rma(yi,vi,data=es,method="DL")
+print(data.frame(study=dat$study,manual_g=dat$g,escalc_g=es$yi,manual_v=dat$vg,escalc_v=es$vi))
+print(c(DL=as.numeric(raw_fit$b),Q=raw_fit$QE,I2=raw_fit$I2,tau2=raw_fit$tau2))

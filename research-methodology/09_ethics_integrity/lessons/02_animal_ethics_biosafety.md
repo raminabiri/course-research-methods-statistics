@@ -109,16 +109,24 @@ ARRIVE 2.0 چارچوب گزارش پژوهش حیوانی است و ده مور
 
 ## منابع و مطالعهٔ بیشتر
 
+**مطالعهٔ هدایت‌شده**
+
+- [Research Methods in Psychology، فصل 3](https://opentextbc.ca/researchmethods/)
+- [Project Management، فصل 16](https://opentextbc.ca/projectmanagement/)
+- [Scientific Inquiry in Social Work، فصل 5](https://pressbooks.pub/scientificinquiryinsocialwork/)
+
+**منابع تکمیلی**
+
 - [NC3Rs. The 3Rs.](https://nc3rs.org.uk/who-we-are/3rs) — تعریف و کاربست جایگزینی، کاهش و بهسازی.
 - [Percie du Sert N, et al. The ARRIVE guidelines 2.0. PLoS Biology. 2020;18(7):e3000410.](https://doi.org/10.1371/journal.pbio.3000410) — راهنمای گزارش پژوهش حیوانی.
 - [World Health Organization. Laboratory biosafety manual, 4th ed. 2020.](https://www.who.int/publications/i/item/9789240011311) — چارچوب ارزیابی خطر و مدیریت ایمنی زیستی.
 
 ## فیلم‌های آموزشی
 
-- [The 3Rs: Their definition, application and importance to your work](https://www.youtube.com/watch?v=LdKiD5pW2XY) — National Centre for the Replacement, Refinement and Reduction of Animals in Research (NC3Rs).
-- [WHO Laboratory Biosafety Manual 4th edition](https://www.youtube.com/watch?v=Zfow99vtV0Y) — Fondation Mérieux؛ آشنایی با راهنمای سازمان جهانی بهداشت.
+- [The 3Rs. Their definition, application and importance to your work](https://www.youtube.com/watch?v=LdKiD5pW2XY) — National Centre for the 3Rs
+- [WHO Laboratory Biosafety Manual 4th edition](https://www.youtube.com/watch?v=Zfow99vtV0Y) — Fondation Mérieux
 
-عنوان و ناشر با فرادادهٔ YouTube بررسی شدند؛ پخش فیلم‌ها آزموده نشده است. ارزیابی خطر و مجوز را از نهاد محل پژوهش بگیرید.
+عنوان و نام کانال از فرادادهٔ رسمی یوتیوب در ۲۰۲۶-۱۲-۱۹ بازیابی شد. پخش بررسی نشده است.
 
 ## 💬 پرسش از ChatGPT
 
