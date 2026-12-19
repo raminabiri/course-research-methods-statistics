@@ -1,0 +1,165 @@
+# مدخل‌های مکتوب نیازمند تطبیق
+
+[نیاز به بازبینی: فصل یا DOI در متن مدخل تشخیص داده نشد. برای راهنماهای رسمی، نشانی و بخش مربوط بررسی شود.]
+
+- M01-L01 — [Stanford Encyclopedia of Philosophy. The Analysis of Knowledge.](https://plato.stanford.edu/entries/knowledge-analysis/) — دانش گزاره‌ای و نقد تعریف‌های سادهٔ دانش.
+- M01-L01 — [Stanford Encyclopedia of Philosophy. Science and Pseudo-Science.](https://plato.stanford.edu/entries/pseudo-science/) — مسئلهٔ مرزبندی و محدودیت معیارهای یگانه.
+- M01-L01 — [Stanford Encyclopedia of Philosophy. Scientific Method.](https://plato.stanford.edu/entries/scientific-method/) — تاریخ روش، فرضیه و گوناگونی کار علمی.
+- M01-L01 — [National Academies of Sciences, Engineering, and Medicine. Reproducibility and Replicability in Science. 2019. Executive Summary.](https://www.ncbi.nlm.nih.gov/books/NBK547535/) — تعریف بازتولید محاسباتی و تکرار با دادهٔ تازه.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. The Problem of Induction.](https://plato.stanford.edu/entries/induction-problem/) — مسئلهٔ توجیه استقرا.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Karl Popper.](https://plato.stanford.edu/entries/popper/) — ابطال‌پذیری و رشد شناخت.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Thomas Kuhn.](https://plato.stanford.edu/entries/thomas-kuhn/) — پارادایم و تغییر چارچوب.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Imre Lakatos.](https://plato.stanford.edu/entries/lakatos/) — برنامه‌های پژوهشی و پیش‌روندگی.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Paul Feyerabend.](https://plato.stanford.edu/entries/feyerabend/) — نقد روش یگانه.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Bayesian Epistemology.](https://plato.stanford.edu/entries/epistemology-bayesian/) — درجهٔ باور و به‌روزرسانی.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Scientific Realism.](https://plato.stanford.edu/entries/scientific-realism/) — تعهد به نظریه و سازوکار.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Scientific Method.](https://plato.stanford.edu/entries/scientific-method/) — تاریخ روش، فرضیه و گوناگونی کار علمی.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Logical Empiricism.](https://plato.stanford.edu/entries/logical-empiricism/) — تنوع دیدگاه‌های تجربه‌گرایی منطقی.
+- M01-L02 — [Stanford Encyclopedia of Philosophy. Scientific Objectivity.](https://plato.stanford.edu/entries/scientific-objectivity/) — عینیت، ارزش و نقد جمعی.
+- M01-L03 — [Creswell JW, Klassen AC, Plano Clark VL, Smith KC. Best Practices for Mixed Methods Research in the Health Sciences. NIH/OBSSR; 2011.](https://obssr.od.nih.gov/research-resources/mixed-methods-research) — طراحی و ارزیابی پژوهش آمیخته در سلامت.
+- M01-L03 — [Schoonenboom J, Johnson RB. How to Construct a Mixed Methods Research Design. 2017.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5602001/) — منطق طراحی و تلفیق بخش‌های کمی و کیفی.
+- M01-L03 — [Stanford Encyclopedia of Philosophy. Scientific Method.](https://plato.stanford.edu/entries/scientific-method/) — تاریخ روش، فرضیه و گوناگونی کار علمی.
+- M01-L04 — [Columbia University Irving Institute. Designing and Refining a Research Question.](https://www.irvinginstitute.columbia.edu/designing-and-refining-research-question) — چارچوب‌های پرسش و پیوند ویدئوهای دانشگاهی.
+- M01-L04 — [ICH. E9(R1): Addendum on Estimands and Sensitivity Analysis in Clinical Trials. 2019.](https://database.ich.org/sites/default/files/E9-R1_Step4_Guideline_2019_1203.pdf) — صورت دقیق پرسش و برآورد هدف در کارآزمایی.
+- M01-L04 — [Stanford Encyclopedia of Philosophy. Measurement in Science.](https://plato.stanford.edu/entries/measurement-science/) — مفهوم و منطق اندازه‌گیری.
+- M01-L04 — [NC3Rs. Experimental Design Assistant: Experimental unit.](https://eda.nc3rs.org.uk/experimental-design-unit) — واحد آزمایشی و تمایز آن از سنجش‌های تکراری.
+- M01-L04 — [COSMIN. Explanation & Elaboration document of the COSMIN Reporting Guideline 2.0. Version 1.0; September 2024.](https://www.cosmin.nl/wp-content/uploads/EE-document_final-version-website.pdf) — تعریف سازه و تمایز مدل بازتابی و تکوینی.
+- M01-L04 — [Hernán MA, Robins JM. Causal Inference: What If. 2020. Author resource page.](https://miguelhernan.org/whatifbook) — مرجع مطالعهٔ بیشتر برای نقش‌های علّی و نمودارها.
+- M02-L01 — [راهنمای PubMed](https://pubmed.ncbi.nlm.nih.gov/help/) — فیلدها، جست‌وجوی پیشرفته و نگاشت عبارت‌ها.
+- M02-L01 — [صفحهٔ MeSH در کتابخانهٔ ملی پزشکی آمریکا](https://www.nlm.nih.gov/mesh/meshhome.html) — ساختار سرعنوان‌های موضوعی.
+- M02-L01 — [PRISMA-S](https://www.prisma-statement.org/prisma-search) — گزارش‌دهی جست‌وجوی مرورهای نظام‌مند.
+- M02-L01 — [PRESS guideline](https://pubmed.ncbi.nlm.nih.gov/27409668/) — چارچوب بازبینی تخصصی راهبرد.
+- M02-L01 — [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) — نمودار جریان و گزارش شمارها.
+- M02-L01 — [ASReview: Data format](https://asreview.readthedocs.io/en/latest/lab/data_format.html) — ساختار فایل رکوردها و محدودیت دادهٔ ورودی.
+- M02-L03 — [PRISMA 2020](https://www.prisma-statement.org/prisma-2020) — راهنمای گزارش مرورهای نظام‌مند.
+- M02-L03 — [PRISMA-ScR](https://www.prisma-statement.org/scoping) — راهنمای گزارش مرور دامنه‌ای.
+- M02-L03 — [SWiM](https://swim.sphsu.gla.ac.uk/) — گزارش سنتز بدون فراتحلیل اثرها.
+- M02-L04 — [ROBINS-I](https://www.bmj.com/content/355/bmj.i4919) — خطر سوگیری در پژوهش‌های مداخله‌ای غیرتصادفی.
+- M02-L04 — [QUADAS-2](https://pubmed.ncbi.nlm.nih.gov/22007046/) — ارزیابی مطالعه‌های دقت تشخیصی.
+- M02-L04 — [ROBIS](https://pubmed.ncbi.nlm.nih.gov/26092286/) — خطر سوگیری در مرورهای نظام‌مند.
+- M02-L05 — [SWiM](https://swim.sphsu.gla.ac.uk/) — گزارش سنتز بدون فراتحلیل.
+- M03-L01 — WHO. STEPwise approach to NCD risk factor surveillance: instrument and methods. [راهنمای WHO STEPS](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/instrument)
+- M03-L01 — CDC/NCHS. NHANES survey design and analytic guidance. [راهنمای طراحی نمونه](https://wwwn.cdc.gov/nchs/nhanes/tutorials/SampleDesign.aspx)
+- M03-L01 — Hernán MA, Robins JM. Causal Inference: What If. [کتاب آزاد](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/)
+- M03-L03 — ICH. E9(R1) Addendum on estimands and sensitivity analysis in clinical trials. [راهنمای رسمی](https://www.ich.org/page/efficacy-guidelines)
+- M03-L04 — Percie du Sert N, et al. The ARRIVE guidelines 2.0. [راهنما و توضیح‌ها](https://arriveguidelines.org/arrive-guidelines)
+- M03-L05 — Cochrane. Handbook for Systematic Reviews of Diagnostic Test Accuracy. [راهنمای روش‌شناختی](https://training.cochrane.org/handbook-diagnostic-test-accuracy/current)
+- M03-L06 — PROBAST. Prediction model Risk Of Bias ASsessment Tool. [ابزار و راهنما](https://www.probast.org/)
+- M03-L06 — Brazma A, et al. Minimum information about a microarray experiment (MIAME). [راهنمای GEO/NLM](https://www.ncbi.nlm.nih.gov/geo/info/MIAME.html)
+- M03-L08 — RE-AIM. Reach, Effectiveness, Adoption, Implementation, Maintenance. [چارچوب و ابزارها](https://re-aim.org/)
+- M04-L01 — Greenland S, Lash TL. Bias analysis. In: Modern Epidemiology. [صفحهٔ کتاب](https://shop.lww.com/Modern-Epidemiology/p/9781451193282)
+- M04-L01 — STROBE. راهنمای گزارش مطالعه‌های مشاهده‌ای. [بیانیه](https://www.strobe-statement.org/)
+- M04-L02 — Hernán MA, Robins JM. Causal Inference: What If. [کتاب آزاد](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/)
+- M04-L02 — Rothman KJ, Greenland S, Lash TL. Modern Epidemiology. [صفحهٔ کتاب](https://shop.lww.com/Modern-Epidemiology/p/9781451193282)
+- M04-L04 — Shadish WR, Cook TD, Campbell DT. Experimental and quasi-experimental designs for generalized causal inference. [صفحهٔ کتاب](https://www.worldcat.org/title/47825254)
+- M04-L04 — Hernán MA, Robins JM. Causal Inference: What If. [کتاب آزاد](https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/)
+- M05-L01 — DeVellis RF, Thorpe CT. Scale Development: Theory and Applications. [صفحهٔ ناشر](https://us.sagepub.com/en-us/nam/scale-development/book269156)
+- M05-L01 — AERA, APA, NCME. Standards for Educational and Psychological Testing. [وبگاه رسمی استانداردها](https://www.testingstandards.net/)
+- M05-L02 — Willis GB. Cognitive Interviewing: A Tool for Improving Questionnaire Design. [مشخصات کتاب در NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK144065/)
+- M05-L02 — DeVellis RF, Thorpe CT. Scale Development: Theory and Applications. [صفحهٔ ناشر](https://us.sagepub.com/en-us/nam/scale-development/book269156)
+- M05-L04 — Clinical and Laboratory Standards Institute. Quality Management System: A Model for Laboratory Services. [فهرست استانداردها](https://clsi.org/standards/products/quality-management-systems/)
+- M06-L01 — [Statistics Canada. Probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm) — راهنمای باز؛ مبانی روش‌های احتمالی.
+- M06-L01 — [WHO. STEPS Manual.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/manuals) — راهنمای رسمی؛ بخش آماده‌سازی نمونه و بخش مدیریت و وزن‌دهی داده.
+- M06-L01 — [Penn State. STAT 506: Sampling Theory and Methods.](https://online.stat.psu.edu/stat506/index.html) — یادداشت‌های دانشگاهی برای مطالعهٔ بیشتر.
+- M06-L02 — [Statistics Canada. Probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm) — راهنمای باز؛ مبانی روش‌های احتمالی.
+- M06-L02 — [Penn State. STAT 506: Sampling Theory and Methods.](https://online.stat.psu.edu/stat506/index.html) — یادداشت‌های دانشگاهی برای مطالعهٔ بیشتر.
+- M06-L02 — [WHO. STEPS planning and sampling tools.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/planning-sampling) — ابزارهای برنامه‌ریزی و انتخاب نمونه.
+- M06-L02 — [WHO. STEPS Manual.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/manuals) — راهنمای رسمی؛ بخش آماده‌سازی نمونه و بخش مدیریت و وزن‌دهی داده.
+- M06-L04 — [Statistics Canada. Probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm) — راهنمای باز؛ مبانی روش‌های احتمالی.
+- M06-L04 — [Penn State. STAT 506, Lesson 03: Unequal Probability Sampling.](https://online.stat.psu.edu/stat506/Lesson03) — یادداشت دانشگاهی؛ احتمال نابرابر و برآوردگرها.
+- M06-L04 — [WHO. STEPS planning and sampling tools.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/planning-sampling) — ابزارهای برنامه‌ریزی و انتخاب نمونه.
+- M06-L04 — [WHO. STEPS Manual.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/manuals) — راهنمای رسمی؛ بخش آماده‌سازی نمونه و بخش مدیریت و وزن‌دهی داده.
+- M06-L04 — [CDC / NCHS. NHANES Tutorials: Variance Estimation.](https://wwwn.cdc.gov/nchs/nhanes/tutorials/varianceestimation.aspx) — تعریف اثر طرح و وابستگی آن به برآورد و پیامد.
+- M06-L04 — [CDC / NCHS. NHANES Tutorials: Weighting.](https://wwwn.cdc.gov/nchs/nhanes/tutorials/weighting.aspx) — وزن پایه و تعدیل پاسخ در یک پیمایش واقعی.
+- M06-L04 — [AAPOR. Response Rates: An Overview.](https://aapor.org/response-rates/) — تعریف نرخ پاسخ و مرز ارتباط آن با سوگیری.
+- M06-L06 — [Statistics Canada. Non-probability sampling.](https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/nonprob/5214898-eng.htm) — راهنمای باز؛ روش‌های غیراحتمالی.
+- M06-L06 — [Braun and Clarke. Designing for Reflexive TA.](https://www.thematicanalysis.net/designing-for-reflexive-ta/) — همسویی طراحی و کفایت داده با تحلیل مضمون بازاندیشانه.
+- M06-L07 — [NC3Rs. Experimental Design Assistant: Experimental unit.](https://eda.nc3rs.org.uk/experimental-design-unit) — راهنمای رسمی؛ شناسایی واحد آزمایشی.
+- M06-L08 — [NC3Rs. Experimental Design Assistant: Allocation.](https://eda.nc3rs.org.uk/experimental-design-allocation) — راهنمای رسمی؛ تخصیص در آزمایش زیستی.
+- M06-L08 — [WHO. STEPS planning and sampling tools.](https://www.who.int/teams/noncommunicable-diseases/surveillance/systems-tools/steps/planning-sampling) — ابزارهای برنامه‌ریزی و انتخاب نمونه.
+- M07-L01 — [Chow SC, Shao J, Wang H, Lokhnygina Y. Sample Size Calculations in Clinical Research. 3rd ed.](https://www.routledge.com/Sample-Size-Calculations-in-Clinical-Research/Chow-Shao-Wang-Lokhnygina/p/book/9780367574728) — مرجع محاسبات در پژوهش بالینی.
+- M07-L02 — [Lwanga SK, Lemeshow S. Sample Size Determination in Health Studies: A Practical Manual. WHO.](https://iris.who.int/handle/10665/40062) — راهنمای سازمان جهانی بهداشت برای برآوردهای سلامت.
+- M07-L02 — [Cochran WG. Sampling Techniques. 3rd ed. Wiley; 1977.](https://www.wiley.com/en-us/Sampling+Techniques%2C+3rd+Edition-p-9780471162407) — مرجع طراحی نمونه و تصحیح جامعهٔ محدود.
+- M07-L03 — [Chow SC, et al. Sample Size Calculations in Clinical Research.](https://www.routledge.com/Sample-Size-Calculations-in-Clinical-Research/Chow-Shao-Wang-Lokhnygina/p/book/9780367574728) — محاسبات مقایسهٔ میانگین‌ها و نسبت‌ها.
+- M08-L01 — [NIH. Data Management and Sharing Policy.](https://sharing.nih.gov/data-management-and-sharing-policy) — سیاست مدیریت و اشتراک‌گذاری داده.
+- M08-L03 — [ICH E9(R1): Addendum on Estimands and Sensitivity Analysis in Clinical Trials.](https://database.ich.org/sites/default/files/E9-R1_Step4_Guideline_2019_1203.pdf) — برآورد هدف و تحلیل حساسیت.
+- M09-L01 — [World Medical Association. Declaration of Helsinki, revised 2024.](https://www.wma.net/policies-post/wma-declaration-of-helsinki/) — اصول اخلاقی پژوهش پزشکی با انسان و داده یا نمونهٔ شناسایی‌پذیر.
+- M09-L01 — [CIOMS. International Ethical Guidelines for Health-related Research Involving Humans, 4th ed., 2016.](https://cioms.ch/publications/product/international-ethical-guidelines-for-health-related-research-involving-humans/) — راهنمای بین‌المللی پژوهش سلامت.
+- M09-L01 — [U.S. HHS, Office for Human Research Protections. The Belmont Report.](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html) — متن بنیادین دربارهٔ احترام، سودرسانی و عدالت؛ قانون جهان‌شمول نیست.
+- M09-L01 — [World Medical Association. Declaration of Helsinki, revised 2024.](https://www.wma.net/policies-post/wma-declaration-of-helsinki/) — ثبت عمومی پیش از ورود شرکت‌کننده و حفاظت از افراد.
+- M09-L01 — [WHO International Clinical Trials Registry Platform. Primary registries.](https://www.who.int/tools/clinical-trials-registry-platform/network/primary-registries) — شبکه و ثبت‌گاه‌های اصلی.
+- M09-L01 — [ClinicalTrials.gov. Policies.](https://clinicaltrials.gov/policy) — سیاست‌های ثبت و گزارش در سامانهٔ آمریکا؛ دامنهٔ مقرراتی ویژه.
+- M09-L01 — [OHRP. Quality Improvement Activities FAQs.](https://www.hhs.gov/ohrp/regulations-and-policy/guidance/quality-improvement-activities/index.html) — راهنمای آمریکا برای تمایز برخی فعالیت‌های بهبود کیفیت از پژوهش انسانی.
+- M09-L02 — [NC3Rs. The 3Rs.](https://nc3rs.org.uk/who-we-are/3rs) — تعریف و کاربست جایگزینی، کاهش و بهسازی.
+- M09-L02 — [World Health Organization. Laboratory biosafety manual, 4th ed. 2020.](https://www.who.int/publications/i/item/9789240011311) — چارچوب ارزیابی خطر و مدیریت ایمنی زیستی.
+- M09-L03 — [U.S. Office of Research Integrity. Definition of Research Misconduct.](https://ori.hhs.gov/definition-misconduct) — تعریف جعل، تحریف و سرقت ادبی در چارچوب آمریکا.
+- M09-L03 — [International Committee of Medical Journal Editors. Recommendations.](https://www.icmje.org/recommendations/) — نویسندگی، تعارض منافع و گزارش علمی پزشکی.
+- M09-L03 — [NISO. CRediT Contributor Roles Taxonomy.](https://credit.niso.org/) — نقش‌های مشارکت در تولید پژوهش.
+- M09-L03 — [COPE. Retraction guidelines.](https://publicationethics.org/retraction-guidelines) — راهنمای ناشران برای بازپس‌گیری.
+- M10-L01 — [International Council for Harmonisation. ICH E6(R3) Good Clinical Practice. 2025.](https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf) — راهنمای کارآزمایی بالینی؛ دامنهٔ انطباق را با مقررات محل بسنجید.
+- M10-L03 — [NIH. Application Guide.](https://grants.nih.gov/grants/how-to-apply-application-guide.html) — ساختار و پیوست‌های درخواست گرنت در آمریکا؛ فرم هر فراخوان را جدا بخوانید.
+- M10-L03 — [International Council for Harmonisation. ICH E6(R3) Good Clinical Practice.](https://database.ich.org/sites/default/files/ICH_E6%28R3%29_Step4_FinalGuideline_2025_0106.pdf) — مسئولیت‌ها و کیفیت در کارآزمایی؛ دامنهٔ مقرراتی را بررسی کنید.
+- M11-L01 — [EQUATOR Network. Reporting guidelines.](https://www.equator-network.org/reporting-guidelines/) — راهنمای زنده برای یافتن رهنمود مناسب؛ این شبکه تصریح می‌کند رهنمود گزارش‌دهی ابزار طراحی یا سنجش کیفیت نیست.
+- M11-L01 — [STROBE checklist and explanation.](https://www.equator-network.org/reporting-guidelines/strobe/) — صفحهٔ رسمی رهنمود مطالعه‌های مشاهده‌ای و چک‌لیست‌های طرح‌محور.
+- M11-L01 — [PubMed User Guide. Publication types.](https://pubmed.ncbi.nlm.nih.gov/help/#publicationtypes) — واژگان نمایه‌سازی انواع انتشار در پایگاه NLM؛ صفحه در ۲۰۲۶ به‌روز شده است.
+- M11-L01 — [EQUATOR Network. Reporting guidelines.](https://www.equator-network.org/reporting-guidelines/) — پیوند نوع گزارش با طرح؛ تفاوت گزارش مقالهٔ نتیجه و پروتکل را در صفحه‌های هر رهنمود بررسی کنید.
+- M11-L01 — [CARE checklist.](https://www.care-statement.org/checklist) — اجزای گزارش مورد، از جمله جدول زمانی، ارزیابی تشخیصی، پیگیری و رضایت.
+- M11-L02 — [ICMJE. Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals.](https://www.icmje.org/recommendations/) — نگارش، گزارش و الزامات انتشار؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
+- M11-L02 — [EQUATOR Network. Writing manuscripts.](https://www.equator-network.org/about-us/what-is-a-reporting-guideline/) — کاربرد رهنمود هنگام نگارش و تکمیل چک‌لیست.
+- M11-L02 — [Cochrane. Plain-language summaries.](https://www.cochrane.org/evidence) — نمونه‌های خلاصهٔ یافته برای بیماران و مردم؛ صفحه تعریف می‌کند خلاصه باید زبان روزمره داشته باشد و میزان اطمینان را هم بازگو کند.
+- M11-L02 — [World Health Organization. Communicating risk in public health emergencies.](https://www.who.int/publications/i/item/9789241550208) — زمینه و بافت در ارتباط خطر سلامت؛ راهنمای رسمی WHO.
+- M11-L02 — [CDC. What Is Health Literacy?](https://www.cdc.gov/health-literacy/php/about/index.html) — سواد سلامت فردی و مسئولیت سازمان در فراهم‌کردن اطلاعات قابل فهم.
+- M11-L03 — [ICMJE. Recommendations.](https://www.icmje.org/recommendations/) — نویسندگی، تعارض منافع، ارسال و تصحیح پس از انتشار؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
+- M11-L03 — [COPE. Core practices.](https://publicationethics.org/core-practices) — اصول درستکاری نشر، داوری و رسیدگی به نگرانی‌ها؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
+- M11-L03 — [NISO. Contributor Role Taxonomy (CRediT).](https://credit.niso.org/) — ۱۴ نقش مشارکت و مرز آن با معیار نویسندگی؛ صفحهٔ رسمی بررسی شد.
+- M11-L03 — [ORCID. Researcher identifier.](https://orcid.org/) — شناسهٔ پایدار پژوهشگر؛ پروفایل باید به‌دست همان پژوهشگر نگه‌داری شود.
+- M11-L06 — [Think. Check. Submit. Journals.](https://thinkchecksubmit.org/journals/) — چک‌لیست بررسی هویت، داوری، نمایه، هزینه و سیاست؛ صفحهٔ رسمی بررسی شد.
+- M11-L06 — [Directory of Open Access Journals. Guide to applying.](https://doaj.org/apply/guide/) — معیارهای گزینش دسترسی آزاد و سیاست شفافیت؛ صفحهٔ رسمی در ۲۰۲۶ بررسی شد.
+- M11-L06 — [Clarivate. Master Journal List.](https://mjl.clarivate.com/home) — وارسی مجلات Web of Science در منبع رسمی Clarivate.
+- M11-L06 — [U.S. National Library of Medicine. About MEDLINE.](https://www.nlm.nih.gov/medline/medline_overview.html) — توضیح نسبت MEDLINE با PubMed؛ صفحهٔ NLM در ۲۰۲۵ بازبینی شده است.
+- M11-L06 — [COPE. Core practices.](https://publicationethics.org/core-practices) — اصول اخلاق نشر برای وارسی سیاست و فرایند مجله؛ صفحهٔ رسمی شناسایی شد، اما دریافت خودکار آن در این محیط محدود بود.
+- M11-L06 — [San Francisco Declaration on Research Assessment (DORA).](https://sfdora.org/read/) — توصیه‌های ارزیابی پژوهش؛ دامنهٔ رسمی شناسایی شد، اما دریافت خودکار صفحه در این محیط محدود بود.
+- M11-L06 — [Clarivate. Journal Citation Reports.](https://clarivate.com/academia-government/scientific-and-academic-research/research-funding-analytics/journal-citation-reports/) — منبع JIF و دسته‌بندی مجله؛ صفحهٔ رسمی و انتشار ۲۰۲۶ بررسی شد.
+- M11-L06 — [Elsevier. CiteScore metrics.](https://www.elsevier.com/products/scopus/metrics/citescore) — تعریف و منبع جاری CiteScore؛ صفحهٔ رسمی توضیح می‌دهد سنجه باید همراه ورودی کیفی و بیش از یک شاخص خوانده شود.
+- M12-L01 — [NIH، یافتن فرصت، افراد تماس و مهلت‌ها](https://www.grants.nih.gov/grants-process/plan-to-apply/find-your-opportunity-contacts-and-due-dates)
+- M12-L01 — [NIH، خواندن بخش‌های فراخوان](https://www.grants.nih.gov/grants-process/plan-to-apply/find-your-opportunity-contacts-and-due-dates/understand-funding-opportunities)
+- M12-L01 — [NIH، سنجش ایده، منابع و همکاران](https://grants.nih.gov/grants-process/plan-to-apply/consider-your-idea-resources-and-collaborators)
+- M12-L01 — [NIH، راهنمای نگارش بخش‌های درخواست](https://www.grants.nih.gov/grants-process/write-application/advice-on-application-sections)
+- M12-L01 — [NIH، ساخت و توجیه بودجه](https://www.grants.nih.gov/grants-process/write-application/advice-on-application-sections/develop-your-budget)
+- M12-L01 — [NIH، پیش‌نیازهای برنامه‌ریزی درخواست](https://www.grants.nih.gov/grants-process/plan-to-apply)
+- M12-L03 — [NIH، مسیر پژوهشگر از درخواست تا مدیریت اعطا](https://www.grants.nih.gov/new-to-nih/information-for/researchers)
+- M12-L03 — [NIH، مرور چرخهٔ گرنت و گزارش‌ها](https://grants.nih.gov/grants/grants-process-overview.pdf)
+- M12-L03 — [NIDDK، ارسال و داوری درخواست](https://www.niddk.nih.gov/research-funding/process/apply)
+- M13-L01 — [راهنمای مدیریت پروژهٔ PM²، کمیسیون اروپا](https://op.europa.eu/en/publication-detail/-/publication/b8458be2-821d-11eb-9ac9-01aa75ed71a1/language-en)
+- M13-L01 — [کاربرگ‌های PM²، کمیسیون اروپا](https://pm2.europa.eu/pm2-artefacts_en)
+- M13-L01 — [راهنمای پژوهش اجرایی TDR](https://adphealth.org/irtoolkit/)
+- M13-L03 — [راهنمای مدیریت پروژهٔ PM²، کمیسیون اروپا](https://op.europa.eu/en/publication-detail/-/publication/b8458be2-821d-11eb-9ac9-01aa75ed71a1/language-en)
+- M13-L03 — [کاربرگ‌های PM²، کمیسیون اروپا](https://pm2.europa.eu/pm2-artefacts_en)
+- M13-L03 — [فرم‌های گردآوری و ثبت انحراف NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
+- M13-L03 — [راهنمای پژوهش اجرایی TDR](https://adphealth.org/irtoolkit/)
+- M13-L03 — [راهنمای مدیریت برنامهٔ PM²، کمیسیون اروپا](https://ec.europa.eu/assets/pm2/PgM/pm2-pgm-overview-edition2025.v.1.0.html)
+- M13-L04 — [کاربرگ‌های PM²، کمیسیون اروپا](https://pm2.europa.eu/pm2-artefacts_en)
+- M13-L04 — [جعبه‌ابزار پژوهش بالینی NCCIH](https://www.nccih.nih.gov/grants/toolbox)
+- M13-L04 — [فرم‌های گردآوری و ثبت انحراف NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
+- M13-L04 — [راهنمای پژوهش اجرایی TDR](https://adphealth.org/irtoolkit/)
+- M14-L01 — [آیین پژوهش درست ALLEA](https://allea.org/code-of-conduct/)
+- M14-L01 — [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
+- M14-L01 — [راهنمای داوری EQUATOR](https://equator-network.org/toolkits/peer-reviewing-research/index.html)
+- M14-L02 — [آیین پژوهش درست ALLEA](https://allea.org/code-of-conduct/)
+- M14-L02 — [راهکارهای همکاری PM²](https://pm2.europa.eu/pm2-artefacts_en)
+- M14-L02 — [راهنمای اجرای پژوهش TDR](https://adphealth.org/irtoolkit/)
+- M15-L01 — [راهنمای ثبت OSF](https://help.osf.io/article/330-registrations)
+- M15-L01 — [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
+- M15-L01 — [راهنماهای گزارش پژوهش EQUATOR](https://equator-network.org/about/reporting-guidelines.html)
+- M15-L02 — [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
+- M15-L02 — [راهنمای ثبت OSF](https://help.osf.io/article/330-registrations)
+- M15-L02 — [جعبه‌ابزار پژوهش بالینی NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
+- M15-L04 — [توصیه‌های هوش مصنوعی ICMJE](https://www.icmje.org/recommendations/browse/artificial-intelligence/)
+- M15-L04 — [آیین پژوهش درست ALLEA](https://allea.org/code-of-conduct/)
+- M15-L04 — [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
+- M16-L01 — [راهنمای اجرای پژوهش TDR](https://adphealth.org/irtoolkit/)
+- M16-L01 — [راهنماهای گزارش پژوهش EQUATOR](https://equator-network.org/about/reporting-guidelines.html)
+- M16-L01 — [راهنمای داوری EQUATOR](https://equator-network.org/toolkits/peer-reviewing-research/index.html)
+- M16-L03 — [راهنماهای گزارش پژوهش EQUATOR](https://equator-network.org/about/reporting-guidelines.html)
+- M16-L03 — [جعبه‌ابزار پژوهش بالینی NIMH](https://www.nimh.nih.gov/funding/clinical-research/clinical-research-toolbox/nimh-clinical-research-toolbox)
+- M16-L03 — [توصیه‌نامهٔ علم باز یونسکو](https://www.unesco.org/en/legal-affairs/recommendation-open-science)
