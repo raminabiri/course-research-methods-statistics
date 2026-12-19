@@ -31,3 +31,10 @@ for(type in c("forest","funnel")){
  dev.off()
 }
 print(data.frame(dat$study,g=dat$g,v=dat$vg,w,wr))
+fixed <- rma(yi=dat$g,vi=dat$vg,method="FE")
+pred <- predict(fit,pi.type="Riley")
+manual <- c(FE=g_fe,DL=g_re,Q=Q,I2=I2,tau2=tau2,lower=pi_lo,upper=pi_hi)
+package <- c(fixed$b,fit$b,fit$QE,fit$I2,fit$tau2,pred$pi.lb,pred$pi.ub)
+print(cbind(manual,package))
+print(c(k=k,W=sum(w),S=sum(w*dat$g),C=sum(w)-sum(w^2)/sum(w),WR=sum(wr),SR=sum(wr*dat$g),se=se_re,t=qt(.975,k-2)))
+stopifnot(max(abs(manual-package))<1e-8)
