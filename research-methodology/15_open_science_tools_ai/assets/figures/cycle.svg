@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Tahoma,sans-serif" text-anchor="middle" font-size="24" fill="#114550">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#b35930"/></marker></defs>
+<rect width="760" height="340" rx="22" fill="#edf8f7"/>
+<g fill="none" stroke="#b35930" stroke-width="4" marker-end="url(#a)"><path d="M455 44Q610 44 610 130"/><path d="M610 204Q610 294 475 294"/><path d="M290 294Q148 294 148 204"/><path d="M148 130Q148 44 300 44"/></g>
+<text x="380" y="52">برنامه‌ریزی</text><text x="610" y="177">گردآوری و توصیف</text><text x="380" y="302">تحلیل و نگهداری</text><text x="148" y="177">اشتراک و بازکاربرد</text><text x="380" y="177" font-size="32">FAIR</text></svg>

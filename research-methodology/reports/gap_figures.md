@@ -52,7 +52,9 @@
 - M14-L01 (1) 14_psychology_sociology_of_researchers/assets/figures/01_judgment_and_research_culture.svg
 - M14-L02 (1) 14_psychology_sociology_of_researchers/assets/figures/02_sustainable_research.svg
 - M15-L01 (1) 15_open_science_tools_ai/assets/figures/01_preregistration.svg
-- M15-L02 (1) 15_open_science_tools_ai/assets/figures/02_reproducible_data_and_sharing.svg
+- M15-L02 (2) 15_open_science_tools_ai/assets/figures/cycle.svg 15_open_science_tools_ai/assets/figures/02_reproducible_data_and_sharing.svg
 - M15-L04 (1) 15_open_science_tools_ai/assets/figures/04_responsible_ai.svg
 - M16-L01 (1) 16_capstone_project/assets/figures/01_design_and_peer_review.svg
 - M16-L03 (1) 16_capstone_project/assets/figures/03_final_research_package.svg
+
+افزون بر فایل‌ها، نمودار گانت در متن درس‌های M10-L03، M12-L01 و M13-L01 آمده است.

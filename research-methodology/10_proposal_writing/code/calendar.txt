@@ -1,0 +1,7 @@
+gantt
+    dateFormat YYYY-MM-DD
+    section برنامه
+    طراحی فرم :a,2026-01-01, 3d
+    بازخوانی :b, after a, 2d
+    راهنمای ثبت :c, after a, 3d
+    تحویل :milestone, after b c, 0d
