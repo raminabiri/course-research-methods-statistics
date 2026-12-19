@@ -1,0 +1,37 @@
+  normal        t   invite    total complete invite85 invite75 
+      63       64       76      152      151      178      202 
+    delta
+sd    5  8
+  9  52 21
+  10 64 26
+  12 92 37
+           raw         finite           need      premature premature_need 
+      322.6944       277.9818       278.0000       278.2084       279.0000 
+  conservative         mean_n 
+      385.0000       217.0000 
+      se100       se400     se_mean margin_mean 
+      0.050       0.025       0.300       0.588 
+paired_normal      paired_t         pairs        prop15        prop08 
+     56.00000      57.76444      58.00000     121.00000     471.00000 
+       de complete invite clusters enrol
+[1,] 1.48       95    106        5   125
+[2,] 1.57      314    314       16   320
+[3,] 2.14      428    428       22   440
+         events          rate40          rate30           cases positive_target 
+            247             618             824             139             695 
+negative_target          cohort        observed          rate10 
+            174              80              58             600 
+          prediction       event_fraction events_per_parameter 
+          800.000000             0.100000             3.333333 
+               pilot              enrol75              enrol60 
+            0.750000           160.000000           200.000000 
+            previous             expected          probability 
+         762.0000000          139.0000000            0.5151297 
+                goal                first previous_probability 
+           0.9000000          763.0000000            0.8969847 
+   first_probability 
+           0.9001223 
+        need80          wrong expected_wrong         params   raw_complete 
+      100.0000        96.0000        76.8000         8.0000       150.0625 
+    raw_invite rounded_hazard 
+      177.6471       246.5079 

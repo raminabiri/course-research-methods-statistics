@@ -31,12 +31,12 @@
 - [M06-L06](../06_sampling/lessons/06_qualitative_nonprobability.md) — سطرهای 78، 79، 80، 81
 - [M06-L07](../06_sampling/lessons/07_clinical_biological.md) — سطرهای 19، 74، 76، 77، 78، 79، 85، 127
 - [M06-L08](../06_sampling/lessons/08_protocol_randomization.md) — سطرهای 78، 79، 80، 81، 107، 108، 109، 110، 111، 112، 113، 114، 115، 116، 120، 124، 142
-- [M07-L01](../07_sample_size_power/lessons/01_question_to_inputs.md) — سطرهای 22، 48، 50، 56، 75، 77، 79، 98، 100، 102، 131، 141، 151، 153، 155، 157، 159، 162
-- [M07-L02](../07_sample_size_power/lessons/02_estimating_mean_proportion.md) — سطرهای 29، 31، 37، 39، 45، 47، 49، 51، 57، 59، 65، 70، 80، 82، 86، 95، 97
-- [M07-L03](../07_sample_size_power/lessons/03_group_comparisons.md) — سطرهای 38، 40، 52، 58، 60، 62، 68، 70، 72، 76، 78، 80، 95، 105، 118، 120، 150، 152، 154، 156، 158، 161
-- [M07-L04](../07_sample_size_power/lessons/04_survival_diagnostic.md) — سطرهای 15، 33، 41، 43، 45، 53، 59، 64، 72، 74، 76، 89، 91، 95
-- [M07-L06](../07_sample_size_power/lessons/06_prediction_psychometrics.md) — سطرهای 15، 43، 45، 55، 74، 81، 83
-- [M07-L07](../07_sample_size_power/lessons/07_biological_pilot.md) — سطرهای 15، 35، 41، 43، 47، 75
+- [M07-L01](../07_sample_size_power/lessons/01_question_to_inputs.md) — سطرهای 22، 50، 52، 58، 77، 79، 81، 100، 102، 104، 133، 143، 153، 155، 157، 159، 161، 164، 170
+- [M07-L02](../07_sample_size_power/lessons/02_estimating_mean_proportion.md) — سطرهای 31، 33، 39، 41، 47، 49، 51، 53، 59، 61، 67، 72، 82، 84، 88، 97، 99، 103
+- [M07-L03](../07_sample_size_power/lessons/03_group_comparisons.md) — سطرهای 40، 42، 54، 60، 62، 64، 70، 72، 74، 78، 80، 82، 97، 107، 120، 122، 152، 154، 156، 158، 160، 163، 173، 175
+- [M07-L04](../07_sample_size_power/lessons/04_survival_diagnostic.md) — سطرهای 15، 35، 43، 45، 47، 55، 61، 66، 74، 76، 78، 91، 93، 97، 101، 103، 105
+- [M07-L06](../07_sample_size_power/lessons/06_prediction_psychometrics.md) — سطرهای 15، 45، 47، 57، 76، 83، 85، 89
+- [M07-L07](../07_sample_size_power/lessons/07_biological_pilot.md) — سطرهای 15، 37، 43، 45، 49، 77، 83
 - [M08-L01](../08_data_management_analysis/lessons/01_data_dictionary_forms.md) — سطرهای 21، 35، 45، 46، 48، 50، 54، 73، 83، 84، 85، 86، 87، 88، 110، 163، 165، 167، 169، 171، 180، 182، 185، 186، 191، 192، 194
 - [M08-L03](../08_data_management_analysis/lessons/03_analysis_plan.md) — سطرهای 38، 56، 75، 79، 100، 104، 112، 113، 114، 120، 132، 134، 136، 138، 140، 143
 - [M09-L01](../09_ethics_integrity/lessons/01_human_research_ethics.md) — سطرهای 58، 59، 60، 61، 62، 63، 83، 84، 85، 86، 87، 185، 187، 189، 191
