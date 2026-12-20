@@ -1,0 +1,26 @@
+M08-L01
+ hypothetical  file_missing file_fraction 
+       0.0800       21.0000        0.0525 
+     control intervention 
+       0.070        0.035 
+        due       known  documented       lower       upper 
+100.0000000  90.0000000   0.6666667   0.6000000   0.7000000 
+         due complete unknown among_known lower upper
+original  10        9       0         0.9   0.9   0.9
+review    10        9       1         1.0   0.9   1.0
+[1] "records=12 due=10 known=10 completed=9 unknown=0 rate=90.0% bounds=90.0%..90.0%"
+[1] "records=12 due=10 known=9 completed=9 unknown=1 rate=100.0% bounds=90.0%..100.0%"
+M08-L03
+independent   identical  bonferroni 
+  0.6415141   0.0500000   0.0025000 
+        se      lower      upper          p  important 
+0.51021346 0.20000000 2.20000000 0.01867494 3.00000000 
+         A          B difference 
+      0.60       0.45       0.15 
+ by84  by90 
+FALSE  TRUE 
+relative_change           lower           upper 
+          -0.22           -0.42            0.04 
+  baseline comparison difference
+1      0.1      0.078     -0.022
+2      0.4      0.312     -0.088

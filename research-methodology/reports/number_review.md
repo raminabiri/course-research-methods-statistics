@@ -37,8 +37,8 @@
 - [M07-L04](../07_sample_size_power/lessons/04_survival_diagnostic.md) — سطرهای 15، 35، 43، 45، 47، 55، 61، 66، 74، 76، 78، 91، 93، 97، 101، 103، 105
 - [M07-L06](../07_sample_size_power/lessons/06_prediction_psychometrics.md) — سطرهای 15، 45، 47، 57، 76، 83، 85، 89
 - [M07-L07](../07_sample_size_power/lessons/07_biological_pilot.md) — سطرهای 15، 37، 43، 45، 49، 77، 83
-- [M08-L01](../08_data_management_analysis/lessons/01_data_dictionary_forms.md) — سطرهای 21، 35، 45، 46، 48، 50، 54، 73، 83، 84، 85، 86، 87، 88، 110، 163، 165، 167، 169، 171، 180، 182، 185، 186، 191، 192، 194
-- [M08-L03](../08_data_management_analysis/lessons/03_analysis_plan.md) — سطرهای 38، 56، 75، 79، 100، 104، 112، 113، 114، 120، 132، 134، 136، 138، 140، 143
+- [M08-L01](../08_data_management_analysis/lessons/01_data_dictionary_forms.md) — سطرهای 21، 35، 45، 46، 48، 50، 54، 73، 83، 84، 85، 86، 87، 88، 110، 112، 165، 167، 169، 171، 173، 182، 184، 187، 188، 193، 194، 196، 200، 202
+- [M08-L03](../08_data_management_analysis/lessons/03_analysis_plan.md) — سطرهای 38، 56، 58، 79، 83، 104، 108، 116، 117، 118، 124، 136، 138، 140، 142، 144، 147، 153، 155
 - [M09-L01](../09_ethics_integrity/lessons/01_human_research_ethics.md) — سطرهای 58، 59، 60، 61، 62، 63، 83، 84، 85، 86، 87، 185، 187، 189، 191
 - [M09-L02](../09_ethics_integrity/lessons/02_animal_ethics_biosafety.md) — سطرهای 30، 40، 41، 42، 43، 44، 58
 - [M09-L03](../09_ethics_integrity/lessons/03_research_integrity.md) — سطرهای 44، 45، 46، 47، 63، 64، 65، 66، 68
