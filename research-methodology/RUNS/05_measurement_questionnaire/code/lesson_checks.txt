@@ -1,0 +1,17 @@
+M05-L02
+     [,1] [,2]
+[1,]   40   10
+[2,]   10   40
+     [,1] [,2]
+[1,]   80   10
+[2,]   10    0
+         observed expected      kappa
+balanced      0.8     0.50  0.6000000
+skewed        0.8     0.82 -0.1111111
+M05-L04
+  reference device difference changed
+1        20     24          4   FALSE
+2        40     44          4    TRUE
+3        60     64          4   FALSE
+    correlation mean_difference 
+              1               4 

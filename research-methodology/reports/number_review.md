@@ -12,19 +12,19 @@
 - [M02-L03](../02_literature_review/lessons/03_review_types.md) — سطرهای 15، 16، 17، 66
 - [M02-L04](../02_literature_review/lessons/04_critical_appraisal.md) — سطرهای 37، 39، 40، 51، 59، 96، 98
 - [M02-L05](../02_literature_review/lessons/05_synthesis_meta_analysis.md) — سطرهای 64، 66، 67، 69، 81، 94، 95، 96، 98، 120، 122، 124، 130، 132، 136، 138، 140، 142، 144، 146، 148، 150، 156، 158
-- [M03-L01](../03_study_designs/lessons/01_descriptive_cross_sectional.md) — سطرهای 37، 39، 63، 65، 66، 67، 68، 70، 76، 80، 81، 83، 89، 95، 96، 97، 98، 99، 107، 113، 117، 118، 120، 122، 132، 134، 152، 171، 183، 199، 202، 204، 206، 208
-- [M03-L03](../03_study_designs/lessons/03_clinical_trials.md) — سطرهای 45، 46، 47، 48، 49، 50، 72، 74، 109، 114
-- [M03-L04](../03_study_designs/lessons/04_laboratory_animal.md) — سطرهای 17، 19، 35، 51، 55، 57، 58، 59، 60، 61، 65، 67، 75، 83، 85، 94، 100، 102
-- [M03-L05](../03_study_designs/lessons/05_diagnostic_screening.md) — سطرهای 13، 40، 42، 43، 44، 54، 58، 59، 60، 62، 68، 69، 70، 71، 72، 80، 82، 84، 102، 107
-- [M03-L06](../03_study_designs/lessons/06_prediction_omics.md) — سطرهای 17، 31، 32، 33، 34، 42، 48، 54، 56، 57، 58، 59، 60، 66، 68، 92
+- [M03-L01](../03_study_designs/lessons/01_descriptive_cross_sectional.md) — سطرهای 39، 41، 65، 67، 68، 69، 70، 72، 78، 82، 83، 85، 91، 97، 98، 99، 100، 101، 109، 115، 119، 120، 122، 124، 134، 136، 154، 173، 185، 201، 204، 206، 208، 210، 214
+- [M03-L03](../03_study_designs/lessons/03_clinical_trials.md) — سطرهای 47، 48، 49، 50، 51، 52، 74، 76، 111، 116، 128
+- [M03-L04](../03_study_designs/lessons/04_laboratory_animal.md) — سطرهای 17، 19، 37، 53، 57، 59، 60، 61، 62، 63، 67، 69، 77، 85، 87، 96، 102، 104
+- [M03-L05](../03_study_designs/lessons/05_diagnostic_screening.md) — سطرهای 13، 42، 44، 45، 46، 56، 60، 61، 62، 64، 70، 71، 72، 73، 74، 82، 84، 86، 94، 114، 119
+- [M03-L06](../03_study_designs/lessons/06_prediction_omics.md) — سطرهای 17، 33، 34، 35، 36، 44، 50، 56، 58، 59، 60، 61، 62، 68، 70، 94، 109
 - [M03-L07](../03_study_designs/lessons/07_qualitative_mixed.md) — سطرهای 58، 59، 60، 61، 62، 63، 95، 96، 97، 98، 99
-- [M03-L08](../03_study_designs/lessons/08_implementation.md) — سطرهای 51، 52، 53، 54، 55، 56، 62، 63، 64، 76
-- [M04-L01](../04_bias_confounding_causality/lessons/01_error_bias.md) — سطرهای 17، 44، 81، 95، 106، 108
-- [M04-L02](../04_bias_confounding_causality/lessons/02_confounding_effect_modification.md) — سطرهای 47، 48، 50، 52، 53، 54، 56، 110، 111، 129، 130، 131، 132، 133، 163، 205، 207، 209، 211، 213، 217، 219، 221، 223
-- [M04-L04](../04_bias_confounding_causality/lessons/04_validity_transportability.md) — سطرهای 52، 62، 63، 64، 65، 66، 86، 101، 103، 105
+- [M03-L08](../03_study_designs/lessons/08_implementation.md) — سطرهای 53، 54، 55، 56، 57، 58، 64، 65، 66، 78، 115
+- [M04-L01](../04_bias_confounding_causality/lessons/01_error_bias.md) — سطرهای 17، 46، 83، 97، 108، 110، 120
+- [M04-L02](../04_bias_confounding_causality/lessons/02_confounding_effect_modification.md) — سطرهای 49، 50، 52، 54، 55، 56، 58، 112، 113، 131، 132، 133، 134، 135، 165، 207، 209، 211، 213، 215، 219، 221، 223، 225، 229، 231
+- [M04-L04](../04_bias_confounding_causality/lessons/04_validity_transportability.md) — سطرهای 54، 64، 65، 66، 67، 68، 88، 103، 105، 107، 115
 - [M05-L01](../05_measurement_questionnaire/lessons/01_construct_measure.md) — سطرهای 35، 36، 37، 38، 39، 40، 44، 55، 112
-- [M05-L02](../05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md) — سطرهای 29، 36، 37، 82، 83، 84، 85، 86، 87، 88، 104، 110، 114، 116، 161، 172، 174، 176، 178، 180
-- [M05-L04](../05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md) — سطرهای 55، 56، 57، 58، 59، 60، 111
+- [M05-L02](../05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md) — سطرهای 31، 38، 39، 84، 85، 86، 87، 88، 89، 90، 106، 112، 116، 118، 163، 174، 176، 178، 180، 182، 195، 196، 198، 200
+- [M05-L04](../05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md) — سطرهای 57، 58، 59، 60، 61، 62، 113، 119
 - [M06-L01](../06_sampling/lessons/01_population_frame.md) — سطرهای 59، 61، 72، 78، 80، 81، 82، 83، 115، 116، 117، 118، 119، 120، 138، 140، 146
 - [M06-L02](../06_sampling/lessons/02_simple_systematic.md) — سطرهای 20، 38، 42، 46، 52، 64، 66، 82، 91، 93، 97، 99، 100، 101، 102، 108، 123، 125، 128، 136، 138، 139، 140، 141، 147، 152، 162، 164، 186، 211، 240، 242، 245
 - [M06-L04](../06_sampling/lessons/04_cluster_multistage.md) — سطرهای 58، 60، 64، 66، 78، 80، 82، 85، 87، 89، 91، 95، 97، 98، 99، 100، 119، 121، 126، 128، 136، 138، 139، 140، 141، 147، 160، 169، 171، 173، 204، 211، 213، 215، 217، 226، 240، 242، 245، 251، 253، 257

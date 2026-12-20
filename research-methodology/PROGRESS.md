@@ -281,6 +281,10 @@ SPSS اجرا نشده است. پخش فیلم‌ها و نرم‌افزار د�
 
 اختلاف میان کل نمونه و پاسخ‌دهندگان، دو مقایسهٔ خام و استانداردشده و تغییر وزن جمعیت مقصد با R بازسازی شدند. [کد](04_bias_confounding_causality/code/lesson_checks.R) و [جدول بازسازی](04_bias_confounding_causality/code/lesson_checks.txt) دامنهٔ بررسی را نشان می‌دهند. SPSS اجرا نشده است.
 
+## بازبینی عددی ماژول 05
+
+توافق خام، توافق مورد انتظار، کاپا و تغییر تصمیم در مقایسهٔ دستگاه‌ها با دادهٔ ساختگی محاسبه شدند. [کد](05_measurement_questionnaire/code/lesson_checks.R) و [جدول بازسازی](05_measurement_questionnaire/code/lesson_checks.txt) دامنهٔ بررسی را نشان می‌دهند. SPSS اجرا نشده است.
+
 <!-- COURSE_NAV_START -->
 
 ---
