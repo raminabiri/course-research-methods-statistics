@@ -1,0 +1,21 @@
+M11-L01 and M11-L02
+              complete
+               FALSE TRUE
+  control          6  193
+  intervention     6  195
+post_score      group  pre_score 
+        12          0          0 
+   total included excluded     rank       df 
+     400      388       12        3      385 
+    Estimate   Std. Error      t value     Pr(>|t|) 
+5.112009e+00 8.320655e-01 6.143759e+00 2.012264e-09 
+   2.5 %   97.5 % 
+3.476048 6.747971 
+   checklist_gap           female     hypothetical         relative 
+       6.0000000        0.5074627      181.0000000        0.3000000 
+        absolute   raw_difference        raw_ratio offer_difference 
+       0.0300000        0.1500000        1.3333333        0.1400000 
+M11-L06
+  citations h
+A        71 3
+B        40 5
