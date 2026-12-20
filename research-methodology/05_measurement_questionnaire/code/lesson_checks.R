@@ -1,3 +1,7 @@
+# M05-L01
+scores <- rbind(A=c(time=4,cost=0),B=c(time=0,cost=4))
+print(cbind(scores,total=rowSums(scores)))
+stopifnot(all(rowSums(scores)==4))
 # نمونه‌های ساختگی توافق و تصمیم، از ریشهٔ دوره اجرا شود.
 cat("M05-L02\n")
 kappa <- function(x) {
