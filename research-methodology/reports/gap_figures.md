@@ -10,7 +10,7 @@
 - M03-L01 (1) 03_study_designs/assets/figures/01_descriptive_cross_sectional.svg
 - M03-L03 (1) 03_study_designs/assets/figures/03_clinical_trials.svg
 - M03-L04 (1) 03_study_designs/assets/figures/04_laboratory_animal.svg
-- M03-L05 (1) 03_study_designs/assets/figures/05_diagnostic_screening.svg
+- M03-L05 (2) 03_study_designs/assets/figures/predictive.png 03_study_designs/assets/figures/05_diagnostic_screening.svg
 - M03-L06 (1) 03_study_designs/assets/figures/06_prediction_omics.svg
 - M03-L07 (1) 03_study_designs/assets/figures/07_qualitative_mixed.svg
 - M03-L08 (1) 03_study_designs/assets/figures/08_implementation.svg
