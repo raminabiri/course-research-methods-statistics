@@ -1,0 +1,18 @@
+M13-L01
+schedule_variance     cost_variance          forecast               gap 
+              -20                -6               108                16 
+      revised_gap        last_entry 
+                8                83 
+[1] 0.0500000 0.0559017
+M13-L03
+  base alternative
+A  3.8         3.8
+B  3.9         3.6
+hours_short 
+          6 
+M13-L04
+  invitation acceptance reach
+1        0.8       0.75   0.6
+2        0.4       0.75   0.3
+   issue followup 
+    0.15     0.90 

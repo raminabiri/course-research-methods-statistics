@@ -1,0 +1,16 @@
+# بازسازی تمرین‌های ساختگی از ریشهٔ دوره
+cat("M13-L01\n")
+print(c(schedule_variance=50-70,cost_variance=50-56,forecast=56+52,
+        gap=4*(12+8-16),revised_gap=4*(12+8-2-16),last_entry=120-30-7))
+print(sqrt(.5*.5/c(100,80)))
+cat("M13-L03\n")
+scores <- rbind(A=c(4,4,3),B=c(5,2,4))
+w <- c(.5,.3,.2)
+print(cbind(base=drop(scores%*%w),alternative=drop(scores%*%c(.4,.4,.2))))
+print(c(hours_short=18+16-28))
+cat("M13-L04\n")
+invited <- c(16,8)
+enrolled <- c(12,6)
+print(data.frame(invitation=invited/20,acceptance=enrolled/invited,reach=enrolled/20))
+print(c(issue=6/40,followup=9/10))
+stopifnot(all(enrolled/invited==.75))
