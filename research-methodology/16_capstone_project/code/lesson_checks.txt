@@ -1,0 +1,7 @@
+M16-L01 and M16-L03
+      rows        due   complete   baseline difference 
+     12.00      10.00       9.00       0.90       0.14 
+         complete known among_known lower upper
+original        9    10         0.9   0.9   0.9
+changed         8    10         0.8   0.8   0.8
+unknown         9     9         1.0   0.9   1.0
