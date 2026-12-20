@@ -1,0 +1,7 @@
+  total started  review 
+     24       9       4 
+   id approval started
+4   4    FALSE    TRUE
+6   6    FALSE    TRUE
+20 20    FALSE    TRUE
+24 24    FALSE    TRUE
