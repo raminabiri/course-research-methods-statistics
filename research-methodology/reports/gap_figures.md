@@ -5,7 +5,7 @@
 - M01-L04 (1) 01_foundations/assets/figures/04_question_hypothesis.svg
 - M02-L01 (1) 02_literature_review/assets/figures/01_search_strategy.svg
 - M02-L03 (1) 02_literature_review/assets/figures/03_review_types.svg
-- M02-L04 (1) 02_literature_review/assets/figures/04_critical_appraisal.svg
+- M02-L04 (2) 02_literature_review/assets/figures/missing_outcomes.png 02_literature_review/assets/figures/04_critical_appraisal.svg
 - M02-L05 (3) 02_literature_review/assets/figures/05_synthesis_meta_analysis.svg 02_literature_review/assets/figures/forest.png 02_literature_review/assets/figures/funnel.png
 - M03-L01 (1) 03_study_designs/assets/figures/01_descriptive_cross_sectional.svg
 - M03-L03 (1) 03_study_designs/assets/figures/03_clinical_trials.svg

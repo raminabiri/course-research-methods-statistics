@@ -2,61 +2,64 @@
 
 [نیاز به بازبینی: تطبیق سطر به سطر عددها با منبع و اجرای متناظر در R]
 
-این فهرست برای بازبینی انسانی است. وجود عدد در اینجا نشانهٔ خطا نیست. شمارهٔ فصل، شناسه، زمان مطالعه، عنوان و نشانی کنار گذاشته می‌شوند. عددهای نوشته‌شده با حروف در این وارسی پیدا نمی‌شوند.
+شماره‌ها به سطرهای فایل Markdown پیش از فهرست منابع اشاره دارند. وجود پیوند به خروجی به معنی تأیید تک‌تک عددهای آن درس نیست. عددهای نوشته‌شده با حروف در این وارسی پیدا نمی‌شوند.
 
-- [M01-L01](../01_foundations/lessons/01_science_knowledge.md) — سطرهای 35، 95، 159، 177
-- [M01-L02](../01_foundations/lessons/02_philosophy_reasoning.md) — سطرهای 35، 72، 123، 132، 209
-- [M01-L03](../01_foundations/lessons/03_paradigms_approaches.md) — سطرهای 178
-- [M01-L04](../01_foundations/lessons/04_question_hypothesis.md) — سطرهای 70، 122، 162، 187، 192، 225، 237، 310، 348، 350، 352، 354، 356، 362، 364، 366، 368
-- [M02-L01](../02_literature_review/lessons/01_search_strategy.md) — سطرهای 93، 94، 95، 96، 97، 98، 99، 124، 126، 165، 197، 199، 201، 203، 211
-- [M02-L03](../02_literature_review/lessons/03_review_types.md) — سطرهای 15، 16، 17، 66
-- [M02-L04](../02_literature_review/lessons/04_critical_appraisal.md) — سطرهای 37، 39، 40، 51، 59، 96، 98
-- [M02-L05](../02_literature_review/lessons/05_synthesis_meta_analysis.md) — سطرهای 64، 66، 67، 69، 81، 94، 95، 96، 98، 120، 122، 124، 130، 132، 136، 138، 140، 142، 144، 146، 148، 150، 156، 158
-- [M03-L01](../03_study_designs/lessons/01_descriptive_cross_sectional.md) — سطرهای 39، 41، 65، 67، 68، 69، 70، 72، 78، 82، 83، 85، 91، 97، 98، 99، 100، 101، 109، 115، 119، 120، 122، 124، 134، 136، 154، 173، 185، 201، 204، 206، 208، 210، 214
-- [M03-L03](../03_study_designs/lessons/03_clinical_trials.md) — سطرهای 47، 48، 49، 50، 51، 52، 74، 76، 111، 116، 128
-- [M03-L04](../03_study_designs/lessons/04_laboratory_animal.md) — سطرهای 17، 19، 37، 53، 57، 59، 60، 61، 62، 63، 67، 69، 77، 85، 87، 96، 102، 104
-- [M03-L05](../03_study_designs/lessons/05_diagnostic_screening.md) — سطرهای 13، 42، 44، 45، 46، 56، 60، 61، 62، 64، 70، 71، 72، 73، 74، 82، 84، 86، 94، 114، 119
-- [M03-L06](../03_study_designs/lessons/06_prediction_omics.md) — سطرهای 17، 33، 34، 35، 36، 44، 50، 56، 58، 59، 60، 61، 62، 68، 70، 94، 109
-- [M03-L07](../03_study_designs/lessons/07_qualitative_mixed.md) — سطرهای 58، 59، 60، 61، 62، 63، 95، 96، 97، 98، 99
-- [M03-L08](../03_study_designs/lessons/08_implementation.md) — سطرهای 53، 54، 55، 56، 57، 58، 64، 65، 66، 78، 115
-- [M04-L01](../04_bias_confounding_causality/lessons/01_error_bias.md) — سطرهای 17، 46، 83، 97، 108، 110، 120
-- [M04-L02](../04_bias_confounding_causality/lessons/02_confounding_effect_modification.md) — سطرهای 49، 50، 52، 54، 55، 56، 58، 112، 113، 131، 132، 133، 134، 135، 165، 207، 209، 211، 213، 215، 219، 221، 223، 225، 229، 231
-- [M04-L04](../04_bias_confounding_causality/lessons/04_validity_transportability.md) — سطرهای 54، 64، 65، 66، 67، 68، 88، 103، 105، 107، 115
-- [M05-L01](../05_measurement_questionnaire/lessons/01_construct_measure.md) — سطرهای 35، 36، 37، 38، 39، 40، 44، 55، 112
-- [M05-L02](../05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md) — سطرهای 31، 38، 39، 84، 85، 86، 87، 88، 89، 90، 106، 112، 116، 118، 163، 174، 176، 178، 180، 182، 195، 196، 198، 200
-- [M05-L04](../05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md) — سطرهای 57، 58، 59، 60، 61، 62، 113، 119
-- [M06-L01](../06_sampling/lessons/01_population_frame.md) — سطرهای 59، 61، 72، 78، 80، 81، 82، 83، 115، 116، 117، 118، 119، 120، 138، 140، 146
-- [M06-L02](../06_sampling/lessons/02_simple_systematic.md) — سطرهای 20، 38، 42، 46، 52، 64، 66، 82، 91، 93، 97، 99، 100، 101، 102، 108، 123، 125، 128، 136، 138، 139، 140، 141، 147، 152، 162، 164، 186، 211، 240، 242، 245
-- [M06-L04](../06_sampling/lessons/04_cluster_multistage.md) — سطرهای 58، 60، 64، 66، 78، 80، 82، 85، 87، 89، 91، 95، 97، 98، 99، 100، 119، 121، 126، 128، 136، 138، 139، 140، 141، 147، 160، 169، 171، 173، 204، 211، 213، 215، 217، 226، 240، 242، 245، 251، 253، 257
-- [M06-L06](../06_sampling/lessons/06_qualitative_nonprobability.md) — سطرهای 78، 79، 80، 81
-- [M06-L07](../06_sampling/lessons/07_clinical_biological.md) — سطرهای 19، 76، 78، 79، 80، 81، 87، 129
-- [M06-L08](../06_sampling/lessons/08_protocol_randomization.md) — سطرهای 80، 81، 82، 83، 109، 110، 111، 112، 113، 114، 115، 116، 117، 118، 122، 126، 144، 150
-- [M07-L01](../07_sample_size_power/lessons/01_question_to_inputs.md) — سطرهای 22، 50، 52، 58، 77، 79، 81، 100، 102، 104، 133، 143، 153، 155، 157، 159، 161، 164، 170
-- [M07-L02](../07_sample_size_power/lessons/02_estimating_mean_proportion.md) — سطرهای 31، 33، 39، 41، 47، 49، 51، 53، 59، 61، 67، 72، 82، 84، 88، 97، 99، 103
-- [M07-L03](../07_sample_size_power/lessons/03_group_comparisons.md) — سطرهای 40، 42، 54، 60، 62، 64، 70، 72، 74، 78، 80، 82، 97، 107، 120، 122، 152، 154، 156، 158، 160، 163، 173، 175
-- [M07-L04](../07_sample_size_power/lessons/04_survival_diagnostic.md) — سطرهای 15، 35، 43، 45، 47، 55، 61، 66، 74، 76، 78، 91، 93، 97، 101، 103، 105
-- [M07-L06](../07_sample_size_power/lessons/06_prediction_psychometrics.md) — سطرهای 15، 45، 47، 57، 76، 83، 85، 89
-- [M07-L07](../07_sample_size_power/lessons/07_biological_pilot.md) — سطرهای 15، 37، 43، 45، 49، 77، 83
-- [M08-L01](../08_data_management_analysis/lessons/01_data_dictionary_forms.md) — سطرهای 21، 35، 45، 46، 48، 50، 54، 73، 83، 84، 85، 86، 87، 88، 110، 112، 165، 167، 169، 171، 173، 182، 184، 187، 188، 193، 194، 196، 200، 202
-- [M08-L03](../08_data_management_analysis/lessons/03_analysis_plan.md) — سطرهای 38، 56، 58، 79، 83، 104، 108، 116، 117، 118، 124، 136، 138، 140، 142، 144، 147، 153، 155
-- [M09-L01](../09_ethics_integrity/lessons/01_human_research_ethics.md) — سطرهای 58، 59، 60، 61، 62، 63، 83، 84، 85، 86، 87، 185، 187، 189، 191
-- [M09-L02](../09_ethics_integrity/lessons/02_animal_ethics_biosafety.md) — سطرهای 30، 40، 41، 42، 43، 44، 58
-- [M09-L03](../09_ethics_integrity/lessons/03_research_integrity.md) — سطرهای 44، 45، 46، 47، 63، 64، 65، 66، 68
-- [M10-L01](../10_proposal_writing/lessons/01_problem_rationale.md) — سطرهای 48، 49، 50، 51، 52، 53، 61، 62، 63، 64، 65، 160، 161، 162، 163، 164، 165، 181، 182، 183، 184، 185، 208، 231، 236، 238، 240، 242
-- [M10-L03](../10_proposal_writing/lessons/03_workplan_appendices.md) — سطرهای 44، 45، 46، 47، 48، 49، 59، 63، 64، 65، 66، 67، 68، 80، 81، 82، 139، 151، 152، 153، 154
-- [M11-L01](../11_reporting_publication/lessons/01_reporting_guidelines.md) — سطرهای 19، 28، 48، 49، 51، 53، 57، 65، 66، 67، 68، 108، 109، 110، 111، 112، 118، 119، 120، 121، 122، 136، 137، 138، 180، 182، 184، 186، 191
-- [M11-L02](../11_reporting_publication/lessons/02_manuscript_results.md) — سطرهای 28، 59، 60، 61، 62، 64، 81، 85، 91، 97، 99، 101، 103، 105، 106، 107، 108، 110، 112، 114، 120، 124، 134، 144، 149، 154، 155، 156، 157، 158، 159، 171، 181، 183، 185، 187، 189، 192
-- [M11-L03](../11_reporting_publication/lessons/03_submission_review.md) — سطرهای 21، 50، 58، 59، 60، 61، 62، 63، 71
-- [M11-L06](../11_reporting_publication/lessons/06_journal_selection.md) — سطرهای 19، 70، 86، 88، 89، 90، 91، 92، 93، 99، 101، 102، 103، 104، 106، 110، 132، 154، 155، 156، 157، 158، 166، 178، 180، 182، 184
-- [M12-L01](../12_research_grants/lessons/01_finding_funding.md) — سطرهای 36، 46، 48، 49، 50، 51، 60، 62، 64، 66، 68، 70، 74، 79، 85، 89، 90، 91، 92، 93، 95، 96، 97، 98، 99، 103، 107، 108، 109، 110، 112، 114، 116، 118، 122، 127، 137، 139، 145، 147، 149، 151، 153، 186، 187، 188، 189، 196
-- [M12-L03](../12_research_grants/lessons/03_review_award_management.md) — سطرهای 30، 36، 37، 38، 39، 43، 44، 45، 54، 55، 58، 60، 62، 64
-- [M13-L01](../13_project_research_management/lessons/01_project_lifecycle.md) — سطرهای 44، 45، 46، 47، 62، 64، 65، 66، 70، 75، 83، 87، 89، 122، 123، 124، 125، 132، 136
-- [M13-L03](../13_project_research_management/lessons/03_team_collaboration.md) — سطرهای 40، 41، 42، 43، 58، 59، 60، 61، 82
-- [M13-L04](../13_project_research_management/lessons/04_risk_quality_change.md) — سطرهای 20، 32، 40، 41، 42، 43، 58، 59، 60، 61، 65
-- [M14-L01](../14_psychology_sociology_of_researchers/lessons/01_judgment_and_research_culture.md) — سطرهای 35، 36، 37، 38، 57، 59، 60، 61، 62، 91
-- [M14-L02](../14_psychology_sociology_of_researchers/lessons/02_sustainable_research.md) — سطرهای 35، 36، 37، 38، 59، 60، 61، 62
-- [M15-L01](../15_open_science_tools_ai/lessons/01_preregistration.md) — سطرهای 17، 35، 36، 37، 38، 57، 59، 64، 88
-- [M15-L02](../15_open_science_tools_ai/lessons/02_reproducible_data_and_sharing.md) — سطرهای 17، 39، 40، 41، 42، 61، 63، 64، 65، 66
-- [M15-L04](../15_open_science_tools_ai/lessons/04_responsible_ai.md) — سطرهای 35، 36، 37، 38، 57، 59، 60، 61، 62، 67
-- [M16-L01](../16_capstone_project/lessons/01_design_and_peer_review.md) — سطرهای 35، 36، 37، 38، 42، 70
-- [M16-L03](../16_capstone_project/lessons/03_final_research_package.md) — سطرهای 17، 35، 36، 37، 38، 59، 61، 62، 63، 65، 70، 81، 83، 85، 87، 120
+|درس|سطرهای دارای رقم|کد و خروجی موجود در درس|
+|---|---|---|
+|[M01-L01](../01_foundations/lessons/01_science_knowledge.md)|35، 95، 159، 177، 195|[practice.R](../01_foundations/code/practice.R) · [practice.txt](../01_foundations/code/practice.txt) · [lesson_checks.R](../01_foundations/code/lesson_checks.R) · [lesson_checks.txt](../01_foundations/code/lesson_checks.txt)|
+|[M01-L02](../01_foundations/lessons/02_philosophy_reasoning.md)|35، 72، 123، 132، 209، 223|[lesson_checks.R](../01_foundations/code/lesson_checks.R) · [lesson_checks.txt](../01_foundations/code/lesson_checks.txt)|
+|[M01-L03](../01_foundations/lessons/03_paradigms_approaches.md)|178|[lesson_checks.R](../01_foundations/code/lesson_checks.R) · [lesson_checks.txt](../01_foundations/code/lesson_checks.txt)|
+|[M01-L04](../01_foundations/lessons/04_question_hypothesis.md)|70، 122، 162، 187، 192، 225، 237، 310، 348، 350، 352، 362، 364، 366، 368، 372|[lesson_checks.R](../01_foundations/code/lesson_checks.R) · [lesson_checks.txt](../01_foundations/code/lesson_checks.txt)|
+|[M02-L01](../02_literature_review/lessons/01_search_strategy.md)|93، 124، 126، 165، 199، 201، 211، 215|[lesson_checks.R](../02_literature_review/code/lesson_checks.R) · [lesson_checks.txt](../02_literature_review/code/lesson_checks.txt)|
+|[M02-L03](../02_literature_review/lessons/03_review_types.md)|66|پیوند مستقیم پیدا نشد|
+|[M02-L04](../02_literature_review/lessons/04_critical_appraisal.md)|37، 39، 40، 51، 59، 96، 98، 108|[sensitivity.R](../02_literature_review/code/sensitivity.R) · [lesson_checks.R](../02_literature_review/code/lesson_checks.R) · [lesson_checks.txt](../02_literature_review/code/lesson_checks.txt)|
+|[M02-L05](../02_literature_review/lessons/05_synthesis_meta_analysis.md)|64، 66، 67، 69، 81، 98، 120، 122، 124، 130، 132، 136، 138، 140، 142، 144، 146، 148، 150، 156، 158|[figures.R](../02_literature_review/code/figures.R) · [examples.R](../02_literature_review/code/examples.R) · [examples.txt](../02_literature_review/code/examples.txt) · [figures.txt](../02_literature_review/code/figures.txt)|
+|[M03-L01](../03_study_designs/lessons/01_descriptive_cross_sectional.md)|39، 41، 65، 67، 68، 69، 70، 72، 78، 82، 83، 85، 91، 109، 115، 119، 120، 122، 124، 134، 136، 154، 173، 185، 201، 204، 206، 214|[lesson_checks.R](../03_study_designs/code/lesson_checks.R) · [lesson_checks.txt](../03_study_designs/code/lesson_checks.txt)|
+|[M03-L03](../03_study_designs/lessons/03_clinical_trials.md)|74، 76، 111، 116، 128|[lesson_checks.R](../03_study_designs/code/lesson_checks.R) · [lesson_checks.txt](../03_study_designs/code/lesson_checks.txt)|
+|[M03-L04](../03_study_designs/lessons/04_laboratory_animal.md)|17، 19، 37، 53، 57، 61، 67، 69، 77، 85، 87، 96، 102، 104|[lesson_checks.R](../03_study_designs/code/lesson_checks.R) · [lesson_checks.txt](../03_study_designs/code/lesson_checks.txt) · [scale.R](../16_capstone_project/workshop/scale.R)|
+|[M03-L05](../03_study_designs/lessons/05_diagnostic_screening.md)|13، 42، 44، 45، 46، 56، 60، 61، 62، 64، 82، 84، 86، 94، 114، 119|[lesson_checks.R](../03_study_designs/code/lesson_checks.R) · [lesson_checks.txt](../03_study_designs/code/lesson_checks.txt) · [figures.R](../03_study_designs/code/figures.R)|
+|[M03-L06](../03_study_designs/lessons/06_prediction_omics.md)|17، 44، 50، 56، 68، 70، 94، 109|[lesson_checks.R](../03_study_designs/code/lesson_checks.R) · [lesson_checks.txt](../03_study_designs/code/lesson_checks.txt)|
+|[M03-L07](../03_study_designs/lessons/07_qualitative_mixed.md)|رقمی پیدا نشد|پیوند مستقیم پیدا نشد|
+|[M03-L08](../03_study_designs/lessons/08_implementation.md)|64، 65، 66، 78، 115|[lesson_checks.R](../03_study_designs/code/lesson_checks.R) · [lesson_checks.txt](../03_study_designs/code/lesson_checks.txt)|
+|[M04-L01](../04_bias_confounding_causality/lessons/01_error_bias.md)|17، 46، 83، 97، 108، 110، 120|[lesson_checks.R](../04_bias_confounding_causality/code/lesson_checks.R) · [lesson_checks.txt](../04_bias_confounding_causality/code/lesson_checks.txt)|
+|[M04-L02](../04_bias_confounding_causality/lessons/02_confounding_effect_modification.md)|49، 50، 52، 54، 55، 56، 58، 112، 113، 165، 207، 209، 211، 213، 219، 221، 223، 225، 229، 231|[lesson_checks.R](../04_bias_confounding_causality/code/lesson_checks.R) · [lesson_checks.txt](../04_bias_confounding_causality/code/lesson_checks.txt)|
+|[M04-L04](../04_bias_confounding_causality/lessons/04_validity_transportability.md)|54، 88، 103، 105، 107، 115|[lesson_checks.R](../04_bias_confounding_causality/code/lesson_checks.R) · [lesson_checks.txt](../04_bias_confounding_causality/code/lesson_checks.txt)|
+|[M05-L01](../05_measurement_questionnaire/lessons/01_construct_measure.md)|44، 55، 112|[lesson_checks.txt](../05_measurement_questionnaire/code/lesson_checks.txt) · [lesson_checks.R](../05_measurement_questionnaire/code/lesson_checks.R)|
+|[M05-L02](../05_measurement_questionnaire/lessons/02_questionnaire_adaptation.md)|31، 38، 39، 106، 112، 116، 118، 163، 174، 178، 195، 196، 198، 200|[lesson_checks.R](../05_measurement_questionnaire/code/lesson_checks.R) · [lesson_checks.txt](../05_measurement_questionnaire/code/lesson_checks.txt)|
+|[M05-L04](../05_measurement_questionnaire/lessons/04_clinical_lab_measurement.md)|113، 119|[lesson_checks.R](../05_measurement_questionnaire/code/lesson_checks.R) · [lesson_checks.txt](../05_measurement_questionnaire/code/lesson_checks.txt)|
+|[M06-L01](../06_sampling/lessons/01_population_frame.md)|59، 61، 72، 78، 80، 81، 82، 83، 138، 140، 146|[figures.R](../06_sampling/code/figures.R) · [figures.txt](../06_sampling/code/figures.txt)|
+|[M06-L02](../06_sampling/lessons/02_simple_systematic.md)|20، 38، 42، 46، 52، 64، 66، 82، 91، 93، 97، 99، 100، 108، 123، 125، 128، 136، 138، 139، 140، 141، 147، 152، 162، 164، 186، 211، 240، 242، 245|[figures.R](../06_sampling/code/figures.R) · [figures.txt](../06_sampling/code/figures.txt)|
+|[M06-L04](../06_sampling/lessons/04_cluster_multistage.md)|58، 60، 64، 66، 78، 80، 82، 85، 87، 89، 91، 95، 97، 98، 99، 119، 121، 126، 128، 136، 138، 139، 141، 147، 160، 169، 171، 173، 204، 211، 213، 215، 217، 226، 240، 242، 245، 251، 253، 257|[figures.R](../06_sampling/code/figures.R) · [figures.txt](../06_sampling/code/figures.txt)|
+|[M06-L06](../06_sampling/lessons/06_qualitative_nonprobability.md)|رقمی پیدا نشد|پیوند مستقیم پیدا نشد|
+|[M06-L07](../06_sampling/lessons/07_clinical_biological.md)|19، 76، 79، 87، 129|[figures.R](../06_sampling/code/figures.R) · [figures.txt](../06_sampling/code/figures.txt)|
+|[M06-L08](../06_sampling/lessons/08_protocol_randomization.md)|122، 126، 144، 150|[figures.R](../06_sampling/code/figures.R) · [figures.txt](../06_sampling/code/figures.txt)|
+|[M07-L01](../07_sample_size_power/lessons/01_question_to_inputs.md)|22، 50، 52، 58، 77، 79، 81، 100، 102، 104، 133، 143، 153، 155، 157، 159، 164، 170|[figures.R](../07_sample_size_power/code/figures.R) · [lesson_checks.R](../07_sample_size_power/code/lesson_checks.R) · [lesson_checks.txt](../07_sample_size_power/code/lesson_checks.txt)|
+|[M07-L02](../07_sample_size_power/lessons/02_estimating_mean_proportion.md)|31، 33، 39، 41، 47، 49، 51، 53، 59، 61، 67، 72، 82، 84، 88، 97، 99، 103|[lesson_checks.R](../07_sample_size_power/code/lesson_checks.R) · [lesson_checks.txt](../07_sample_size_power/code/lesson_checks.txt)|
+|[M07-L03](../07_sample_size_power/lessons/03_group_comparisons.md)|40، 42، 54، 60، 62، 64، 70، 72، 74، 78، 80، 82، 97، 107، 120، 122، 152، 154، 156، 163، 173، 175|[lesson_checks.R](../07_sample_size_power/code/lesson_checks.R) · [lesson_checks.txt](../07_sample_size_power/code/lesson_checks.txt)|
+|[M07-L04](../07_sample_size_power/lessons/04_survival_diagnostic.md)|15، 35، 43، 45، 47، 55، 61، 66، 74، 76، 78، 91، 93، 97، 101، 103، 105|[lesson_checks.R](../07_sample_size_power/code/lesson_checks.R) · [lesson_checks.txt](../07_sample_size_power/code/lesson_checks.txt)|
+|[M07-L06](../07_sample_size_power/lessons/06_prediction_psychometrics.md)|15، 45، 47، 57، 76، 83، 85، 89|[lesson_checks.R](../07_sample_size_power/code/lesson_checks.R) · [lesson_checks.txt](../07_sample_size_power/code/lesson_checks.txt)|
+|[M07-L07](../07_sample_size_power/lessons/07_biological_pilot.md)|15، 37، 43، 45، 49، 77، 83|[lesson_checks.R](../07_sample_size_power/code/lesson_checks.R) · [lesson_checks.txt](../07_sample_size_power/code/lesson_checks.txt)|
+|[M08-L01](../08_data_management_analysis/lessons/01_data_dictionary_forms.md)|21، 35، 45، 46، 48، 50، 54، 73، 85، 86، 110، 112، 165، 169، 171، 182، 184، 187، 188، 193، 194، 196، 200، 202|[lesson_checks.txt](../08_data_management_analysis/code/lesson_checks.txt) · [lesson_checks.R](../08_data_management_analysis/code/lesson_checks.R)|
+|[M08-L03](../08_data_management_analysis/lessons/03_analysis_plan.md)|38، 56، 58، 79، 83، 104، 108، 124، 136، 138، 144، 147، 153، 155|[lesson_checks.R](../08_data_management_analysis/code/lesson_checks.R) · [lesson_checks.txt](../08_data_management_analysis/code/lesson_checks.txt)|
+|[M08-L05](../08_data_management_analysis/lessons/05_qualitative_biological_data.md)|رقمی پیدا نشد|پیوند مستقیم پیدا نشد|
+|[M09-L01](../09_ethics_integrity/lessons/01_human_research_ethics.md)|59، 208|[practice.R](../09_ethics_integrity/code/practice.R) · [practice.txt](../09_ethics_integrity/code/practice.txt) · [lesson_checks.txt](../09_ethics_integrity/code/lesson_checks.txt) · [lesson_checks.R](../09_ethics_integrity/code/lesson_checks.R)|
+|[M09-L02](../09_ethics_integrity/lessons/02_animal_ethics_biosafety.md)|30، 58|پیوند مستقیم پیدا نشد|
+|[M09-L03](../09_ethics_integrity/lessons/03_research_integrity.md)|68|پیوند مستقیم پیدا نشد|
+|[M10-L01](../10_proposal_writing/lessons/01_problem_rationale.md)|208، 231، 236، 259|[practice.R](../10_proposal_writing/code/practice.R) · [practice.txt](../10_proposal_writing/code/practice.txt) · [lesson_checks.R](../10_proposal_writing/code/lesson_checks.R) · [lesson_checks.txt](../10_proposal_writing/code/lesson_checks.txt)|
+|[M10-L03](../10_proposal_writing/lessons/03_workplan_appendices.md)|59، 63، 64، 65، 66، 67، 68، 80، 81، 82، 139، 151، 152، 153، 154، 161|[calendar.R](../10_proposal_writing/code/calendar.R) · [calendar.txt](../10_proposal_writing/code/calendar.txt) · [lesson_checks.R](../10_proposal_writing/code/lesson_checks.R) · [lesson_checks.txt](../10_proposal_writing/code/lesson_checks.txt)|
+|[M11-L01](../11_reporting_publication/lessons/01_reporting_guidelines.md)|19، 28، 48، 49، 51، 53، 57، 108، 184، 191، 195|[lesson_checks.R](../11_reporting_publication/code/lesson_checks.R) · [lesson_checks.txt](../11_reporting_publication/code/lesson_checks.txt)|
+|[M11-L02](../11_reporting_publication/lessons/02_manuscript_results.md)|28، 64، 81، 85، 91، 97، 99، 101، 103، 105، 106، 107، 108، 110، 112، 114، 120، 124، 134، 144، 149، 171، 181، 183، 185، 192، 198|[reporting.R](../11_reporting_publication/code/reporting.R) · [lesson_checks.R](../11_reporting_publication/code/lesson_checks.R) · [lesson_checks.txt](../11_reporting_publication/code/lesson_checks.txt)|
+|[M11-L03](../11_reporting_publication/lessons/03_submission_review.md)|21، 50، 71|پیوند مستقیم پیدا نشد|
+|[M11-L06](../11_reporting_publication/lessons/06_journal_selection.md)|19، 70، 86، 99، 104، 106، 110، 132، 166، 193|[lesson_checks.R](../11_reporting_publication/code/lesson_checks.R) · [lesson_checks.txt](../11_reporting_publication/code/lesson_checks.txt)|
+|[M12-L01](../12_research_grants/lessons/01_finding_funding.md)|36، 46، 49، 51، 60، 62، 68، 74، 79، 85، 89، 90، 91، 92، 93، 97، 99، 103، 107، 108، 109، 110، 114، 116، 122، 127، 137، 139، 145، 149، 151، 186، 187، 188، 189، 196، 204|[practice.R](../12_research_grants/code/practice.R) · [practice.txt](../12_research_grants/code/practice.txt) · [calendar.R](../10_proposal_writing/code/calendar.R) · [calendar.txt](../10_proposal_writing/code/calendar.txt) · [lesson_checks.R](../12_research_grants/code/lesson_checks.R) · [lesson_checks.txt](../12_research_grants/code/lesson_checks.txt)|
+|[M12-L03](../12_research_grants/lessons/03_review_award_management.md)|30، 37، 38، 43، 44، 45، 54، 55، 62، 100|[lesson_checks.R](../12_research_grants/code/lesson_checks.R) · [lesson_checks.txt](../12_research_grants/code/lesson_checks.txt)|
+|[M13-L01](../13_project_research_management/lessons/01_project_lifecycle.md)|44، 62، 64، 65، 66، 70، 75، 83، 87، 89، 122، 123، 124، 125، 132، 136، 140|[practice.R](../13_project_research_management/code/practice.R) · [practice.txt](../13_project_research_management/code/practice.txt) · [calendar.R](../10_proposal_writing/code/calendar.R) · [calendar.txt](../10_proposal_writing/code/calendar.txt) · [lesson_checks.R](../13_project_research_management/code/lesson_checks.R) · [lesson_checks.txt](../13_project_research_management/code/lesson_checks.txt)|
+|[M13-L03](../13_project_research_management/lessons/03_team_collaboration.md)|59، 60، 82، 103|[lesson_checks.R](../13_project_research_management/code/lesson_checks.R) · [lesson_checks.txt](../13_project_research_management/code/lesson_checks.txt)|
+|[M13-L04](../13_project_research_management/lessons/04_risk_quality_change.md)|20، 32، 40، 43، 58، 59، 61، 65، 103|[lesson_checks.R](../13_project_research_management/code/lesson_checks.R) · [lesson_checks.txt](../13_project_research_management/code/lesson_checks.txt)|
+|[M14-L01](../14_psychology_sociology_of_researchers/lessons/01_judgment_and_research_culture.md)|57، 60، 91، 99|[practice.R](../14_psychology_sociology_of_researchers/code/practice.R) · [practice.txt](../14_psychology_sociology_of_researchers/code/practice.txt) · [lesson_checks.R](../14_psychology_sociology_of_researchers/code/lesson_checks.R) · [lesson_checks.txt](../14_psychology_sociology_of_researchers/code/lesson_checks.txt)|
+|[M14-L02](../14_psychology_sociology_of_researchers/lessons/02_sustainable_research.md)|رقمی پیدا نشد|پیوند مستقیم پیدا نشد|
+|[M15-L01](../15_open_science_tools_ai/lessons/01_preregistration.md)|17، 35، 38، 57، 59، 64، 88|[practice.R](../15_open_science_tools_ai/code/practice.R) · [practice.txt](../15_open_science_tools_ai/code/practice.txt)|
+|[M15-L02](../15_open_science_tools_ai/lessons/02_reproducible_data_and_sharing.md)|17، 41، 61، 65، 87|[lesson_checks.R](../15_open_science_tools_ai/code/lesson_checks.R) · [lesson_checks.txt](../15_open_science_tools_ai/code/lesson_checks.txt)|
+|[M15-L04](../15_open_science_tools_ai/lessons/04_responsible_ai.md)|37، 57، 59، 67، 83|[lesson_checks.R](../15_open_science_tools_ai/code/lesson_checks.R) · [lesson_checks.txt](../15_open_science_tools_ai/code/lesson_checks.txt)|
+|[M16-L01](../16_capstone_project/lessons/01_design_and_peer_review.md)|42، 70، 90|[lesson_checks.R](../16_capstone_project/code/lesson_checks.R) · [lesson_checks.txt](../16_capstone_project/code/lesson_checks.txt)|
+|[M16-L03](../16_capstone_project/lessons/03_final_research_package.md)|17، 36، 59، 62، 63، 65، 70، 81، 83، 85، 87، 120|[protocol.R](../16_capstone_project/code/protocol.R) · [protocol.txt](../16_capstone_project/code/protocol.txt) · [practice.txt](../15_open_science_tools_ai/code/practice.txt) · [lesson_checks.R](../16_capstone_project/code/lesson_checks.R) · [lesson_checks.txt](../16_capstone_project/code/lesson_checks.txt)|
