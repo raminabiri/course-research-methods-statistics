@@ -1,0 +1,22 @@
+M04-L01
+       full respondents 
+ 0.30000000 -0.03333333 
+M04-L02
+             A     B difference    ratio
+stratum1 0.020 0.010      0.010 2.000000
+stratum2 0.200 0.100      0.100 2.000000
+crude    0.164 0.028      0.136 5.857143
+equal    0.110 0.055      0.055 2.000000
+            A    B difference     ratio
+stratum1 0.30 0.20       0.10 1.5000000
+stratum2 0.60 0.50       0.10 1.2000000
+crude    0.36 0.44      -0.08 0.8181818
+equal    0.45 0.35       0.10 1.2857143
+            A    B difference     ratio
+stratum1 0.40 0.30        0.1 1.3333333
+stratum2 0.90 0.80        0.1 1.1250000
+crude    0.50 0.70       -0.2 0.7142857
+equal    0.65 0.55        0.1 1.1818182
+M04-L04
+source target 
+ 0.125  0.080 
