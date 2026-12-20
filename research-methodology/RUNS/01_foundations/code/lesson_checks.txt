@@ -1,0 +1,12 @@
+M01-L01
+share other 
+  0.6  40.0 
+M01-L02
+       odds     updated probability 
+       0.25        1.00        0.50 
+M01-L03 and M01-L04
+       known among_known lower upper
+first     90   0.7555556  0.68  0.78
+second    45   0.6666667  0.60  0.70
+   monthly     months      offer      usual difference 
+     12.00      10.00       0.72       0.58       0.14 
