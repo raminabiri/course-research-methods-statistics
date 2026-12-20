@@ -1,0 +1,8 @@
+M15-L02
+      total         due   completed    original alternative 
+ 12.0000000  10.0000000   9.0000000   0.9000000   0.8181818 
+M15-L04
+        A         B   overall  missed_A  missed_B     offer     usual  absolute 
+0.9000000 0.6000000 0.7500000 2.0000000 8.0000000 0.7200000 0.5800000 0.1400000 
+ relative 
+0.2413793 
