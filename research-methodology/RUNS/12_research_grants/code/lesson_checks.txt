@@ -1,0 +1,10 @@
+M12-L01
+   staff messages    tests meetings 
+      54       12       32       10 
+         total    higher_rate      remaining      shortfall operating_cost 
+           108            111              9             13            100 
+       request 
+            95 
+M12-L03
+    monthly     planned achievement     unspent    forecast     overrun 
+       15.0        45.0         0.8         6.0       118.0        10.0 
