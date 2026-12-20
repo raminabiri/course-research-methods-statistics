@@ -21,7 +21,7 @@
 - M05-L02 (1) 05_measurement_questionnaire/assets/figures/02_questionnaire_adaptation.svg
 - M05-L04 (1) 05_measurement_questionnaire/assets/figures/04_clinical_lab_measurement.svg
 - M06-L01 (1) 06_sampling/assets/figures/01_population_frame.svg
-- M06-L02 (1) 06_sampling/assets/figures/02_simple_systematic.svg
+- M06-L02 (2) 06_sampling/assets/figures/systematic.png 06_sampling/assets/figures/02_simple_systematic.svg
 - M06-L04 (1) 06_sampling/assets/figures/04_cluster_multistage.svg
 - M06-L06 (1) 06_sampling/assets/figures/06_qualitative_nonprobability.svg
 - M06-L07 (1) 06_sampling/assets/figures/07_clinical_biological.svg
