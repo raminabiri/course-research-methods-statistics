@@ -32,8 +32,9 @@
 9. Cochrane Comparing Multiple Interventions. **Overviews of Reviews**.  
    https://methods.cochrane.org/cmi/overviews-reviews
 
-10. Impact of matrix-construction assumptions on quantitative overlap assessment in overviews: A meta-research study. *Research Synthesis Methods*.  
-    https://www.cambridge.org/core/journals/research-synthesis-methods
+10. Bracchiglione J, Meza N, Pieper D, et al. Impact of matrix-construction assumptions on quantitative overlap assessment in overviews: A meta-research study. *Research Synthesis Methods*. 2026;17(2):348–364.  
+    DOI: https://doi.org/10.1017/rsm.2025.10056  
+    کاربرد: نشان می‌دهد تعریف دامنه ماتریس، structural missingness و publication threads می‌توانند CCA کلی و زوجی را تغییر دهند؛ بر مستندسازی فرض‌ها و تحلیل حساسیت تأکید دارد.
 
 11. Cochrane Handbook. **Chapter 9: Summarizing study characteristics and preparing for synthesis**.  
     https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-09
