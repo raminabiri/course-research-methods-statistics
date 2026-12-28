@@ -99,3 +99,16 @@
 | Incidence-based YLD | YLD مبتنی بر بروز | ۹ |
 | Comorbidity adjustment | تعدیل هم‌ابتلایی | ۹ |
 | Standard life table | جدول عمر استاندارد | ۹ |
+
+| Input data | داده ورودی | ۹ |
+| Civil registration and vital statistics (CRVS) | ثبت حیاتی و آمارهای حیاتی | ۹ |
+| Verbal autopsy | کالبدگشایی کلامی | ۹ |
+| Garbage code | کد نامناسب / نامشخص علت مرگ | ۹ |
+| Redistribution | بازتوزیع | ۹ |
+| Harmonization | همسان‌سازی | ۹ |
+| Covariate | متغیر کمکی / کووارییت | ۹ |
+| Cause hierarchy | سلسله‌مراتب علل | ۹ |
+| Coherence adjustment | سازگارسازی داخلی | ۹ |
+| Draws | نمونه‌های شبیه‌سازی‌شده از توزیع برآورد | ۹ |
+| Time-series re-estimation | بازبرآورد سری زمانی | ۹ |
+| Metadata | فراداده | ۹ |
