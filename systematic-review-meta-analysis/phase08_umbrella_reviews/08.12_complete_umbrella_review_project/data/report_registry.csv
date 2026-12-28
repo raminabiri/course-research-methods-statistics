@@ -1,0 +1,6 @@
+Report_ID,Review_ID,Report_Role,Year,Full_Text_Status,Data_Status,Source_Note
+RP01,U01,Main report,2021,Training placeholder,SYNTHETIC,Linked to U01 in 08.04; bibliographic identifiers are fictional
+RP02,U02,Main report,2023,Training placeholder,SYNTHETIC,Linked to U02 in 08.04; bibliographic identifiers are fictional
+RP04,U04,Main report,2018,Training placeholder,SYNTHETIC,Linked to U04 in 08.04; bibliographic identifiers are fictional
+RP05,U05,Main report,2024,Training placeholder,SYNTHETIC,Linked to U05 in 08.04; bibliographic identifiers are fictional
+RP06,U01,Companion outcome report,2022,Training placeholder,SYNTHETIC,Second report of U01; do not count as a separate review
