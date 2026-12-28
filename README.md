@@ -20,3 +20,8 @@ Research design, evidence synthesis and population-health metrics.
 ## Related
 
 - Biostatistics: [course-biostatistics](https://github.com/raminabiri/course-biostatistics)
+
+## Systematic review and evidence synthesis
+
+- [Phase 3: Critical Appraisal, Risk of Bias and Certainty of Evidence](systematic-review-meta-analysis/phase3_critical_appraisal/README.md)
+- [P3-M26: GRADE certainty of evidence](systematic-review-meta-analysis/phase3_critical_appraisal/M26_grade_framework/README.md)
