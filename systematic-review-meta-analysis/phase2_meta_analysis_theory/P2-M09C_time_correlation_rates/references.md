@@ -14,34 +14,38 @@ https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-
 https://doi.org/10.1186/1745-6215-8-16  
 کاربرد: استخراج log(HR)، SE، O−E و V از گزارش مطالعات و منحنی بقا.
 
-4. Practical methods for incorporating summary time-to-event data into meta-analysis: updated guidance (2025). *Systematic Reviews*.  
-https://pmc.ncbi.nlm.nih.gov/articles/PMC11984287/  
-کاربرد: راهنمای به‌روز استخراج HR از داده‌های خلاصه و Kaplan–Meier؛ پیش از استفاده از بازسازی منحنی‌ها، محدودیت‌ها و مفروضات مقاله را بخوانید.
+4. Tierney JF, Burdett S, Fisher DJ. (2025). Practical methods for incorporating summary time-to-event data into meta-analysis: updated guidance. *Systematic Reviews*, 14, 84.  
+https://doi.org/10.1186/s13643-025-02752-z  
+کاربرد: راهنمای به‌روز استخراج HR از داده‌های خلاصه و Kaplan–Meier؛ پیش از استفاده از بازسازی منحنی‌ها، محدودیت‌ها و مفروضات مقاله را بخوانید. این مقاله در 11 July 2026 اصلاحیه دارد؛ نسخه اصلاح‌شده را مطالعه کنید.
 
-5. Viechtbauer W. (2010). Conducting Meta-Analyses in R with the metafor Package. *Journal of Statistical Software*, 36(3), 1–48.  
+5. Tierney JF, Burdett S, Fisher DJ. (2026). Correction: Practical methods for incorporating summary time-to-event data into meta-analysis: updated guidance. *Systematic Reviews*, 15, 201.  
+https://doi.org/10.1186/s13643-026-03241-7  
+کاربرد: اطلاع از اصلاحیه منتشرشده برای مقاله راهنمای 2025.
+
+6. Viechtbauer W. (2010). Conducting Meta-Analyses in R with the metafor Package. *Journal of Statistical Software*, 36(3), 1–48.  
 https://doi.org/10.18637/jss.v036.i03  
 کاربرد: چارچوب محاسبه اثرها، واریانس‌ها و مدل‌های متاآنالیز در R.
 
-6. Viechtbauer W. metafor: escalc() — Calculate Effect Sizes and Outcome Measures.  
+7. Viechtbauer W. metafor: escalc() — Calculate Effect Sizes and Outcome Measures.  
 https://wviechtb.github.io/metafor/reference/escalc.html  
 کاربرد: ZCOR، IRR، IRD، ورودی‌ها و واریانس‌های متناظر. مستندات جاری برای نسخه نصب‌شده بسته کنترل شود.
 
 ## منابع تکمیلی همبستگی
 
-7. Borenstein M, Hedges LV, Higgins JPT, Rothstein HR. (2009). *Introduction to Meta-Analysis*. Wiley.  
+8. Borenstein M, Hedges LV, Higgins JPT, Rothstein HR. (2009). *Introduction to Meta-Analysis*. Wiley.  
 https://doi.org/10.1002/9780470743386  
 کاربرد: Fisher's z، واریانس، تجمیع و بازتبدیل correlation.
 
-8. Fisher RA. (1921). On the probable error of a coefficient of correlation deduced from a small sample. *Metron*, 1, 3–32.  
+9. Fisher RA. (1921). On the probable error of a coefficient of correlation deduced from a small sample. *Metron*, 1, 3–32.  
 منبع تاریخی تبدیل Fisher؛ نسخه و مشخصات کتابشناختی باید با دسترسی کتابخانه‌ای بررسی شود.
 
 ## منابع نرم‌افزاری
 
-9. Comprehensive Meta-Analysis (CMA), official website.  
+10. Comprehensive Meta-Analysis (CMA), official website.  
 https://meta-analysis.com/  
 کاربرد: راهنمای مسیر Generic Inverse Variance و تحلیل correlation/counts در نسخه مورد استفاده. گزینه‌های دقیق و نام منو باید در راهنمای نسخه نصب‌شده تأیید شوند.
 
-10. R Project.  
+11. R Project.  
 https://www.r-project.org/  
 کاربرد: محیط اجرای کد R.
 
