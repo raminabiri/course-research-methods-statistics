@@ -189,3 +189,17 @@
 | Query / Permalink | پرس‌وجو / پیوند پایدار پرس‌وجو | ۹ |
 | Raw data file | فایل داده خام | ۹ |
 | CSV | فایل مقادیر جداشده با ویرگول | ۹ |
+
+| Age standardization | استانداردسازی سنی | ۹ |
+| Crude rate | نرخ خام | ۹ |
+| Age-specific rate | نرخ اختصاصی سن | ۹ |
+| Age-standardized rate (ASR) | نرخ استانداردشده سنی | ۹ |
+| Standard population | جمعیت استاندارد | ۹ |
+| Standard weight | وزن استاندارد | ۹ |
+| Direct standardization | استانداردسازی مستقیم | ۹ |
+| Indirect standardization | استانداردسازی غیرمستقیم | ۹ |
+| Standardized mortality ratio (SMR) | نسبت مرگ استانداردشده | ۹ |
+| Observed events | رویدادهای مشاهده‌شده | ۹ |
+| Expected events | رویدادهای مورد انتظار | ۹ |
+| GBD world standard population | جمعیت استاندارد جهانی GBD | ۹ |
+| WHO world standard population | جمعیت استاندارد جهانی WHO | ۹ |
