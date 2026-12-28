@@ -101,7 +101,7 @@ if (length(key_columns) >= 2) {
     dplyr::summarise(n = dplyr::n(), .groups = "drop") |>
     dplyr::filter(n > 1)
 } else {
-  duplicate_keys <- data.frame()
+  duplicate_keys <- data.frame(note = character())
 }
 
 # Check uncertainty bounds only when all three columns are present.
@@ -117,7 +117,7 @@ if (all(c("val", "lower", "upper") %in% names(data))) {
     ) |>
     dplyr::filter(!is.na(audit_issue))
 } else {
-  invalid_ui <- data.frame()
+  invalid_ui <- data.frame(note = character())
   warning("One or more of val/lower/upper are absent; UI checks were skipped.")
 }
 
