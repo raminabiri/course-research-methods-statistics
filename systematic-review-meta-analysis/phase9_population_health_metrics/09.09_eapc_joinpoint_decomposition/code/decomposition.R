@@ -16,20 +16,45 @@ dat <- data.frame(
                       8, 28, 75)
 )
 
+required <- c("year", "age_group", "population", "rate_per_100000")
+if (!all(required %in% names(dat))) stop("Input data are missing required columns.")
+if (!is.numeric(dat$year) || !is.numeric(dat$population) ||
+    !is.numeric(dat$rate_per_100000)) {
+  stop("year, population, and rate_per_100000 must be numeric.")
+}
+if (anyNA(dat[, required])) stop("Required fields must not contain missing values.")
+if (any(!is.finite(dat$year)) || any(!is.finite(dat$population)) ||
+    any(!is.finite(dat$rate_per_100000))) {
+  stop("Year, population, and rates must be finite.")
+}
+if (anyDuplicated(dat[c("year", "age_group")])) {
+  stop("Each year-age_group combination must occur exactly once.")
+}
+
 years <- sort(unique(dat$year))
 if (length(years) != 2) stop("Exactly two years are required.")
-age_groups <- unique(dat$age_group)
+age_groups <- sort(unique(as.character(dat$age_group)))
+if (length(age_groups) < 2) stop("At least two age groups are required.")
+for (y in years) {
+  observed_groups <- sort(unique(as.character(dat$age_group[dat$year == y])))
+  if (!identical(observed_groups, age_groups)) {
+    stop("Both years must contain exactly the same age groups.")
+  }
+}
 
 prepare_year <- function(y) {
   d <- dat[dat$year == y, ]
+  d$age_group <- as.character(d$age_group)
   d <- d[match(age_groups, d$age_group), ]
-  if (anyNA(d$population) || anyNA(d$rate_per_100000)) {
+  if (nrow(d) != length(age_groups) || anyNA(d$population) ||
+      anyNA(d$rate_per_100000)) {
     stop("Every age group must have population and rate in both years.")
   }
-  if (any(d$population < 0) || any(d$rate_per_100000 < 0)) {
-    stop("Population and rates must be non-negative.")
+  if (any(d$population <= 0) || any(d$rate_per_100000 < 0)) {
+    stop("Population must be positive and rates must be non-negative.")
   }
   P <- sum(d$population)
+  if (!is.finite(P) || P <= 0) stop("Total population must be positive.")
   A <- d$population / P
   R <- d$rate_per_100000 / 100000
   list(P = P, A = A, R = R)
