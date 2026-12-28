@@ -31,8 +31,8 @@
 | 09.01 | `09.01_gbd_foundations` |
 | 09.02 | `09.02_population_health_measures` |
 | 09.03 | `09.03_yll_yld_daly_hale` |
-| 09.04 | `M04_gbd_methodology` *(در انتظار انتقال)* |
-| 09.05 | `M05_gbd_statistical_models` *(در انتظار انتقال)* |
+| 09.04 | `09.04_gbd_methodology` |
+| 09.05 | `09.05_gbd_statistical_models` |
 | 09.06 | `M06_risk_attribution_paf` *(در انتظار انتقال)* |
 | 09.07 | `M07_gbd_results_tool` *(در انتظار انتقال)* |
 | 09.08 | `M08_age_standardization` *(در انتظار انتقال)* |
