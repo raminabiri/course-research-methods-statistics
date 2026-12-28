@@ -22,7 +22,7 @@ dat$rank <- c(0, head(cumsum(dat$p), -1)) + dat$p / 2
 fit <- lm(rate ~ rank, data = dat, weights = population)
 yp <- as.numeric(predict(fit, newdata = data.frame(rank = c(0, 1))))
 SII <- yp[2] - yp[1]
-if (yp[1] == 0) stop("RII undefined: predicted value at rank 0 is zero.")
+if (any(!is.finite(yp)) || any(yp <= 0)) stop("RII is not interpretable: endpoint predictions must be finite and positive.")
 RII <- yp[2] / yp[1]
 
 # Grouped concentration index for rates, population-weighted.
