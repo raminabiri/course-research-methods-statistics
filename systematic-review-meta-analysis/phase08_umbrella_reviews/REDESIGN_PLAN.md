@@ -103,7 +103,7 @@ A module is not complete merely because files exist. It must pass:
 4. After 08.04, validate the screening dataset and all Record/Report/Review links.
 5. After 08.06, perform a calibration exercise for AMSTAR 2 and ROBIS; do not claim empirical reliability without actual independent ratings.
 6. After 08.07, execute and independently verify CCA and GROOVE workflows.
-7. After 08.10, run the R demonstration in a clean environment and document versions/results.
+7. After 08.08 and 08.09, execute the R demonstrations in a clean environment; then execute the 08.12 structural/CCA validator. Record R/package versions, console output, and generated files. Do not mark any script as software-tested until this evidence is committed.
 8. Build the integrated capstone in 08.12 and perform a complete end-to-end audit.
 9. Only after migration and verification, propose a separate repository-wide change to reconcile old phase directories and course-wide navigation. Do not silently rename or delete legacy folders.
 
