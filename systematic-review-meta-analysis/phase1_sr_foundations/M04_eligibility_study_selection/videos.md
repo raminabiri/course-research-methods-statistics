@@ -1,36 +1,46 @@
 # منابع ویدئویی P1-M04 — Eligibility Criteria and Study Selection
 
-این ویدئوها برای تکمیل درسنامه و مشاهده‌ی کاربرد معیارهای ورود در انواع مرورها پیشنهاد می‌شوند. پیش از استفاده در کلاس، دسترسی و محتوای دقیق لینک‌ها دوباره بررسی شود.
+پیوندهای زیر منابع ویدئویی مشخص و آموزش‌های رسمی/دانشگاهی مرتبط با تعیین معیارهای ورود و خروج‌اند. در مواردی که لینک به راهنمای متنی منتهی می‌شود، صریحاً به‌عنوان منبع مطالعه معرفی شده است، نه ویدئو.
 
-## ۱. Cochrane
+## ۱. ویدئوهای مستقیم
 
-1. **Cochrane Training — Handbook and methods resources**  
-   https://training.cochrane.org/handbook  
-   مسیر آموزشی رسمی برای معیارهای ورود، طرح‌های مطالعه، مقایسه‌گرها و برنامه‌ریزی سنتز. محتوای فصل سوم را همراه درسنامه مطالعه کنید.
+1. **Systematic Review Challenge Session 3 — Setting your inclusion / exclusion criteria**  
+   https://www.youtube.com/watch?v=SIVdsY6nPxo  
+   جلسه‌ی آموزشی با مثال‌های زنده درباره‌ی تدوین معیارهای ورود/خروج، مراحل eligibility و ابزارهای PRISMA. مناسب برای مشاهده‌ی نحوه‌ی تبدیل سؤال به قواعد غربالگری.
 
-2. **Cochrane Learning Live — webinar archive**  
-   https://www.cochrane.org/events  
-   در آرشیو وبینارها، موضوعات مرتبط با طراحی مرور، انتخاب مطالعات و روش‌های مرور را جست‌وجو کنید.
+2. **Pre-planning and protocol development for systematic reviews — JBI**  
+   https://www.youtube.com/watch?v=K8Jasx0FLys  
+   ارائه‌ی Kay Cooper درباره‌ی برنامه‌ریزی پیش از مرور و توسعه‌ی پروتکل. بخش‌های مرتبط: 14:06 امکان‌پذیری؛ 17:03 توسعه‌ی پروتکل؛ 19:47 معیارهای ورود مبتنی بر PICO؛ 21:58 انتخاب مطالعات؛ 27:54 خطاهای رایج.
 
-## ۲. JBI
+3. **Systematic Reviews: A Comprehensive Overview Video Series — Vanderbilt University**  
+   مجموعه‌ی ویدئوهای آموزشی معرفی‌شده در راهنمای کتابخانه‌ی دانشگاه میشیگان:  
+   https://guides.lib.umich.edu/sysreviews/methods  
+   برای مرور مراحل اصلی و بازبینی مفاهیم پیش‌نیاز استفاده شود.
 
-3. **JBI Manual for Evidence Synthesis — Scoping Reviews**  
-   https://jbi-global-wiki.refined.site/space/MANUAL/355862707/10.2.4%2BInclusion%2Bcriteria  
-   این منبع متن‌محور است و نمونه‌های هم‌راستاسازی PCC با معیارهای ورود را ارائه می‌کند.
+## ۲. مجموعه‌های آموزشی مکمل
 
-4. **JBI Manual — Qualitative systematic reviews**  
-   https://jbi-global-wiki.refined.site/space/MANUAL/863862953  
-   برای مقایسه‌ی معیارهای PICo با PICO در مرورهای کیفی.
+4. **University of Michigan — Videos & Tutorials for Evidence Syntheses**  
+   https://guides.lib.umich.edu/sysreviews/methods  
+   شامل ویدئوی ۱۸ دقیقه‌ای Joel Gagnier درباره‌ی سؤال پژوهش، معیارهای ورود و ارزیابی خطر سوگیری، و منابع آموزشی دیگر.
 
-## ۳. تکلیف مشاهده‌ی هدایت‌شده
+5. **University of Reading — Doing a systematic review: video series**  
+   https://libguides.reading.ac.uk/systematic-review  
+   مجموعه‌ی پنج‌قسمتی؛ ویدئوهای فرایند مرور، پروتکل و جست‌وجو، مدیریت منابع و غربالگری، گزارش‌دهی و نمودار PRISMA را پوشش می‌دهند.
 
-پس از مطالعه/مشاهده، یک مثال از مرور مداخله‌ای و یک مثال از مرور scoping انتخاب کنید و در یک صفحه پاسخ دهید:
+## ۳. راهنماهای متنی رسمی (ویدئو نیستند)
 
-- واحد انتخاب چیست: study یا source of evidence؟
-- چارچوب سؤال کدام است؟
-- معیارهای جمعیت، مداخله/مفهوم و setting چگونه عملیاتی شده‌اند؟
-- آیا outcome شرط ورود است یا فقط پیامد مورد علاقه؟
-- آیا زبان، تاریخ یا نوع انتشار محدود شده است؟ آیا دلیل آن بیان شده؟
-- اگر دو گزارش از یک مطالعه وجود داشته باشد، چگونه از دوباره‌شماری جلوگیری می‌شود؟
+6. **Cochrane Handbook, Chapter 3**  
+   https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03
 
-**تذکر:** لینک‌های این فایل عمدتاً منابع رسمی ویدئویی/آموزشی یا صفحات آموزشی معتبرند. اگر یک لینک به صفحه‌ی متنی منتهی شود، آن را ویدئو معرفی نکنید؛ از آن به‌عنوان منبع مطالعه‌ی تکمیلی استفاده کنید.
+7. **JBI Manual — Developing and aligning eligibility criteria with the review question**  
+   https://jbi-global-wiki.refined.site/space/MANUAL/355862707/10.2.4%2BInclusion%2Bcriteria
+
+## ۴. تکلیف مشاهده
+
+پس از مشاهده‌ی دو ویدئوی نخست، یک صفحه بنویسید:
+- کدام تصمیم‌ها باید پیش از جست‌وجوی نهایی گرفته شوند؟
+- چه تفاوتی میان criteria for inclusion و screening workflow وجود دارد؟
+- چرا گزارش‌های متعدد یک مطالعه نباید خودکار به‌عنوان مطالعات مستقل شمرده شوند؟
+- در چه شرایطی نبود اطلاعات در چکیده باید به انتقال رکورد به مرحله‌ی متن کامل منجر شود؟
+
+**تذکر:** لینک‌ها در زمان تهیه‌ی فهرست از نظر وجود منبع و ارتباط موضوعی بررسی شده‌اند؛ دسترسی منطقه‌ای و تغییرات احتمالی YouTube یا وب‌سایت دانشگاه‌ها ممکن است متفاوت باشد.
