@@ -25,7 +25,7 @@
    کاربرد: محاسبه yi و vi برای خانواده‌های مختلف اندازه اثر.
 
 7. **metafor package documentation: summary.escalc.**  
-   https://wviechtb.github.io/metafor/reference/methods.escalc.html  
+   https://wviechtb.github.io/metafor/reference/print.escalc.html  
    کاربرد: استخراج SE، آماره آزمون، P-value و حدود CI از اشیای escalc؛ نام و رفتار آرگومان‌ها را با نسخه نصب‌شده تطبیق دهید.
 
 ## نکات استفاده از منابع
