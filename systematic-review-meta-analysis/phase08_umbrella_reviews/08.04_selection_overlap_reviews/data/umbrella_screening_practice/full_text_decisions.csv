@@ -1,0 +1,12 @@
+Record_ID,Report_ID,Full_Text_Status,Final_Decision,Review_ID_if_included,Report_ID_if_included,Reason_or_Linkage_Note
+R001,FT-001,Retrieved,Include,U01,RP01,"Eligible completed systematic review of adult IBS probiotic intervention; main report."
+R002,FT-002,Retrieved,Exclude,,,"No reproducible systematic search or duplicate selection; fails review-method criterion."
+R006,FT-003,Retrieved,Include,U02,RP02,"Adult subgroup results are separately extractable."
+R010,FT-005,Retrieved,Include,U04,RP04,"Eligible completed systematic review of probiotic interventions in adults."
+R011,FT-006,Retrieved,Exclude,,,"Intervention mismatch: review evaluates dietary patterns; no eligible probiotic/prebiotic intervention synthesis."
+R012,FT-007,Retrieved,Include,U05,RP05,"Eligible completed systematic review of adult IBS probiotic interventions."
+R013,FT-008,Retrieved,Include,U01,RP06,"Companion report of U01, focused on quality-of-life outcomes; not a separate review."
+R015,FT-009,Retrieved,Exclude,,,"Adult data cannot be separated from adolescent population."
+R016,FT-010,Not retrieved,Not assessed,,,"Full text could not be obtained after documented attempts; not an exclusion for ineligibility."
+R017,FT-011,Retrieved,Exclude,,,"IBS results cannot be separated from other functional gastrointestinal disorders."
+R018,FT-012,Retrieved,Exclude,,,"Not a systematic review: no reproducible search and selection methods."
