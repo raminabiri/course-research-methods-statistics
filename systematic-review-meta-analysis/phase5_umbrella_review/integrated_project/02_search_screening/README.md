@@ -5,7 +5,7 @@ This work package converts the synthetic M19 screening exercise into a normalize
 
 ## Data provenance and limitations
 All records, titles, authors, DOI-like strings, PMID-like strings, decisions, and review/report relationships in this package are **synthetic training data**. They are not real publications and must not be resolved, cited, or interpreted as clinical evidence. The source exercise is maintained in:
-`../M19_question_search_selection/data/umbrella_screening_practice/` (relative to the Phase 5 directory; see the course repository path).
+`../../M19_question_search_selection/data/umbrella_screening_practice/` (relative to this directory).
 
 The original M19 files are preserved. This package standardizes their structure; it does not replace the original teaching exercise.
 
@@ -17,8 +17,8 @@ The original M19 files are preserved. This package standardizes their structure;
 A report identifier is not a full-text assessment identifier. In this package, `Report_ID` identifies a report; `FullText_Assessment_ID` identifies the screening event/status for that report.
 
 ## Folder structure
-- `student/`: blank forms only; use the raw M19 records as the source dataset.
-- `answer_key/`: normalized instructor key and derived counts.
+- `student/`: raw synthetic records and blank screening/full-text forms.
+- `answer_key/`: normalized instructor key, deduplication decisions, reviewer votes, and derived counts.
 - `data_dictionary.md`: field definitions, controlled values, and migration rules.
 - `quality_checks.md`: arithmetic and logical validation results.
 
@@ -37,7 +37,7 @@ A report identifier is not a full-text assessment identifier. In this package, `
 The distinction between 6 included reports and 5 unique reviews is essential: two reports are linked to review U001.
 
 ## Important implementation decisions
-1. The source identifiers U01–U05 and RP01–RP06 are retained as legacy identifiers in the source files, but the normalized registry uses U001–U005 and RPT001–RPT006 onward.
+1. The source identifiers U01–U05 and RP01–RP06 are retained as legacy identifiers in the source files, but the normalized registry uses U001–U005 and RPT001–RPT012.
 2. `FT-001` to `FT-012` are assessment IDs, not report IDs.
 3. A report that could not be retrieved remains a report sought for retrieval; it is not classified as an ineligible report.
 4. The review covering prebiotics and synbiotics is coded as a mixed-scope review. Its intervention-specific evidence must be separated during extraction; the two intervention classes must not be pooled into one effect.
