@@ -26,6 +26,12 @@ if (file.exists(input_file)) {
   message("No input CSV found. Using SYNTHETIC teaching data.")
 }
 
+if (!is.numeric(dat$year) || !is.numeric(dat$rate)) {
+  stop("Both 'year' and 'rate' must be numeric.")
+}
+if (anyNA(dat$year) || anyNA(dat$rate)) {
+  stop("Year and rate must not contain missing values.")
+}
 dat <- dat[order(dat$year), ]
 if (anyDuplicated(dat$year)) stop("Each year must appear only once.")
 if (any(!is.finite(dat$year)) || any(!is.finite(dat$rate))) {
@@ -34,7 +40,11 @@ if (any(!is.finite(dat$year)) || any(!is.finite(dat$rate))) {
 if (any(dat$rate <= 0)) {
   stop("EAPC log-linear model requires strictly positive rates.")
 }
-if (nrow(dat) < 3) stop("At least three annual observations are required.")
+if (nrow(dat) < 3) stop("At least three observations are required.")
+if (any(diff(dat$year) <= 0)) stop("Years must be strictly increasing.")
+if (any(diff(dat$year) > 1)) {
+  warning("The series has missing calendar years; the model uses actual year values.")
+}
 
 # Use actual calendar years, not row numbers.
 fit <- lm(log(rate) ~ year, data = dat)
