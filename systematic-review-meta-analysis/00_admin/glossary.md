@@ -175,3 +175,17 @@
 | Standardized mean difference (SMD) | تفاوت میانگین استانداردشده | ۰ |
 | Reproducible research | پژوهش بازتولیدپذیر | ۰ |
 | Data dictionary | فرهنگ داده | ۰ |
+
+
+| GBD Results Tool | ابزار نتایج GBD | ۹ |
+| Data Input Sources Tool | ابزار منابع داده ورودی | ۹ |
+| GBD Compare | ابزار مقایسه تصویری GBD | ۹ |
+| Estimate | برآورد | ۹ |
+| Metric | سنجه / واحد گزارش | ۹ |
+| Number | تعداد مطلق | ۹ |
+| Rate | نرخ | ۹ |
+| Percent | درصد | ۹ |
+| Extraction Log | گزارش ثبت فرایند استخراج | ۹ |
+| Query / Permalink | پرس‌وجو / پیوند پایدار پرس‌وجو | ۹ |
+| Raw data file | فایل داده خام | ۹ |
+| CSV | فایل مقادیر جداشده با ویرگول | ۹ |
