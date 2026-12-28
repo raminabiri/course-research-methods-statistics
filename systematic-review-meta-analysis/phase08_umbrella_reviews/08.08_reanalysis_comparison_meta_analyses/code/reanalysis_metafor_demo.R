@@ -66,6 +66,9 @@ print(summary(fit_re))
 pred <- predict(fit_re)
 cat("\nPrediction interval on log scale:\n")
 print(pred)
+if (!is.null(pred$pi.lb) && !is.null(pred$pi.ub)) {
+  cat("Prediction interval on RR scale:", exp(pred$pi.lb), "to", exp(pred$pi.ub), "\n")
+}
 
 # Fixed-effect result is shown only as a model-sensitivity comparison.
 fit_fe <- metafor::rma.uni(
