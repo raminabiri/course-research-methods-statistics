@@ -25,10 +25,11 @@
 13. Phillippo DM, Dias S, Ades AE, Belger M, Brnabic A, Schmid CH, et al. Multilevel network meta-regression for population-adjusted treatment comparisons. J R Stat Soc Ser A. 2020;183(3):1189-210. doi: [10.1111/rssa.12579](https://doi.org/10.1111/rssa.12579).
 14. multinma package. Bayesian network meta-analysis of individual and aggregate data. [CRAN](https://cran.r-project.org/package=multinma)؛ [Reference manual](https://cran.r-project.org/web/packages/multinma/refman/multinma.html).
 15. CINeMA. Confidence in Network Meta-Analysis, online application. [سامانه رسمی](https://cinema.med.auth.gr/).
+16. meta package. R functions for pairwise arm-based to contrast-based data conversion and meta-analysis. [CRAN](https://cran.r-project.org/package=meta)؛ [Reference manual](https://cran.r-project.org/web/packages/meta/refman/meta.html).
 
 ## منابع تکمیلی
 
-16. Rücker G. Network meta-analysis, electrical networks and graph theory. Res Synth Methods. 2012;3(4):312-24. doi: [10.1002/jrsm.1058](https://doi.org/10.1002/jrsm.1058).
-17. Dias S, Welton NJ, Sutton AJ, Caldwell DM, Lu G, Ades AE. Evidence synthesis for decision making 2: A generalized linear modeling framework for pairwise and network meta-analysis of randomized controlled trials. Med Decis Making. 2013;33(5):607-17. doi: [10.1177/0272989X12458724](https://doi.org/10.1177/0272989X12458724).
+17. Rücker G. Network meta-analysis, electrical networks and graph theory. Res Synth Methods. 2012;3(4):312-24. doi: [10.1002/jrsm.1058](https://doi.org/10.1002/jrsm.1058).
+18. Dias S, Welton NJ, Sutton AJ, Caldwell DM, Lu G, Ades AE. Evidence synthesis for decision making 2: A generalized linear modeling framework for pairwise and network meta-analysis of randomized controlled trials. Med Decis Making. 2013;33(5):607-17. doi: [10.1177/0272989X12458724](https://doi.org/10.1177/0272989X12458724).
 
 **یادداشت اعتبارسنجی:** پیوندهای DOI و مستندات رسمی در تاریخ بالا بررسی شده‌اند. نسخه جاری بسته‌ها در زمان اجرای محلی باید با packageVersion() و sessionInfo() ثبت شود.
