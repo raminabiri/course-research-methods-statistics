@@ -24,6 +24,27 @@
 | 09.13 | Critical Appraisal of Secondary GBD Analyses |
 | 09.14 | Complete GBD-based Research Project |
 
+## مسیر پوشه‌ها در شاخه بازطراحی
+
+| شناسه | پوشه |
+|---|---|
+| 09.01 | `09.01_gbd_foundations` |
+| 09.02 | `09.02_population_health_measures` |
+| 09.03 | `09.03_yll_yld_daly_hale` |
+| 09.04 | `M04_gbd_methodology` *(در انتظار انتقال)* |
+| 09.05 | `M05_gbd_statistical_models` *(در انتظار انتقال)* |
+| 09.06 | `M06_risk_attribution_paf` *(در انتظار انتقال)* |
+| 09.07 | `M07_gbd_results_tool` *(در انتظار انتقال)* |
+| 09.08 | `M08_age_standardization` *(در انتظار انتقال)* |
+| 09.09 | `M09_trends_joinpoint_decomposition` *(در انتظار انتقال)* |
+| 09.10 | `M10_sdi_inequalities_frontier` *(در انتظار انتقال)* |
+| 09.11 | `M11_national_subnational_studies` *(در انتظار انتقال)* |
+| 09.12 | `M12_gather_reporting` *(در انتظار انتقال)* |
+| 09.13 | `M13_critical_appraisal` *(در انتظار انتقال)* |
+| 09.14 | `M14_complete_research_project` *(در انتظار انتقال)* |
+
+این جدول وضعیت واقعی پوشه‌ها را در شاخه بازطراحی نشان می‌دهد و پس از هر انتقال به‌روزرسانی می‌شود.
+
 ## اصول ثابت طراحی و نگارش
 
 1. این فاز دقیقاً ۱۴ ماژول دارد؛ ماژول صفر یا شماره‌گذاری موازی وجود ندارد.
