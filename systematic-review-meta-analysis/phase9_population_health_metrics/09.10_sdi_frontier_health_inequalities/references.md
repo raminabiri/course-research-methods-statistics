@@ -14,7 +14,7 @@
 12. Aigner D, Lovell CAK, Schmidt P. Formulation and estimation of stochastic frontier production function models. J Econometrics. 1977;6(1):21-37. https://doi.org/10.1016/0304-4076(77)90052-5
 13. Global health-care inefficiency and associated factors in 201 countries, 1995–2022: a stochastic frontier meta-analysis for GBD 2023. Lancet Glob Health. 2025. https://www.thelancet.com/pdfs/journals/langlo/PIIS2214-109X(25)00178-0.pdf
 
-**یادداشت نسخه:** تعریف SDI و روش‌های نابرابری ممکن است بین دورهای GBD و نسخه‌های ابزار WHO تغییر کنند. راهنمای GBD 2021 منبع تاریخی ابزار است و جایگزین مستندات کامل دور 2023 نیست. تاریخ و نسخه داده واقعی باید ثبت شود.
+**یادداشت نسخه:** تعریف SDI و روش‌های نابرابری ممکن است بین دورهای GBD و نسخه‌های ابزار WHO تغییر کنند. راهنمای GBD 2021 صرفاً منبع تاریخی ابزار است؛ برای استخراج جاری، راهنمای رسمی GBD 2023 در مدخل 4 مرجع اصلی است. تاریخ و نسخه داده واقعی باید ثبت شود.
 
 14. IHME. Global Burden of Disease (GBD): SDI definition and current description. https://www.healthdata.org/research-analysis/about-gbd
 15. Lastuka A, Breshock MR, Hay SI, et al. Global, regional, and national health-care inefficiency and associated factors in 201 countries, 1995–2022: a stochastic frontier meta-analysis for GBD 2023. Lancet Glob Health. 2025;13:e1349–e1357. https://doi.org/10.1016/S2214-109X(25)00178-0
