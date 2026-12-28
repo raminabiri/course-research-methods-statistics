@@ -21,7 +21,7 @@
 | P1-M07 | PRISMA-P and Protocol Reporting | [M07_prisma_p_reporting](M07_prisma_p_reporting/) | نوشته و ثبت شده |
 | P1-M08 | Team Organization, Reviewer Roles and Conflict Resolution | [M08_team_organization](M08_team_organization/) | نوشته و ثبت شده |
 | P1-M09 | Systematic Literature Search | [M04_systematic_search](M04_systematic_search/) (مسیر قدیمی حفظ شده) | نوشته و ثبت شده |
-| P1-M10 | Reference Management and Study Screening | پوشه‌ی قدیمی [M05_screening](M05_screening/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
+| P1-M10 | Reference Management and Study Screening | پوشه‌ی قدیمی [M05_screening](M05_screening/)؛ مسیر حفظ شده | نوشته و ثبت شده |
 | P1-M11 | Data Extraction and Data Management | پوشه‌ی قدیمی [M06_data_extraction](M06_data_extraction/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 | P1-M12 | Risk of Bias Assessment | پوشه‌ی قدیمی [M07_risk_of_bias](M07_risk_of_bias/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 | P1-M13 | Reporting, Critical Appraisal and Research Ethics | پوشه‌ی قدیمی [M08_reporting_appraisal](M08_reporting_appraisal/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
