@@ -18,7 +18,7 @@
 
 6. Murray CJL, Lopez AD. Measuring the global burden of disease. N Engl J Med. 2013;369(5):448-457. doi:10.1056/NEJMra1201534
 
-7. World Bank. World Development Report 1993: Investing in Health. New York: Oxford University Press; 1993. Available from: https://documents.worldbank.org/
+7. World Bank. World Development Report 1993: Investing in Health. New York: Oxford University Press; 1993. Available from: https://documents.worldbank.org/en/publication/documents-reports/documentdetail/468831468340807129
 
 8. Murray CJL, Lopez AD, editors. The Global Burden of Disease: A Comprehensive Assessment of Mortality and Disability from Diseases, Injuries, and Risk Factors in 1990 and Projected to 2020. Cambridge (MA): Harvard School of Public Health; 1996.
 
