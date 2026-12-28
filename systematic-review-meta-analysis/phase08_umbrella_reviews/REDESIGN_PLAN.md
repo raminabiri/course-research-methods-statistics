@@ -110,7 +110,11 @@ A module is not complete merely because files exist. It must pass:
 ## 9. Current status
 
 - Repository audit of the legacy five-module phase: completed in the preceding review.
-- Canonical Phase 08 directory and this migration plan: established on a dedicated redesign branch.
-- Module content migration: not yet started.
-- Software execution/calibration: not yet claimed or validated.
+- Canonical Phase 08 directory, fixed 12-module map, and migration rules: established on the dedicated redesign branch.
+- Redesigned module artifacts 08.01–08.08: created in the canonical directory. Their file presence does not imply that every external validation gate has passed.
+- 08.04 screening practice dataset: synthetic record/report/review counts and linkage checks documented; no empirical inter-rater reliability study claimed.
+- 08.05 AMSTAR 2 and 08.06 ROBIS: teaching materials and templates created; independent assessor calibration on real reviews remains outstanding.
+- 08.07 CCA/GROOVE: teaching matrix and calculations created; official GROOVE execution and external validation remain outstanding.
+- 08.08 reanalysis: comparison templates, synthetic study-level data, protocol template, and an R/metafor demonstration created. The R script has not yet been executed in a clean R environment; statistical output and package-version verification remain outstanding.
+- 08.09–08.12: content migration and implementation remain pending.
 - Legacy archive: retained unchanged.
