@@ -1,6 +1,6 @@
 # References — 05.09
 
-1. Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M, editors. Chapter 10: Analysing data and undertaking meta-analyses. Cochrane Handbook for Systematic Reviews of Interventions, Version 6.5.1, 2026. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10  
+1. Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M, editors. Chapter 10: Analysing data and undertaking meta-analyses. Cochrane Handbook for Systematic Reviews of Interventions, Version 6.5, 2024. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10  
    منبع اصلی برای تحلیل حساسیت، بررسی ناهمگنی و تحلیل زیرگروه.
 
 2. Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch VA, editors. Cochrane Handbook for Systematic Reviews of Interventions. https://www.cochrane.org/authors/handbooks-and-manuals/handbook
