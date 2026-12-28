@@ -13,8 +13,8 @@
 3. Lasserson TJ, Thomas J, Higgins JPT. Chapter 1: Starting a review. In: Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions. Version 6.5. Cochrane; 2024. Available from: [https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01).  
    **کاربرد در درس:** چرایی سنتز شواهد، پرسش مرور، کاهش سوگیری و نقش مرور نظام‌مند در تصمیم‌گیری.
 
-4. Haynes RB, Devereaux PJ, Guyatt GH. Clinical expertise in the era of evidence-based medicine and patient choice. ACP J Club. 2002;136(2):A11-A14.  
-   **یادداشت:** برای بحث مکمل درباره‌ی نقش تخصص بالینی و انتخاب بیمار؛ مشخصات کتاب‌شناختی را پیش از ارجاع نهایی در پایگاه کتاب‌شناختی سازمانی کنترل کنید.
+4. Haynes RB, Devereaux PJ, Guyatt GH. Clinical expertise in the era of evidence-based medicine and patient choice. Evid Based Med. 2002;7(2):36-38. doi: [10.1136/ebm.7.2.36](https://doi.org/10.1136/ebm.7.2.36).  
+   **کاربرد در درس:** تکمیل مدل EBM با تأکید بر وضعیت و شرایط بیمار، ترجیحات او و نقش یکپارچه‌کننده‌ی تخصص بالینی.
 
 5. Guyatt G, Rennie D, Meade MO, Cook DJ, editors. Users' Guides to the Medical Literature: A Manual for Evidence-Based Clinical Practice. 3rd ed. New York: McGraw-Hill Education; 2015.  
    **کاربرد در درس:** مرجع جامع برای ارزیابی و استفاده از شواهد در تصمیم بالینی. اطلاعات نسخه و ناشر در فهرست کتابخانه بررسی شود.
@@ -29,7 +29,8 @@
 
 ## منابع راهنما و سیاست‌گذاری
 
-8. World Health Organization. WHO handbook for guideline development. 2nd ed. Geneva: World Health Organization; 2014. Available from: [https://iris.who.int/handle/10665/145714](https://iris.who.int/handle/10665/145714).  
+8. World Health Organization. WHO handbook for guideline development. 3rd ed. Geneva: World Health Organization; 2026. Available from: [https://www.who.int/publications/b/83747](https://www.who.int/publications/b/83747).  
+   **کاربرد در درس:** نسخه‌ی جاری راهنمای WHO برای تدوین، انتشار و به‌روزرسانی راهنماهای مبتنی بر شواهد.  
    **کاربرد در درس:** تمایز میان شواهد پژوهشی، فرایند تدوین راهنما و توصیه‌های سلامت.
 
 9. World Health Organization. Evidence-informed policy-making. Available from: [https://www.who.int/](https://www.who.int/).  
