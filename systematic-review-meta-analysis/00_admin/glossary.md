@@ -281,3 +281,26 @@
 | PRISMA 2020 | راهنمای گزارش‌دهی مرورهای نظام‌مند و متاآنالیزها | ۹ |
 | STROBE | راهنمای گزارش‌دهی مطالعات مشاهده‌ای | ۹ |
 | Explanation and Elaboration | سند تبیین و تشریح بندهای راهنما | ۹ |
+
+| Secondary analysis | تحلیل ثانویه | ۹ |
+| GBD iteration / round | دور / نسخه GBD | ۹ |
+| Version stability | پایداری نسخه‌ای | ۹ |
+| Ecological inference | استنباط اکولوژیک | ۹ |
+| Ecological fallacy | خطای اکولوژیک | ۹ |
+| Unit of analysis | واحد تحلیل | ۹ |
+| Multiple testing | آزمون‌های متعدد | ۹ |
+| Data mining | داده‌کاوی اکتشافی / جست‌وجوی الگو در داده | ۹ |
+| Novelty | نوآوری پژوهش | ۹ |
+| Added value | ارزش افزوده | ۹ |
+| Cause hierarchy | سلسله‌مراتب علل | ۹ |
+| Risk hierarchy | سلسله‌مراتب عوامل خطر | ۹ |
+| Modelled estimate | برآورد مدل‌شده | ۹ |
+| Version comparison | مقایسه نسخه‌ها | ۹ |
+| Re-estimation | بازبرآورد | ۹ |
+| Sensitivity analysis | تحلیل حساسیت | ۹ |
+| Multiple comparisons | مقایسه‌های متعدد | ۹ |
+| Forecast validation | اعتبارسنجی پیش‌بینی | ۹ |
+| Data provenance | منشأ و تبار داده | ۹ |
+| Query metadata | فراداده پرس‌وجو | ۹ |
+| Reproducible analysis | تحلیل بازتولیدپذیر | ۹ |
+| Meta-epidemiological study | مطالعه فراتحقیقی اپیدمیولوژیک | ۹ |
