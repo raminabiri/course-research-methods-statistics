@@ -18,6 +18,9 @@
    - متن آزاد: https://pmc.ncbi.nlm.nih.gov/articles/PMC10035783/
    - CRAN: https://cran.r-project.org/package=metaumbrella
    - مستندات محاسبات: https://cran.r-project.org/web/packages/metaumbrella/vignettes/calculations-details.html
+   - راهنمای رسمی طبقه‌بندی شواهد: https://metaumbrella.org/tutorials/4-stratify-the-evidence
+11. Jian M, Lu X, Tang M, et al. Umbrella review of risk factors for inflammatory bowel disease: a study protocol. *BMJ Open*. 2024;14:e077267. https://doi.org/10.1136/bmjopen-2023-077267
+    - نمونه‌ای از یک پروتکل منتشرشده که برای پیامدهای پیوسته آستانه بیش از ۲۰٬۰۰۰ شرکت‌کننده را به‌جای بیش از ۱۰۰۰ مورد ذکر می‌کند؛ این نمونه را نباید استاندارد جهان‌شمول یا الزاماً معادل تنظیمات پیش‌فرض `metaumbrella` تلقی کرد.
 7. Pollock M, Fernandes RM, Becker LA, et al. Cochrane Handbook, Chapter V: Overviews of Reviews. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-v
 
 ## Excess Significance و سوگیری
