@@ -1,0 +1,5 @@
+Estimate_ID,Review_ID,Report_ID,Outcome_ID,Comparison_ID,Timepoint,Effect_Measure,Estimate,CI_Lower,CI_Upper,SE_Log_Estimate,Model,Data_Status,Source_Note
+E001,U01,RP01,OUT01,CMP01,8-12 weeks,RR,0.78,0.65,0.94,0.094,Synthetic random-effects,SYNTHETIC,Fictional estimate for comparison exercise only
+E002,U02,RP02,OUT01,CMP01,8-12 weeks,RR,0.82,0.70,0.96,0.080,Synthetic random-effects,SYNTHETIC,Fictional estimate for comparison exercise only
+E003,U04,RP04,OUT01,CMP01,8-12 weeks,RR,0.75,0.60,0.94,0.115,Synthetic random-effects,SYNTHETIC,Fictional estimate for comparison exercise only
+E004,U05,RP05,OUT01,CMP01,8-12 weeks,RR,0.88,0.75,1.03,0.081,Synthetic random-effects,SYNTHETIC,Fictional estimate for comparison exercise only
