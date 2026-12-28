@@ -43,13 +43,15 @@ funnel(tf)
 
 # Selection-model syntax demonstration.
 # Equal weights mean no selection mechanism is being imposed here.
-sel <- selmodel(
-  fit, type = "stepfun",
-  steps = c(0.025, 0.05, 0.10, 1),
-  delta = c(1, 1, 1, 1),
-  verbose = FALSE
-)
-summary(sel)
+# Exploratory selection model. Choose the alternative direction,
+# p-value cutpoints, and selection mechanism a priori.
+# Here "less" reflects the direction of benefit for this synthetic
+# log(RR) example; this choice must not be copied blindly.
+# sel <- selmodel(
+#   fit, type = "stepfun", alternative = "less",
+#   steps = c(0.05, 0.10, 0.50, 1)
+# )
+# summary(sel)
 
 packageVersion("metafor")
 sessionInfo()
