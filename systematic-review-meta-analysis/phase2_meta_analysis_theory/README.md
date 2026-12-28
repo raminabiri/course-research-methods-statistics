@@ -6,7 +6,7 @@
 |---|---|---|---|
 | P2-M07 | منطق، دامنه و مفروضات متاآنالیز | [P2-M07_meta_analysis_foundations](P2-M07_meta_analysis_foundations/) | درسنامه، منابع و تمرین‌ها تکمیل شد |
 | P2-M08 | ساختار داده‌ها و آماده‌سازی مطالعات برای سنتز کمی | [P2-M08_data_preparation](P2-M08_data_preparation/) | درسنامه، منابع و تمرین‌ها تکمیل شد |
-| P2-M09 | اندازه‌ی اثر و واریانس آن | [M09_effect_sizes](M09_effect_sizes/) | در انتظار بازطراحی |
+| P2-M09 | اندازه اثر در پیامدهای دودویی: RR، OR و RD | [M09_effect_sizes](M09_effect_sizes/) | درسنامه، منابع و ۱۸ تمرین تکمیل شد |
 | P2-M10 | مدل اثر ثابت و اثرات تصادفی، برآوردگرهای τ²، هارتونگ–ناپ | [M10_fixed_random_models](M10_fixed_random_models/) | در انتظار بازطراحی |
 | P2-M11 | ناهمگنی: Q، I²، τ²، فاصله‌ی پیش‌بینی | [M11_heterogeneity](M11_heterogeneity/) | در انتظار بازطراحی |
 | P2-M12 | نمودار جنگلی، زیرگروه، تحلیل حساسیت | [M12_forest_subgroup_sensitivity](M12_forest_subgroup_sensitivity/) | در انتظار بازطراحی |
