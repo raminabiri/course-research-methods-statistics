@@ -1,0 +1,7 @@
+Review_ID,Report_ID,Assessor_ID,Assessment_Date,Tool_Version,Phase,Domain_or_Overall,Signaling_Question_ID,Signaling_Question_Judgment,Domain_or_Overall_Judgment,Evidence_Location,Evidence_Excerpt_or_Paraphrase,Rationale,Unclear_Information,Consensus_Status,Consensus_Judgment,Adjudicator_Note
+,,,,,1,Relevance,,,,,,,,Pending,,
+,,,,,2,Domain_1_Eligibility_criteria,,,,,,,,Pending,,
+,,,,,2,Domain_2_Identification_and_selection,,,,,,,,Pending,,
+,,,,,2,Domain_3_Data_collection_and_appraisal,,,,,,,,Pending,,
+,,,,,2,Domain_4_Synthesis_and_findings,,,,,,,,Pending,,
+,,,,,3,Overall_risk_of_bias,,,,,,,,Pending,,
