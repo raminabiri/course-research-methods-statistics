@@ -1,0 +1,67 @@
+name: GBD Phase 09 R checks
+
+on:
+  push:
+    branches:
+      - redesign-phase-09-2026
+    paths:
+      - 'systematic-review-meta-analysis/phase9_population_health_metrics/**'
+      - '.github/workflows/gbd-phase09-r-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run-r-examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+          use-public-rspm: true
+
+      - name: Install R dependencies
+        run: |
+          Rscript -e 'install.packages(c("Benchmarking", "frontier", "readr", "dplyr", "joinpoint"), repos = "https://cloud.r-project.org")'
+
+      - name: Run age-standardization example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.08_age_standardization_temporal_trends/code/age_standardization.R
+
+      - name: Run EAPC example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.09_eapc_joinpoint_decomposition/code/eapc_analysis.R
+
+      - name: Run Joinpoint example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.09_eapc_joinpoint_decomposition/code/joinpoint_analysis.R
+
+      - name: Run decomposition example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.09_eapc_joinpoint_decomposition/code/decomposition.R
+
+      - name: Run frontier example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.10_sdi_frontier_health_inequalities/code/frontier_analysis.R
+
+      - name: Run inequality example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.10_sdi_frontier_health_inequalities/code/inequality_analysis.R
+
+      - name: Run subnational example
+        run: Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.11_national_subnational_burden_studies/code/subnational_burden_template.R
+
+      - name: Create a small CSV fixture
+        shell: bash
+        run: |
+          mkdir -p phase09-fixture
+          cat > phase09-fixture/gbd_sample.csv <<'CSV'
+          measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year_id,val,lower,upper
+          1,Deaths,10,Location A,1,Male,5,15-49,100,Cause X,1,Number,2020,100,90,110
+          1,Deaths,10,Location A revised label,1,Male,5,15-49,100,Cause X,1,Number,2020,100,90,110
+          1,Deaths,11,Location B,1,Male,5,15-49,100,Cause X,1,Number,2020,80,70,90
+          CSV
+
+      - name: Run GBD CSV structural audit
+        run: |
+          Rscript systematic-review-meta-analysis/phase9_population_health_metrics/09.14_complete_gbd_based_research_project/code/01_import_audit.R phase09-fixture/gbd_sample.csv phase09-fixture/audit-output
+          Rscript -e 'x <- readr::read_csv("phase09-fixture/audit-output/duplicate_keys.csv", show_col_types = FALSE); stopifnot(nrow(x) == 1L, x$n[[1]] == 2L)'
