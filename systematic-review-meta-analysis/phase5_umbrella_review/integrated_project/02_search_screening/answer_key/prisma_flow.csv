@@ -1,0 +1,11 @@
+Stage,Unit,Count,Calculation_or_definition
+Records identified from databases and other sources,Record,22,"22 rows in records_raw.csv"
+Duplicate records removed,Record,4,"D001,D002,D003,D004"
+Records screened,Record,18,"22 minus 4"
+Records excluded at title/abstract,Record,6,"R003,R004,R005,R007,R009,R014"
+Reports sought for retrieval,Report,12,"12 consensus Retrieve decisions"
+Reports not retrieved,Report,1,"RPT010 / FT-010"
+Reports assessed for eligibility,Report,11,"12 minus 1"
+Reports excluded after full-text assessment,Report,5,"RPT002,RPT006,RPT009,RPT011,RPT012"
+Reports included,Report,6,"RPT001,RPT003,RPT004,RPT005,RPT007,RPT008"
+Unique reviews included,Review,5,"U001,U002,U003,U004,U005"
