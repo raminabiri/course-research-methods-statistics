@@ -1,0 +1,9 @@
+study_id,TP,FN,FP,TN,threshold,setting
+S01,80,10,20,90,T1,hospital
+S02,60,15,12,88,T1,hospital
+S03,45,5,24,96,T1,clinic
+S04,92,8,35,105,T1,hospital
+S05,33,7,8,72,T1,clinic
+S06,68,12,18,82,T1,hospital
+S07,54,6,14,56,T1,clinic
+S08,25,5,0,40,T1,clinic
