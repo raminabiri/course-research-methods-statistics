@@ -1,0 +1,7 @@
+study_id,TP,FN,FP,TN
+Study_A,90,10,20,180
+Study_B,80,20,30,170
+Study_C,45,5,25,125
+Study_D,72,18,40,160
+Study_E,95,5,60,140
+Study_F,30,20,10,190
