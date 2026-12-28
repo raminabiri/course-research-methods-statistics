@@ -8,8 +8,8 @@
 | Systematic review | مرور نظام‌مند | ۱ |
 | Scoping review | مرور حیطه‌ای | ۱ |
 | Rapid review | مرور سریع | ۱ |
-| Umbrella review / Overview of reviews | آمبرلا ریویو / مرورِ مرورها | ۱، ۵ |
-| Living systematic review | مرور نظام‌مند زنده | ۱، ۷ |
+| Umbrella review / Overview of reviews | آمبرلا ریویو / مرورِ مرورها | ۱، ۶ |
+| Living systematic review | مرور نظام‌مند زنده | ۱، ۸ |
 | Evidence gap map | نقشه‌ی شکاف شواهد | ۱ |
 | Research question | پرسش پژوهش | ۱ |
 | Eligibility criteria | معیارهای واجد شرایط بودن (ورود و خروج) | ۱ |
