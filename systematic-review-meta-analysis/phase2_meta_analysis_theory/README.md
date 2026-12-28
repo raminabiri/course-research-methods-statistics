@@ -14,7 +14,7 @@
 | P2-M11 | ناهمگنی: Q، I²، τ²، فاصله پیش‌بینی | [M11_heterogeneity](M11_heterogeneity/) | درسنامه، منابع، کد R و ۳۰ تمرین تکمیل شد |
 | P2-M12 | نمودار جنگلی، زیرگروه، تحلیل حساسیت | [M12_forest_subgroup_sensitivity](M12_forest_subgroup_sensitivity/) | درسنامه، منابع، کد R و ۲۸ تمرین تکمیل شد |
 | P2-M13 | سوگیری انتشار و شواهد گم‌شده، ROB-ME | [M13_publication_bias](M13_publication_bias/) | درسنامه، منابع، کد R و ۳۲ تمرین تکمیل شد |
-| P2-M14 | متارگرسیون و خطای اکولوژیک | [M14_meta_regression](M14_meta_regression/) | در انتظار بازطراحی |
+| P2-M14 | متارگرسیون، تعدیل‌گرها و خطای اکولوژیک | [M14_meta_regression](M14_meta_regression/) | درسنامه، منابع، کد R و ۳۵ تمرین تکمیل شد |
 | P2-M15 | رویدادهای نادر و خانه‌های صفر | [M15_rare_events](M15_rare_events/) | در انتظار بازطراحی |
 | P2-M16 | متاآنالیز شیوع و نسبت‌ها | [M16_prevalence_proportions](M16_prevalence_proportions/) | در انتظار بازطراحی |
 | P2-M17 | GRADE و جدول خلاصه‌ی یافته‌ها | [M17_grade_certainty](M17_grade_certainty/) | در انتظار بازطراحی |
