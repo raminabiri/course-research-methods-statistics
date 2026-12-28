@@ -242,3 +242,23 @@
 | Autocorrelation | خودهمبستگی | ۹ |
 | Overfitting | بیش‌برازش | ۹ |
 | Shapley value / symmetric averaging | مقدار شاپلی / میانگین‌گیری متقارن | ۹ |
+
+
+| National burden of disease study | مطالعه ملی بار بیماری | ۹ |
+| Subnational burden of disease study | مطالعه زیرملی بار بیماری | ۹ |
+| Civil Registration and Vital Statistics (CRVS) | ثبت حیاتی و آمارهای حیاتی | ۹ |
+| Completeness | کامل‌بودن ثبت | ۹ |
+| Validity | اعتبار داده | ۹ |
+| Timeliness | به‌موقع‌بودن داده | ۹ |
+| Representativeness | نمایندگی جمعیت | ۹ |
+| Record linkage | پیوند رکوردها | ۹ |
+| Capture–recapture | روش بازگیری–بازگیری | ۹ |
+| Small-area estimation | برآورد مناطق کوچک | ۹ |
+| Partial pooling | تجمیع جزئی اطلاعات | ۹ |
+| Direct estimate | برآورد مستقیم | ۹ |
+| Modelled estimate | برآورد مدل‌شده | ۹ |
+| Verbal autopsy | کالبدگشایی کلامی | ۹ |
+| Garbage code | کد نامعتبر/کم‌اطلاع علت مرگ | ۹ |
+| Case definition | تعریف مورد | ۹ |
+| Data triangulation | مثلث‌سازی داده‌ها | ۹ |
+| GATHER | راهنمای گزارش‌دهی شفاف برآوردهای سلامت | ۹ |
