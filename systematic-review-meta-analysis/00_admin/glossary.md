@@ -128,3 +128,17 @@
 | CoDCorrect | فرایند سازگارسازی علل مرگ | ۹ |
 | Overfitting | بیش‌برازش | ۹ |
 | Crosswalk | همسان‌سازی بین روش‌ها یا تعاریف | ۹ |
+
+| Comparative Risk Assessment (CRA) | ارزیابی خطر مقایسه‌ای | ۹ |
+| Population Attributable Fraction (PAF) | کسر منتسب جمعیتی | ۹ |
+| Relative Risk (RR) | خطر نسبی | ۹ |
+| Counterfactual | وضعیت خلاف‌واقعی | ۹ |
+| Theoretical Minimum Risk Exposure Level (TMREL) | سطح مواجهه حداقل نظری با خطر | ۹ |
+| Exposure Distribution | توزیع مواجهه | ۹ |
+| Attributable Burden | بار منتسب | ۹ |
+| Joint PAF | کسر منتسب جمعیتی مشترک | ۹ |
+| Mediation | میانجی‌گری | ۹ |
+| Effect Modification | تعدیل اثر | ۹ |
+| Exchangeability | تبادل‌پذیری | ۹ |
+| Positivity | مثبت‌بودن | ۹ |
+| Burden-of-proof meta-regression | متارگرسیون بار اثبات | ۹ |
