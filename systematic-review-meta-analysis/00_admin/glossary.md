@@ -71,17 +71,17 @@
 | Ecological fallacy | خطای اکولوژیک | ۲ |
 | Publication bias | سوگیری انتشار | ۲ |
 | Small-study effects | اثر مطالعات کوچک | ۲ |
-| Overlap (primary studies) | هم‌پوشانی مطالعات اولیه | ۸ |
-| Corrected covered area (CCA) | مساحت پوشش‌یافته‌ی تصحیح‌شده | ۸ |
-| Excess significance | معناداری اضافی | ۸ |
-| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۸ |
-| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۸ |
-| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۸ |
-| Disability weight | وزن ناتوانی | ۸ |
-| Age-standardised rate | میزان استانداردشده‌ی سنی | ۸ |
-| Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۸ |
-| Population attributable fraction (PAF) | کسر منتسب جمعیتی | ۸ |
-| Socio-demographic index (SDI) | شاخص اجتماعی–جمعیتی | ۸ |
+| Overlap (primary studies) | هم‌پوشانی مطالعات اولیه | ۶ |
+| Corrected covered area (CCA) | مساحت پوشش‌یافته‌ی تصحیح‌شده | ۶ |
+| Excess significance | معناداری اضافی | ۶ |
+| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۷ |
+| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۷ |
+| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۷ |
+| Disability weight | وزن ناتوانی | ۷ |
+| Age-standardised rate | میزان استانداردشده‌ی سنی | ۷ |
+| Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۷ |
+| Population attributable fraction (PAF) | کسر منتسب جمعیتی | ۷ |
+| Socio-demographic index (SDI) | شاخص اجتماعی–جمعیتی | ۷ |
 | Network meta-analysis | متاآنالیز شبکه‌ای | ۸ |
 | Transitivity / Consistency | انتقال‌پذیری / سازگاری | ۸ |
 | Diagnostic test accuracy | دقت تشخیصی | ۸ |
