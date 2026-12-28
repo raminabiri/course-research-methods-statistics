@@ -1,10 +1,10 @@
 # منابع ماژول ۵.۷ — ناهمگنی، τ² و فاصله‌های پیش‌بینی
 
 ## منابع اصلی
-1. **Cochrane Handbook for Systematic Reviews of Interventions, Chapter 10: Analysing data and undertaking meta-analyses.** به‌ویژه بخش‌های 10.10.2 درباره ناهمگنی، 10.10.4.2 درباره تفسیر random-effects و 10.10.4.3 درباره prediction intervals.  
+1. **Deeks JJ, Higgins JP, Altman DG, McKenzie JE, Veroniki AA, Simmonds M; eds. Cochrane Handbook for Systematic Reviews of Interventions, Version 6.5.1. Chapter 10: Analysing data and undertaking meta-analyses. Cochrane; 2026 (last updated November 2026).** به‌ویژه بخش‌های 10.10.2 درباره ناهمگنی، 10.10.4.2 درباره تفسیر random-effects و 10.10.4.3 درباره prediction intervals.  
    https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10
 
-2. **Cochrane Statistical Methods Programmed in MetaView — Statistical algorithms for Chapter 10.** فرمول‌ها و جزئیات محاسبات ناهمگنی و فاصله پیش‌بینی؛ نسخه جاری را برای تفاوت روش‌های CI و PI بررسی کنید.  
+2. **McKenzie JE, Veroniki AA, van Valkenhoef G, Higgins JPT, Deeks JJ. Technical Supplement to Chapter 10: Statistical algorithms in Review Manager. Cochrane Handbook Version 6.5.1; 2026 (last updated October 2026).** فرمول‌ها و جزئیات محاسبات ناهمگنی و فاصله پیش‌بینی؛ در نسخه جاری، PI به روش CI انتخاب‌شده وابسته است (Wald-type: z و SE معمولی؛ HKSJ: t و SE تعدیل‌شده).  
    https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/technical-supplement-chapter-10-statistical-algorithms
 
 3. **Borenstein M, Hedges LV, Higgins JPT, Rothstein HR. Introduction to Meta-Analysis. 2nd ed. Wiley; 2021.** مبانی ناهمگنی، τ²، I² و تفسیر مدل‌های random-effects.  
@@ -29,7 +29,7 @@
 8. Veroniki AA, Jackson D, Viechtbauer W, et al. Methods to estimate the between-study variance and its uncertainty in meta-analysis. *Research Synthesis Methods*. 2016;7(1):55–79. doi:10.1002/jrsm.1164.  
    مرور روش‌های برآورد τ² و عدم‌قطعیت آن.
 
-9. Higgins JPT, López-López JA. Reflections on the I-squared index for measuring inconsistency in meta-analysis. *Research Synthesis Methods*. 2025.  
+9. Higgins JPT, López-López JA. Reflections on the I-squared index for measuring inconsistency in meta-analysis. *Research Synthesis Methods*. Published online 29 December 2025.  
    https://www.cambridge.org/core/journals/research-synthesis-methods/article/reflections-on-the-isquared-index-for-measuring-inconsistency-in-metaanalysis/279F23176CF205BC820DCC6443A0E38F  
    بحث جدید درباره تفسیر نسبی I² و خطای رایج تعبیر آن به‌عنوان اندازه مطلق ناهمگنی.
 
