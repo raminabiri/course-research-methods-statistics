@@ -36,9 +36,14 @@ cat("CI (rank 0 deprived to rank 1 advantaged):", CI, "\n")
 print(dat[, c("group", "rate", "p", "rank")])
 
 # Concentration curve: cumulative population vs cumulative deaths.
-dat$cum_pop <- c(0, cumsum(dat$p))
-dat$cum_deaths <- c(0, cumsum(dat$deaths / sum(dat$deaths)))
-plot(dat$cum_pop, dat$cum_deaths, type = "b", xlim = c(0, 1), ylim = c(0, 1),
+# The curve has n + 1 boundary points, unlike the n-row grouped data.
+curve_data <- data.frame(
+  cum_pop = c(0, cumsum(dat$p)),
+  cum_deaths = c(0, cumsum(dat$deaths / sum(dat$deaths)))
+)
+stopifnot(nrow(curve_data) == nrow(dat) + 1L)
+plot(curve_data$cum_pop, curve_data$cum_deaths, type = "b",
+     xlim = c(0, 1), ylim = c(0, 1),
      xlab = "Cumulative population (deprived to advantaged)",
      ylab = "Cumulative deaths", main = "Synthetic concentration curve")
 abline(0, 1, lty = 2)
