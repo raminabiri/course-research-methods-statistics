@@ -5,6 +5,7 @@ R003,Exclude,Exclude,Exclude,"Population outside scope","Pediatric-only populati
 R004,Exclude,Exclude,Exclude,"Wrong publication type","Primary randomized trial, not a review."
 R005,Exclude,Exclude,Exclude,"Wrong review design","Narrative review."
 R006,Include,Unclear,Retrieve,,"Mixed age groups; adult subgroup may be separable."
+R007,Exclude,Exclude,Exclude,"Protocol only","Protocol; no completed review results."
 R008,Include,Include,Retrieve,,"Completed review of eligible prebiotic/synbiotic interventions."
 R009,Exclude,Exclude,Exclude,"Wrong condition","Inflammatory bowel disease, not IBS."
 R010,Include,Include,Retrieve,,"Completed review of adult IBS probiotic interventions."
