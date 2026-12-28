@@ -18,7 +18,7 @@
 | P1-M04 | Eligibility Criteria and Study Selection Framework | [M04_eligibility_study_selection](M04_eligibility_study_selection/) | نوشته و ثبت شده |
 | P1-M05 | Review Protocol Development | [M05_review_protocol](M05_review_protocol/) | نوشته و ثبت شده |
 | P1-M06 | PROSPERO, OSF and Other Registration Platforms | [M06_registration](M06_registration/) | نوشته و ثبت شده |
-| P1-M07 | PRISMA-P and Protocol Reporting | در مرحله‌ی طراحی | برنامه‌ریزی‌شده |
+| P1-M07 | PRISMA-P and Protocol Reporting | [M07_prisma_p_reporting](M07_prisma_p_reporting/) | نوشته و ثبت شده |
 | P1-M08 | Team Organization, Reviewer Roles and Conflict Resolution | در مرحله‌ی طراحی | برنامه‌ریزی‌شده |
 | P1-M09 | Systematic Literature Search | پوشه‌ی قدیمی [M04_systematic_search](M04_systematic_search/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 | P1-M10 | Reference Management and Study Screening | پوشه‌ی قدیمی [M05_screening](M05_screening/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
@@ -26,7 +26,7 @@
 | P1-M12 | Risk of Bias Assessment | پوشه‌ی قدیمی [M07_risk_of_bias](M07_risk_of_bias/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 | P1-M13 | Reporting, Critical Appraisal and Research Ethics | پوشه‌ی قدیمی [M08_reporting_appraisal](M08_reporting_appraisal/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 
-**نکته‌ی ساختاری:** پوشه‌های قدیمی M03 تا M08 هنوز نام‌گذاری هشت‌ماژولی قبلی را دارند. محتوای پروتکل و ثبت جدید در مسیرهای مستقل M05 تا M08 توسعه می‌یابد؛ محتوای قدیمی حفظ می‌شود و هیچ فایل آموزشی موجودی صرفاً به دلیل تغییر معماری حذف نخواهد شد. پنج حوزه‌ی اجرای مرور نیز به M09 تا M13 نگاشت شده‌اند.
+**نکته‌ی ساختاری:** پوشه‌های قدیمی M03 تا M08 هنوز نام‌گذاری هشت‌ماژولی قبلی را دارند. محتوای پروتکل، ثبت و گزارش‌دهی PRISMA-P در مسیرهای مستقل M05 تا M07 توسعه یافته‌اند؛ M08 برای سازمان تیم در انتظار تولید است؛ محتوای قدیمی حفظ می‌شود و هیچ فایل آموزشی موجودی صرفاً به دلیل تغییر معماری حذف نخواهد شد. پنج حوزه‌ی اجرای مرور نیز به M09 تا M13 نگاشت شده‌اند.
 
 ## مسیر یادگیری
 
