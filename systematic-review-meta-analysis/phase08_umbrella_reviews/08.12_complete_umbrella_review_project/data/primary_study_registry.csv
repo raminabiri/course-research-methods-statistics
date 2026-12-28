@@ -1,0 +1,9 @@
+Study_ID,Study_Design,Population,Intervention,Comparator,Study_Status,Data_Status,Source_Note
+S01,Parallel-group RCT,Adults with IBS,Probiotic formulation A,Placebo,Synthetic training record,SYNTHETIC,No real trial identifier
+S02,Parallel-group RCT,Adults with IBS,Probiotic formulation B,Placebo,Synthetic training record,SYNTHETIC,No real trial identifier
+S03,Parallel-group RCT,Adults with IBS,Probiotic formulation A,Usual care,Synthetic training record,SYNTHETIC,No real trial identifier
+S04,Parallel-group RCT,Adults with IBS,Probiotic formulation C,Placebo,Synthetic training record,SYNTHETIC,No real trial identifier
+S05,Parallel-group RCT,Adults with IBS,Probiotic formulation B,Placebo,Synthetic training record,SYNTHETIC,No real trial identifier
+S06,Parallel-group RCT,Adults with IBS,Probiotic formulation D,Placebo,Synthetic training record,SYNTHETIC,No real trial identifier
+S07,Parallel-group RCT,Adults with IBS,Probiotic formulation C,Usual care,Synthetic training record,SYNTHETIC,No real trial identifier
+S08,Parallel-group RCT,Adults with IBS,Probiotic formulation E,Placebo,Synthetic training record,SYNTHETIC,No real trial identifier
