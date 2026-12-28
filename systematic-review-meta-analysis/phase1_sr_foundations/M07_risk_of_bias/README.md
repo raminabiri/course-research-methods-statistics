@@ -1,5 +1,6 @@
-# P1-M07 — خطر سوگیری: RoB 2، ROBINS-I v2، ROBINS-E، NOS، QUADAS-2
+# P1-M12 — ارزیابی خطر سوگیری در مطالعات اولیه
 
-**وضعیت:** نوشته نشده
+این پوشه از ساختار قدیمی هشت‌ماژولی باقی مانده و در معماری مصوب ۱۳ ماژولی، محتوای آن به **P1-M12: Risk of Bias Assessment** تعلق دارد.
 
-فایل‌های این ماژول طبق الگوی [module_template](../../00_admin/module_template/) ساخته می‌شوند: `lesson.md`، `references.md`، `videos.md`، `exercises.md`، `solutions.md` و در صورت نیاز `code/`.
+**وضعیت محتوا:** هنوز درسنامه‌ی کامل نوشته نشده است.  
+ابزارهای متناسب با طراحی مطالعه (از جمله RoB 2، ROBINS-I، ROBINS-E و QUADAS-2) در این ماژول آموزش داده خواهند شد. فایل‌های آموزشی طبق الگوی [module_template](../../00_admin/module_template/) ساخته می‌شوند.
