@@ -23,7 +23,7 @@
 | P3-M21 | خطر سوگیری در مطالعات مواجهه: ROBINS-E | [M21_robins_e](M21_robins_e/) |
 | P3-M22 | ابزارهای مطالعات مشاهده‌ای: NOS و JBI | [M22_nos_jbi](M22_nos_jbi/) |
 | P3-M23 | دقت تشخیصی: QUADAS-2 | [M23_quadas2](M23_quadas2/) |
-| P3-M24 | ابزارهای اختصاصی: QUIPS و PROBAST | [M24_quips_pro bast](M24_quips_pro bast/) |
+| P3-M24 | ابزارهای اختصاصی: QUIPS و PROBAST | [M24_quips_pro_bast](M24_quips_pro_bast/) |
 | P3-M25 | نمایش خطر سوگیری با robvis | [M25_robvis](M25_robvis/) |
 | P3-M26 | چارچوب GRADE | [M26_grade_framework](M26_grade_framework/) |
 | P3-M27 | کار عملی GRADEpro و جدول SoF | [M27_gradepro](M27_gradepro/) |
