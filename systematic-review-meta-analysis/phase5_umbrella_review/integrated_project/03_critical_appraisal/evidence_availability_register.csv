@@ -1,0 +1,46 @@
+Review_ID,Report_IDs_to_check,Document_Type,Required_For,Availability_Status,Source_or_Location,Date_Checked,Notes
+U001,RPT001;RPT008,Full text of all linked reports,AMSTAR2; ROBIS,Not provided,,,Required before any item/domain judgment.
+U001,RPT001;RPT008,Protocol or registry record and history,"AMSTAR2 items 2,3; ROBIS Stage 2 Domain 1",Not provided,,,"Record registration date, amendments, and protocol version."
+U001,RPT001;RPT008,Complete database search strategies and dates,AMSTAR2 item 4; ROBIS Stage 2 Domain 2,Not provided,,,"Include all databases, grey literature, restrictions, and search updates."
+U001,RPT001;RPT008,Full-text exclusion list with reasons,AMSTAR2 item 7; ROBIS Stage 2 Domain 2,Not provided,,,"If absent, distinguish not reported from not obtained."
+U001,RPT001;RPT008,Included primary-study characteristics and study list,"AMSTAR2 items 8,9; ROBIS Stage 2 Domains 3 and 4",Not provided,,,"Needed to inspect study designs, populations, and appraisal coverage."
+U001,RPT001;RPT008,Primary-study risk-of-bias assessments,"AMSTAR2 items 9,12,13; ROBIS Stage 2 Domains 3 and 4",Not provided,,,Check tool appropriateness for each design.
+U001,RPT001;RPT008,Data extraction and verification methods,AMSTAR2 item 6; ROBIS Stage 2 Domain 3,Not provided,,,Identify number of extractors and verification procedures.
+U001,RPT001;RPT008,"Synthesis methods, data, and analyses",AMSTAR2 items 11–14; ROBIS Stage 2 Domain 4,Not provided,,,"Assess model, heterogeneity, missing data, and interpretation."
+U001,RPT001;RPT008,Funding and conflict-of-interest statements,AMSTAR2 items 10 and 16,Not provided,,,Distinguish funding of primary studies from review-author conflicts.
+U002,RPT003,Full text of all linked reports,AMSTAR2; ROBIS,Not provided,,,Required before any item/domain judgment.
+U002,RPT003,Protocol or registry record and history,"AMSTAR2 items 2,3; ROBIS Stage 2 Domain 1",Not provided,,,"Record registration date, amendments, and protocol version."
+U002,RPT003,Complete database search strategies and dates,AMSTAR2 item 4; ROBIS Stage 2 Domain 2,Not provided,,,"Include all databases, grey literature, restrictions, and search updates."
+U002,RPT003,Full-text exclusion list with reasons,AMSTAR2 item 7; ROBIS Stage 2 Domain 2,Not provided,,,"If absent, distinguish not reported from not obtained."
+U002,RPT003,Included primary-study characteristics and study list,"AMSTAR2 items 8,9; ROBIS Stage 2 Domains 3 and 4",Not provided,,,"Needed to inspect study designs, populations, and appraisal coverage."
+U002,RPT003,Primary-study risk-of-bias assessments,"AMSTAR2 items 9,12,13; ROBIS Stage 2 Domains 3 and 4",Not provided,,,Check tool appropriateness for each design.
+U002,RPT003,Data extraction and verification methods,AMSTAR2 item 6; ROBIS Stage 2 Domain 3,Not provided,,,Identify number of extractors and verification procedures.
+U002,RPT003,"Synthesis methods, data, and analyses",AMSTAR2 items 11–14; ROBIS Stage 2 Domain 4,Not provided,,,"Assess model, heterogeneity, missing data, and interpretation."
+U002,RPT003,Funding and conflict-of-interest statements,AMSTAR2 items 10 and 16,Not provided,,,Distinguish funding of primary studies from review-author conflicts.
+U003,RPT004,Full text of all linked reports,AMSTAR2; ROBIS,Not provided,,,Required before any item/domain judgment.
+U003,RPT004,Protocol or registry record and history,"AMSTAR2 items 2,3; ROBIS Stage 2 Domain 1",Not provided,,,"Record registration date, amendments, and protocol version."
+U003,RPT004,Complete database search strategies and dates,AMSTAR2 item 4; ROBIS Stage 2 Domain 2,Not provided,,,"Include all databases, grey literature, restrictions, and search updates."
+U003,RPT004,Full-text exclusion list with reasons,AMSTAR2 item 7; ROBIS Stage 2 Domain 2,Not provided,,,"If absent, distinguish not reported from not obtained."
+U003,RPT004,Included primary-study characteristics and study list,"AMSTAR2 items 8,9; ROBIS Stage 2 Domains 3 and 4",Not provided,,,"Needed to inspect study designs, populations, and appraisal coverage."
+U003,RPT004,Primary-study risk-of-bias assessments,"AMSTAR2 items 9,12,13; ROBIS Stage 2 Domains 3 and 4",Not provided,,,Check tool appropriateness for each design.
+U003,RPT004,Data extraction and verification methods,AMSTAR2 item 6; ROBIS Stage 2 Domain 3,Not provided,,,Identify number of extractors and verification procedures.
+U003,RPT004,"Synthesis methods, data, and analyses",AMSTAR2 items 11–14; ROBIS Stage 2 Domain 4,Not provided,,,"Assess model, heterogeneity, missing data, and interpretation."
+U003,RPT004,Funding and conflict-of-interest statements,AMSTAR2 items 10 and 16,Not provided,,,Distinguish funding of primary studies from review-author conflicts.
+U004,RPT005,Full text of all linked reports,AMSTAR2; ROBIS,Not provided,,,Required before any item/domain judgment.
+U004,RPT005,Protocol or registry record and history,"AMSTAR2 items 2,3; ROBIS Stage 2 Domain 1",Not provided,,,"Record registration date, amendments, and protocol version."
+U004,RPT005,Complete database search strategies and dates,AMSTAR2 item 4; ROBIS Stage 2 Domain 2,Not provided,,,"Include all databases, grey literature, restrictions, and search updates."
+U004,RPT005,Full-text exclusion list with reasons,AMSTAR2 item 7; ROBIS Stage 2 Domain 2,Not provided,,,"If absent, distinguish not reported from not obtained."
+U004,RPT005,Included primary-study characteristics and study list,"AMSTAR2 items 8,9; ROBIS Stage 2 Domains 3 and 4",Not provided,,,"Needed to inspect study designs, populations, and appraisal coverage."
+U004,RPT005,Primary-study risk-of-bias assessments,"AMSTAR2 items 9,12,13; ROBIS Stage 2 Domains 3 and 4",Not provided,,,Check tool appropriateness for each design.
+U004,RPT005,Data extraction and verification methods,AMSTAR2 item 6; ROBIS Stage 2 Domain 3,Not provided,,,Identify number of extractors and verification procedures.
+U004,RPT005,"Synthesis methods, data, and analyses",AMSTAR2 items 11–14; ROBIS Stage 2 Domain 4,Not provided,,,"Assess model, heterogeneity, missing data, and interpretation."
+U004,RPT005,Funding and conflict-of-interest statements,AMSTAR2 items 10 and 16,Not provided,,,Distinguish funding of primary studies from review-author conflicts.
+U005,RPT007,Full text of all linked reports,AMSTAR2; ROBIS,Not provided,,,Required before any item/domain judgment.
+U005,RPT007,Protocol or registry record and history,"AMSTAR2 items 2,3; ROBIS Stage 2 Domain 1",Not provided,,,"Record registration date, amendments, and protocol version."
+U005,RPT007,Complete database search strategies and dates,AMSTAR2 item 4; ROBIS Stage 2 Domain 2,Not provided,,,"Include all databases, grey literature, restrictions, and search updates."
+U005,RPT007,Full-text exclusion list with reasons,AMSTAR2 item 7; ROBIS Stage 2 Domain 2,Not provided,,,"If absent, distinguish not reported from not obtained."
+U005,RPT007,Included primary-study characteristics and study list,"AMSTAR2 items 8,9; ROBIS Stage 2 Domains 3 and 4",Not provided,,,"Needed to inspect study designs, populations, and appraisal coverage."
+U005,RPT007,Primary-study risk-of-bias assessments,"AMSTAR2 items 9,12,13; ROBIS Stage 2 Domains 3 and 4",Not provided,,,Check tool appropriateness for each design.
+U005,RPT007,Data extraction and verification methods,AMSTAR2 item 6; ROBIS Stage 2 Domain 3,Not provided,,,Identify number of extractors and verification procedures.
+U005,RPT007,"Synthesis methods, data, and analyses",AMSTAR2 items 11–14; ROBIS Stage 2 Domain 4,Not provided,,,"Assess model, heterogeneity, missing data, and interpretation."
+U005,RPT007,Funding and conflict-of-interest statements,AMSTAR2 items 10 and 16,Not provided,,,Distinguish funding of primary studies from review-author conflicts.
