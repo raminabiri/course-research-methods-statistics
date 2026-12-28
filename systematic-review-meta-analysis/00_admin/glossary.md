@@ -142,3 +142,36 @@
 | Exchangeability | تبادل‌پذیری | ۹ |
 | Positivity | مثبت‌بودن | ۹ |
 | Burden-of-proof meta-regression | متارگرسیون بار اثبات | ۹ |
+
+
+## اصطلاحات پایه فاز صفر
+
+| English | فارسی | فاز |
+|---|---|---|
+| Evidence-based medicine (EBM) | پزشکی مبتنی بر شواهد | ۰ |
+| Evidence synthesis | سنتز شواهد | ۰ |
+| Primary research | پژوهش اولیه | ۰ |
+| Secondary research | پژوهش ثانویه | ۰ |
+| Cross-sectional study | مطالعه مقطعی | ۰ |
+| Case-control study | مطالعه مورد-شاهدی | ۰ |
+| Cohort study | مطالعه کوهورت | ۰ |
+| Randomized controlled trial (RCT) | کارآزمایی تصادفی‌سازی‌شده کنترل‌شده | ۰ |
+| Diagnostic accuracy study | مطالعه دقت تشخیصی | ۰ |
+| Sampling frame | چارچوب نمونه‌گیری | ۰ |
+| Sampling distribution | توزیع نمونه‌گیری | ۰ |
+| Central limit theorem (CLT) | قضیه حد مرکزی | ۰ |
+| Standard error (SE) | خطای استاندارد | ۰ |
+| Confidence interval (CI) | فاصله اطمینان | ۰ |
+| P-value | مقدار P | ۰ |
+| Statistical power | توان آماری | ۰ |
+| Incidence rate | نرخ بروز | ۰ |
+| Risk difference (RD) | تفاوت خطر | ۰ |
+| Relative risk (RR) | خطر نسبی | ۰ |
+| Odds ratio (OR) | نسبت شانس | ۰ |
+| Effect modification | تعدیل اثر | ۰ |
+| Causal inference | استنباط علّی | ۰ |
+| Directed acyclic graph (DAG) | نمودار جهت‌دار غیرمدور | ۰ |
+| Mean difference (MD) | تفاوت میانگین | ۰ |
+| Standardized mean difference (SMD) | تفاوت میانگین استانداردشده | ۰ |
+| Reproducible research | پژوهش بازتولیدپذیر | ۰ |
+| Data dictionary | فرهنگ داده | ۰ |
