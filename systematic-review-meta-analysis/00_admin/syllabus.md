@@ -2,7 +2,7 @@
 
 **نام دوره:** مرور نظام‌مند، متاآنالیز، آمبرلا ریویو و بار بیماری‌ها
 **مخاطب:** دانشجویان تحصیلات تکمیلی و پژوهشگران علوم پزشکی و سلامت
-**پیش‌نیاز:** آمار حیاتی و اپیدمیولوژی مقدماتی (با آزمون ورودی فاز ۰ سنجیده می‌شود)
+**پیش‌نیاز:** آمار حیاتی و اپیدمیولوژی مقدماتی (با آزمون ورودی فاز ۰ سنجیده می‌شود). مسیر CMA به R وابسته نیست؛ مسیر R پیش‌نیازهای فنی مستقل خود را دارد.
 **ساختار:** هسته‌ی اجباری (فاز ۱، فاز ۲ و یکی از فازهای ۳ یا ۴) و سه مسیر تخصصی (فازهای ۵، ۶ و ۷)
 
 ```
@@ -19,7 +19,7 @@
 | کد | موضوع |
 |---|---|
 | P0-M01 | یادآوری اپیدمیولوژی و آمار: طرح‌های مطالعه، شاخص‌های ارتباط (OR، RR، HR، RD)، فاصله‌ی اطمینان، خطای استاندارد. همراه با آزمون ورودی |
-| P0-M02 | نصب و راه‌اندازی: Zotero، Rayyan، R و RStudio، CMA. ساخت پوشه‌ی پروژه‌ی شخصی |
+| P0-M02 | نصب و راه‌اندازی: Zotero، Rayyan، CMA (برای مسیر CMA) یا R و RStudio (برای مسیر R). ساخت پوشه‌ی پروژه‌ی شخصی |
 
 ## فاز ۱ — مبانی مرور نظام‌مند (۸ جلسه) ✅
 
@@ -48,16 +48,36 @@
 | P2-M16 | متاآنالیز شیوع و نسبت‌ها: تبدیل logit، تبدیل double arcsine و پیامدهای آن، GLMM، تفسیر I² | C05 / R06 |
 | P2-M17 | قطعیت شواهد با GRADE؛ جدول خلاصه‌ی یافته‌ها (SoF)؛ اهمیت بالینی در برابر معناداری آماری | C06 / R08 |
 
-## فاز ۳ — مسیر CMA (۶ جلسه)
+## فاز ۳ — مسیر مستقل نرم‌افزار CMA (۱۶ ماژول)
 
-| کد | موضوع |
-|---|---|
-| CMA-C01 | محیط CMA نسخه‌ی ۴، ساخت پروژه، قالب‌های ورود داده (بیش از ۱۰۰ قالب) |
-| CMA-C02 | متاآنالیز داده‌ی دوحالتی و پیوسته؛ مدل‌های ثابت و تصادفی |
-| CMA-C03 | نمودار جنگلی، ناهمگنی، زیرگروه، حذف تک‌به‌تک |
-| CMA-C04 | سوگیری انتشار (نمودار قیفی، Egger، Trim-and-Fill)، متارگرسیون |
-| CMA-C05 | داده‌ی شیوع و رویداد نادر؛ ترکیب قالب‌های مختلف داده؛ چند پیامد |
-| CMA-C06 | پروژه‌ی کامل: از فایل استخراج تا جدول و نمودار آماده‌ی مقاله |
+این مسیر برای یادگیری عملی CMA طراحی شده و **به یادگیری R یا اجرای کد نیاز ندارد**. مبانی آماری لازم در فاز ۲ آموزش داده می‌شود؛ مسیر CMA دانشجو را از نصب و مدیریت پروژه تا تحلیل، کنترل کیفیت، تفسیر و گزارش‌دهی هدایت می‌کند. شناسه‌های آموزشی این مسیر 5.1 تا 5.16 هستند؛ این شناسه‌ها برای حفظ درخواست آموزشی تثبیت شده‌اند و با نام فنی پوشه `phase3_cma_track` تعارضی ندارند. شماره فازهای کل مخزن در این بازطراحی تغییر نمی‌کند.
+
+| شناسه | عنوان ماژول | پوشه‌ی والد |
+|---|---|---|
+| 5.1 | Introduction to CMA, Installation, Interface and Project Management | [C01_environment_data_entry](../phase3_cma_track/C01_environment_data_entry/) |
+| 5.2 | Data Entry, Data Formats and Importing Study Results | [C01_environment_data_entry](../phase3_cma_track/C01_environment_data_entry/) |
+| 5.3 | Binary Outcome Meta-analysis in CMA | [C02_basic_meta_analysis](../phase3_cma_track/C02_basic_meta_analysis/) |
+| 5.4 | Continuous Outcome Meta-analysis in CMA | [C02_basic_meta_analysis](../phase3_cma_track/C02_basic_meta_analysis/) |
+| 5.5 | Effect Size Selection, Conversion and Verification | [C02_basic_meta_analysis](../phase3_cma_track/C02_basic_meta_analysis/) |
+| 5.6 | Fixed-effect and Random-effects Analysis | [C02_basic_meta_analysis](../phase3_cma_track/C02_basic_meta_analysis/) |
+| 5.7 | Heterogeneity, Tau² and Prediction Intervals | [C03_forest_heterogeneity_subgroups](../phase3_cma_track/C03_forest_heterogeneity_subgroups/) |
+| 5.8 | Forest Plots and Statistical Output Interpretation | [C03_forest_heterogeneity_subgroups](../phase3_cma_track/C03_forest_heterogeneity_subgroups/) |
+| 5.9 | Subgroup and Sensitivity Analyses | [C03_forest_heterogeneity_subgroups](../phase3_cma_track/C03_forest_heterogeneity_subgroups/) |
+| 5.10 | Publication Bias and Small-study Effects | [C04_publication_bias_metaregression](../phase3_cma_track/C04_publication_bias_metaregression/) |
+| 5.11 | Meta-regression in CMA | [C04_publication_bias_metaregression](../phase3_cma_track/C04_publication_bias_metaregression/) |
+| 5.12 | Rare Events and Zero-cell Data | [C05_prevalence_rare_multiple_outcomes](../phase3_cma_track/C05_prevalence_rare_multiple_outcomes/) |
+| 5.13 | Prevalence and Proportion Meta-analysis | [C05_prevalence_rare_multiple_outcomes](../phase3_cma_track/C05_prevalence_rare_multiple_outcomes/) |
+| 5.14 | Multiple Outcomes, Multiple Groups and Advanced Data Structures | [C05_prevalence_rare_multiple_outcomes](../phase3_cma_track/C05_prevalence_rare_multiple_outcomes/) |
+| 5.15 | Exporting Tables, Figures and Publication-ready Results | [C06_full_project](../phase3_cma_track/C06_full_project/) |
+| 5.16 | Complete CMA Research Project | [C06_full_project](../phase3_cma_track/C06_full_project/) |
+
+**پیش‌نیاز اختصاصی مسیر:** فاز ۱ و مبانی آماری فاز ۲؛ آشنایی مقدماتی با کار با فایل‌ها و صفحه‌گسترده‌ها. R پیش‌نیاز یا جزء اجباری این مسیر نیست. وضعیت سازگاری سیستم‌عامل، نصب و اجرای CMA در ماژول 5.1 بررسی می‌شود؛ مستندات رسمی فعلی CMA نسخه 4.0.0 را معرفی می‌کنند و پشتیبانی native از Linux در صفحه نیازمندی‌ها اعلام نشده است.
+
+**حدود روش‌شناختی:** وجود یک گزینه در رابط CMA به‌تنهایی تضمین نمی‌کند که نرم‌افزار همه صورت‌های مسئله را به‌درستی مدل می‌کند. در هر ماژول، مواردی مانند رویدادهای نادر، داده‌های صفر، چند پیامد وابسته، ساختارهای چندسطحی و مفروضات مدل صریحاً ارزیابی می‌شوند. هرجا CMA برای یک مسئله کفایت نداشته باشد، محدودیت و مسیر جایگزین توضیح داده می‌شود؛ مسیر جایگزین به معنی اجباری‌بودن R نیست.
+
+**الگوی ثابت محتوای هر ماژول:** `lesson.md`، `references.md`، `videos.md`، `exercises.md` و `solutions.md`. داده‌های تمرینی، فایل‌های نمونه و تصاویر رابط کاربری در صورت نیاز در زیرپوشه‌های همان ماژول قرار می‌گیرند. هیچ فایل کد R به‌عنوان جزء الزامی تولید نمی‌شود.
+
+**داده‌ها:** داده واقعی و داده آموزشی ساختگی باید با برچسب روشن تفکیک شوند. داده ساختگی صرفاً برای آموزش است و نباید به‌عنوان داده پژوهشی واقعی یا مبنای مقاله معرفی شود.
 
 ## فاز ۴ — مسیر R (۸ جلسه)
 
