@@ -1,6 +1,6 @@
 # References — 05.10
 
-1. Sterne JAC, Egger M, Moher D, editors. Addressing reporting biases. In: Higgins JPT, Green S, editors. Cochrane Handbook for Systematic Reviews of Interventions. Chapter 10 (sections on reporting biases; consult current online edition). https://training.cochrane.org/handbook/current/chapter-13
+1. Page MJ, Higgins JPT, Sterne JAC. Assessing risk of bias due to missing results in a synthesis. In: Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch VA, editors. Cochrane Handbook for Systematic Reviews of Interventions. Chapter 13. https://training.cochrane.org/handbook/current/chapter-13
 2. Sterne JAC, Sutton AJ, Ioannidis JPA, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. BMJ. 2011;343:d4002. https://www.bmj.com/content/343/bmj.d4002
 3. Egger M, Davey Smith G, Schneider M, Minder C. Bias in meta-analysis detected by a simple, graphical test. BMJ. 1997;315:629–634. https://www.bmj.com/content/315/7109/629
 4. Begg CB, Mazumdar M. Operating characteristics of a rank correlation test for publication bias. Biometrics. 1994;50(4):1088–1101. https://doi.org/10.2307/2533446
