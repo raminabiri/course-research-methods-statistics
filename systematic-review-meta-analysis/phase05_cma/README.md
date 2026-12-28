@@ -10,22 +10,22 @@
 
 | شناسه | عنوان |
 |---|---|
-| 05.01 | Introduction to CMA, Installation, Interface and Project Management |
-| 05.02 | Data Entry, Data Formats and Importing Study Results |
-| 05.03 | Binary Outcome Meta-analysis in CMA |
-| 05.04 | Continuous Outcome Meta-analysis in CMA |
-| 05.05 | Effect Size Selection, Conversion and Verification |
-| 05.06 | Fixed-effect and Random-effects Analysis |
-| 05.07 | Heterogeneity, Tau² and Prediction Intervals |
-| 05.08 | Forest Plots and Statistical Output Interpretation |
-| 05.09 | Subgroup and Sensitivity Analyses |
-| 05.10 | Publication Bias and Small-study Effects |
-| 05.11 | Meta-regression in CMA |
-| 05.12 | Rare Events and Zero-cell Data |
-| 05.13 | Prevalence and Proportion Meta-analysis |
-| 05.14 | Multiple Outcomes, Multiple Groups and Advanced Data Structures |
-| 05.15 | Exporting Tables, Figures and Publication-ready Results |
-| 05.16 | Complete CMA Research Project |
+| 05.01 | [Introduction to CMA, Installation, Interface and Project Management](./05.01_introduction-installation-interface-project-management/) |
+| 05.02 | [Data Entry, Data Formats and Importing Study Results](./05.02_data-entry-formats-importing-study-results/) |
+| 05.03 | [Binary Outcome Meta-analysis in CMA](./05.03_binary-outcome-meta-analysis/) |
+| 05.04 | [Continuous Outcome Meta-analysis in CMA](./05.04_continuous-outcome-meta-analysis/) |
+| 05.05 | [Effect Size Selection, Conversion and Verification](./05.05_effect-size-selection-conversion/) |
+| 05.06 | [Fixed-effect and Random-effects Analysis](./05.06_fixed-effect-random-effects/) |
+| 05.07 | [Heterogeneity, Tau² and Prediction Intervals](./05.07_heterogeneity-tau2-prediction-intervals/) |
+| 05.08 | [Forest Plots and Statistical Output Interpretation](./05.08_forest-plots-statistical-output/) |
+| 05.09 | [Subgroup and Sensitivity Analyses](./05.09_subgroup-sensitivity-analyses/) |
+| 05.10 | [Publication Bias and Small-study Effects](./05.10_publication-bias-small-study-effects/) |
+| 05.11 | [Meta-regression in CMA](./05.11_meta-regression/) |
+| 05.12 | [Rare Events and Zero-cell Data](./05.12_rare-events-zero-cell-data/) |
+| 05.13 | [Prevalence and Proportion Meta-analysis](./05.13_prevalence-proportion-meta-analysis/) |
+| 05.14 | [Multiple Outcomes, Multiple Groups and Advanced Data Structures](./05.14_multiple-outcomes-groups-advanced-data-structures/) |
+| 05.15 | [Exporting Tables, Figures and Publication-ready Results](./05.15_exporting-tables-figures-publication-ready-results/) |
+| 05.16 | [Complete CMA Research Project](./05.16_complete-cma-research-project/) |
 
 ## اصول غیرقابل تغییر
 
@@ -62,3 +62,15 @@
 ## یادداشت اعتبارسنجی
 
 ثبت فایل‌ها در GitHub به معنی آزمون عملی نرم‌افزار نیست. مسیرهای GUI، Import، ذخیره و بازیابی باید روی CMA 4.0.0 نصب‌شده آزمایش و نتیجه آن مستند شود.
+
+
+## وضعیت کنترل کیفیت یکپارچه (QA)
+
+- [x] کنترل ساختاری اولیه: 16 پوشه ماژول، هرکدام با شش فایل الزامی؛ در مجموع 96 فایل.
+- [x] تطبیق شناسه‌های 05.01 تا 05.16 با فهرست مرکزی و پوشه‌های موجود.
+- [x] اصلاح ناسازگاری عنوان/پیوند فصل کاکرین در منابع 05.11.
+- [x] اصلاح شماره نسخه راهنمای کاکرین در منابع 05.09 بر اساس صفحه رسمی نسخه جاری.
+- [ ] تکمیل ممیزی علمی همه درسنامه‌ها، منابع، تمرین‌ها و پاسخ‌نامه‌ها.
+- [ ] اعتبارسنجی عملی GUI، Import، ذخیره/بازیابی، روش‌های تحلیل و Export روی نصب واقعی CMA 4.0.0.
+
+**تفسیر وضعیت:** کنترل ساختاری اولیه قبول شده است؛ QA محتوایی هنوز در حال انجام است و فاز 05 از نظر نرم‌افزاری validated اعلام نمی‌شود. ثبت فایل‌ها در GitHub یا تأیید محاسبات آموزشی، جایگزین اجرای عملی CMA نیست.
