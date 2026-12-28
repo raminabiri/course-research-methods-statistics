@@ -109,6 +109,9 @@ A module is not complete merely because files exist. It must pass:
 
 ## 9. Current status
 
+- 08.12: created the integrated capstone package with project charter, operational protocol template, data dictionary, synthetic review/report/primary-study/outcome registries, review-study links, synthetic review-level effect estimates, Base R structural/CCA validation script, reporting template, validation plan, exercises, solutions, references and video status. The package explicitly distinguishes the existing 08.04 screening exercise (5 included reports linked to 4 unique reviews) from newly generated synthetic study-linkage and effect data. The capstone does not fabricate AMSTAR 2/ROBIS judgments; appraisal remains pending until adequate source dossiers exist. R execution in a clean environment remains unverified.
+
+
 - 08.11: created and committed 10 files on the redesign branch: lesson, PRIOR working checklist, manuscript outline, tables/figures/supplementary guidance, synthetic worked manuscript case, exercises, solutions, references and video-resource status. The lesson distinguishes PRIOR from PRISMA 2020 and from appraisal/certainty tools. The checklist file is explicitly a working summary of 27 main items; it does not reproduce all 19 official subitems and directs authors to the official EQUATOR checklist and Explanation & Elaboration before submission. No real manuscript submission or external reviewer validation is claimed.
 
 
