@@ -87,10 +87,10 @@
 24. Stroup DF, Berlin JA, Morton SC, Olkin I, Williamson GD, Rennie D, et al. Meta-analysis of observational studies in epidemiology: a proposal for reporting. JAMA. 2000;283(15):2008–2012.  
     https://doi.org/10.1001/jama.283.15.2008
 
-25. Bennett C, KIB?  
-    **یادداشت:** برای مرورهای روایتی، SANRA را می‌توان به‌عنوان ابزار ارزیابی کیفیت گزارش‌دهی مطالعه کرد؛ این ابزار جایگزین ارزیابی خطر سوگیری مطالعات اولیه نیست.  
-    Baethge C, Goldbeck-Wood S, Mertens S. SANRA—a scale for the quality assessment of narrative review articles. Research Integrity and Peer Review. 2019;4:5.  
+25. Baethge C, Goldbeck-Wood S, Mertens S. SANRA—a scale for the quality assessment of narrative review articles. Research Integrity and Peer Review. 2019;4:5.  
     https://doi.org/10.1186/s41073-019-0064-8
+
+**یادداشت:** SANRA را می‌توان برای ارزیابی کیفیت گزارش‌دهی برخی مرورهای روایتی مطالعه کرد؛ این ابزار جایگزین ارزیابی خطر سوگیری مطالعات اولیه نیست.
 
 ## ۷. GRADE و قطعیت شواهد
 
