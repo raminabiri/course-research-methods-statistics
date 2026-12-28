@@ -54,8 +54,6 @@
 13. Mirzayi C, Renson A, Genomic Standards Consortium, et al. Reporting guidelines for human microbiome research: the STORMS checklist. *Nature Medicine*. 2021;27:1885–1892.  
     https://doi.org/10.1038/s41591-021-01552-x
 
-14. Pollock J, Gaffney J, Choy-Lung S, et al. The reporting of studies of microbiome composition: a systematic review. برای یافتن نسخه‌ی معتبر و مشخصات نهایی، عنوان را در PubMed/Crossref بررسی کنید؛ این مورد منبع تکمیلی است و تا تأیید کتابشناختی نباید در فهرست استنادی نهایی قرار گیرد.
-
 ## ۵. راهنمای استفاده
 
 - برای مرور اثربخشی مداخله، Cochrane Chapter 3 و MECIR را منبع نخست قرار دهید.
