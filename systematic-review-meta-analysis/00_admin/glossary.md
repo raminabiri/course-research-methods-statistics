@@ -68,6 +68,24 @@
 | Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۶ |
 | Population attributable fraction (PAF) | کسر منتسب جمعیتی | ۶ |
 | Socio-demographic index (SDI) | شاخص اجتماعی–جمعیتی | ۶ |
+
+| Count | شمارش | ۹ |
+| Ratio | نسبت | ۹ |
+| Proportion | تناسب | ۹ |
+| Rate | نرخ | ۹ |
+| Incidence | بروز | ۹ |
+| Cumulative incidence / Risk | بروز تجمعی / خطر | ۹ |
+| Incidence rate / Incidence density | نرخ بروز / چگالی بروز | ۹ |
+| Person-time | نفر-زمان | ۹ |
+| Prevalence | شیوع | ۹ |
+| Point prevalence | شیوع نقطه‌ای | ۹ |
+| Period prevalence | شیوع دوره‌ای | ۹ |
+| Crude mortality rate | نرخ مرگ خام | ۹ |
+| Cause-specific mortality rate | نرخ مرگ اختصاصی علت | ۹ |
+| Age-specific mortality rate | نرخ مرگ اختصاصی سن | ۹ |
+| Case-fatality ratio (CFR) | نسبت مرگ موردی | ۹ |
+| Proportionate mortality | مرگ متناسب با علت | ۹ |
+| Standardized mortality ratio (SMR) | نسبت مرگ استانداردشده | ۹ |
 | Network meta-analysis | متاآنالیز شبکه‌ای | ۷ |
 | Transitivity / Consistency | انتقال‌پذیری / سازگاری | ۷ |
 | Diagnostic test accuracy | دقت تشخیصی | ۷ |
