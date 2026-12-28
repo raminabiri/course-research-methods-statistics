@@ -34,7 +34,21 @@
 | Interquartile range (IQR) | دامنه‌ی میان‌چارکی | ۱ |
 | Standard error (SE) | خطای استاندارد | ۰، ۱ |
 | Standard deviation (SD) | انحراف معیار | ۰، ۱ |
-| Risk of bias | خطر سوگیری | ۱ |
+| Critical appraisal | ارزیابی انتقادی | ۳ |
+| Risk of bias | خطر سوگیری | ۱، ۳ |
+| RoB 2 | ابزار خطر سوگیری کارآزمایی‌های تصادفی | ۳ |
+| ROBINS-I | ابزار خطر سوگیری مطالعات غیرتصادفی مداخلات | ۳ |
+| ROBINS-E | ابزار خطر سوگیری مطالعات مواجهه | ۳ |
+| Newcastle–Ottawa Scale (NOS) | مقیاس نیوکاسل–اتاوا | ۳ |
+| JBI critical appraisal tools | ابزارهای ارزیابی انتقادی JBI | ۳ |
+| QUADAS-2 | ابزار ارزیابی کیفیت مطالعات دقت تشخیصی | ۳ |
+| QUIPS | ابزار خطر سوگیری مطالعات پیش‌آگهی | ۳ |
+| PROBAST | ابزار خطر سوگیری و کاربردپذیری مدل‌های پیش‌بینی | ۳ |
+| robvis | ابزار نمایش خطر سوگیری | ۳ |
+| GRADE | درجه‌بندی توصیه‌ها، ارزیابی، توسعه و ارزشیابی | ۱، ۲، ۳ |
+| GRADEpro | نرم‌افزار تدوین پروفایل شواهد و جدول خلاصه‌ی یافته‌ها | ۳ |
+| AMSTAR 2 | ابزار ارزیابی مرورهای نظام‌مند | ۳، ۶ |
+| ROBIS | ابزار خطر سوگیری در مرورهای نظام‌مند | ۳، ۶ |
 | Methodological quality | کیفیت روش‌شناختی | ۱ |
 | Reporting quality | کیفیت گزارش‌دهی | ۱ |
 | Signalling question | پرسش راهنما | ۱ |
@@ -57,19 +71,19 @@
 | Ecological fallacy | خطای اکولوژیک | ۲ |
 | Publication bias | سوگیری انتشار | ۲ |
 | Small-study effects | اثر مطالعات کوچک | ۲ |
-| Overlap (primary studies) | هم‌پوشانی مطالعات اولیه | ۵ |
-| Corrected covered area (CCA) | مساحت پوشش‌یافته‌ی تصحیح‌شده | ۵ |
-| Excess significance | معناداری اضافی | ۵ |
-| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۶ |
-| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۶ |
-| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۶ |
-| Disability weight | وزن ناتوانی | ۶ |
-| Age-standardised rate | میزان استانداردشده‌ی سنی | ۶ |
-| Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۶ |
-| Population attributable fraction (PAF) | کسر منتسب جمعیتی | ۶ |
-| Socio-demographic index (SDI) | شاخص اجتماعی–جمعیتی | ۶ |
-| Network meta-analysis | متاآنالیز شبکه‌ای | ۷ |
-| Transitivity / Consistency | انتقال‌پذیری / سازگاری | ۷ |
-| Diagnostic test accuracy | دقت تشخیصی | ۷ |
-| Dose–response | دوز–پاسخ | ۷ |
-| Individual participant data (IPD) | داده‌ی فردی شرکت‌کنندگان | ۷ |
+| Overlap (primary studies) | هم‌پوشانی مطالعات اولیه | ۸ |
+| Corrected covered area (CCA) | مساحت پوشش‌یافته‌ی تصحیح‌شده | ۸ |
+| Excess significance | معناداری اضافی | ۸ |
+| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۸ |
+| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۸ |
+| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۸ |
+| Disability weight | وزن ناتوانی | ۸ |
+| Age-standardised rate | میزان استانداردشده‌ی سنی | ۸ |
+| Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۸ |
+| Population attributable fraction (PAF) | کسر منتسب جمعیتی | ۸ |
+| Socio-demographic index (SDI) | شاخص اجتماعی–جمعیتی | ۸ |
+| Network meta-analysis | متاآنالیز شبکه‌ای | ۸ |
+| Transitivity / Consistency | انتقال‌پذیری / سازگاری | ۸ |
+| Diagnostic test accuracy | دقت تشخیصی | ۸ |
+| Dose–response | دوز–پاسخ | ۸ |
+| Individual participant data (IPD) | داده‌ی فردی شرکت‌کنندگان | ۸ |
