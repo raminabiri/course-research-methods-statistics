@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 5.3 | Binary Outcome Meta-analysis in CMA | [5.3_binary-outcomes](5.3_binary-outcomes/) | محتوای آموزشی اولیه ایجاد شده؛ آزمون GUI باقی است |
 | 5.4 | Continuous Outcome Meta-analysis in CMA | [5.4_continuous-outcomes](5.4_continuous-outcomes/) | پنج فایل آموزشی ایجاد شده؛ آزمون GUI باقی است |
-| 5.5 | Effect Size Selection, Conversion and Verification | [5.5_effect-size-selection-conversion](5.5_effect-size-selection-conversion/) | ساختار اولیه |
+| 5.5 | Effect Size Selection, Conversion and Verification | [5.5_effect-size-selection-conversion](5.5_effect-size-selection-conversion/) | پنج فایل آموزشی ایجاد شده؛ آزمون GUI باقی است |
 | 5.6 | Fixed-effect and Random-effects Analysis | [5.6_fixed-random-effects](5.6_fixed-random-effects/) | ساختار اولیه |
 
 هر ماژول باید شامل lesson.md، references.md، videos.md، exercises.md و solutions.md باشد. وضعیت ایجاد محتوا، بازبینی علمی و آزمون عملی GUI جداگانه ثبت می‌شود.
