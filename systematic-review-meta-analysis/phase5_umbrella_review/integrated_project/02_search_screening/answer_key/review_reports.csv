@@ -1,0 +1,7 @@
+Review_ID,Report_ID,Report_Role,Linkage_Rationale,Linkage_Confidence
+U001,RPT001,Main,"Principal report of the review; synthetic scenario identifies it as the main synthesis",High
+U001,RPT008,Companion,"Same review team and search project as RPT001; companion report focuses on quality-of-life outcomes",High
+U002,RPT003,Main,"Principal report; adult subgroup results are separately extractable in the synthetic scenario",High
+U003,RPT004,Main,"Principal report of the review covering prebiotic and synbiotic interventions; intervention-specific results must remain separate",High
+U004,RPT005,Main,"Principal report of the adult IBS probiotic review",High
+U005,RPT007,Main,"Principal report of the adult IBS probiotic review",High
