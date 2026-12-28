@@ -19,7 +19,7 @@ The existing source archive is `../phase5_umbrella_review/`. Its P5-M18–P5-M22
 | 08.06 | M20: ROBIS lesson, template, disagreement log | Teach all phases/domains and evidence-based final judgment; distinguish ROBIS from AMSTAR 2 |
 | 08.07 | M21: citation matrix, CCA scripts, GROOVE-style matrix | Validate calculations; separate homemade matrix generation from actual GROOVE execution |
 | 08.08 | M21: comparison/reanalysis material; selected M22 statistical content | Add harmonization, dependency, duplicate evidence, estimands, reanalysis, and sensitivity analysis |
-| 08.09 | M22: evidence classes and excess-significance content | Separate credibility frameworks from GRADE and appraisal tools; qualify thresholds and assumptions |
+| 08.09 | M22: evidence classes and excess-significance content | Rebuilt as a separate module; distinguishes Ioannidis-style operational classes from GRADE and appraisal tools; adds exact Poisson-binomial teaching code and explicit assumptions |
 | 08.10 | M22: statistical interpretation and metaumbrella demonstration | Explain effect sizes, uncertainty, heterogeneity, prediction intervals, small-study effects, and limitations |
 | 08.11 | M22: PRIOR and manuscript content | Teach all PRIOR items/subitems with examples and a completed reporting checklist |
 | 08.12 | M18–M22 exercises and capstone fragments | Build one end-to-end capstone with stable identifiers and linked deliverables |
@@ -116,5 +116,6 @@ A module is not complete merely because files exist. It must pass:
 - 08.05 AMSTAR 2 and 08.06 ROBIS: teaching materials and templates created; independent assessor calibration on real reviews remains outstanding.
 - 08.07 CCA/GROOVE: teaching matrix and calculations created; official GROOVE execution and external validation remain outstanding.
 - 08.08 reanalysis: comparison templates, synthetic study-level data, protocol template, and an R/metafor demonstration created. The R script has not yet been executed in a clean R environment; statistical output and package-version verification remain outstanding.
-- 08.09–08.12: content migration and implementation remain pending.
+- 08.09: module files created and listed on the redesign branch. Legacy M22 lesson, code demonstration, and references were inspected. The new synthetic dataset and R script are internally reviewed but the R script has not been executed in a clean R environment. No empirical analysis or external assessor validation is claimed.
+- 08.10–08.12: content migration and implementation remain pending.
 - Legacy archive: retained unchanged.
