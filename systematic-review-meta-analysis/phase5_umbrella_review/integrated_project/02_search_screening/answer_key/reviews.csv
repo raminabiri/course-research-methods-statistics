@@ -1,0 +1,6 @@
+Review_ID,Legacy_Review_ID,Principal_Report_ID,Review_Title,First_Author,First_Publication_Year,Intervention_Scope,Adult_Data_Separable,Eligibility_Decision,Data_Status
+U001,U01,RPT001,"Probiotics for irritable bowel syndrome in adults: a systematic review and meta-analysis",Hassan,2021,Probiotic,Yes,Include,SYNTHETIC
+U002,U02,RPT003,"Probiotics in irritable bowel syndrome across the lifespan: systematic review",Chen,2023,Probiotic,Yes,Include,SYNTHETIC
+U003,U03,RPT004,"Prebiotics and synbiotics for adult irritable bowel syndrome: systematic review",Lopez,2020,Mixed_Prebiotic_Synbiotic,Yes,Include,SYNTHETIC
+U004,U04,RPT005,"Probiotic therapy in adults with irritable bowel syndrome: a systematic review",Miller,2018,Probiotic,Yes,Include,SYNTHETIC
+U005,U05,RPT007,"Probiotics for adult irritable bowel syndrome: systematic review and meta-analysis",Olsen,2024,Probiotic,Yes,Include,SYNTHETIC
