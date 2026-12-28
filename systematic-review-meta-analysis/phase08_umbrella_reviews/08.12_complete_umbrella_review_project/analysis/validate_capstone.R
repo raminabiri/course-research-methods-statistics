@@ -23,6 +23,29 @@ links <- read.csv(required_files[4], stringsAsFactors = FALSE)
 outcomes <- read.csv(required_files[5], stringsAsFactors = FALSE)
 effects <- read.csv(required_files[6], stringsAsFactors = FALSE)
 
+# Reject missing headers, empty tables and blank required values before key checks.
+validate_table <- function(dat, required, label) {
+  missing <- setdiff(required, names(dat))
+  if (length(missing)) stop(label, ": missing columns: ", paste(missing, collapse = ", "))
+  if (nrow(dat) == 0L) stop(label, ": empty table.")
+  for (field in required) {
+    if (anyNA(dat[[field]]) || any(trimws(as.character(dat[[field]])) == "")) {
+      stop(label, ": missing or blank ", field)
+    }
+  }
+  if (!all(dat$Data_Status == "SYNTHETIC")) stop(label, ": non-synthetic data.")
+}
+validate_table(reviews, c("Review_ID", "Data_Status"), "reviews")
+validate_table(reports, c("Report_ID", "Review_ID", "Data_Status"), "reports")
+validate_table(studies, c("Study_ID", "Data_Status"), "studies")
+validate_table(links, c("Review_ID", "Study_ID", "Outcome_ID", "Source_Report_ID", "Membership", "Data_Status"), "links")
+validate_table(outcomes, c("Outcome_ID", "Effect_Measure", "Direction", "Definition", "Time_Window", "Data_Status"), "outcomes")
+validate_table(effects, c("Estimate_ID", "Review_ID", "Report_ID", "Outcome_ID", "Comparison_ID", "Timepoint", "Effect_Measure", "Estimate", "CI_Lower", "CI_Upper", "SE_Log_Estimate", "Data_Status"), "effects")
+if (anyDuplicated(links[c("Review_ID", "Study_ID", "Outcome_ID")])) stop("Duplicate Review-Study-Outcome membership.")
+# The complete synthetic positive-membership list is sparse by design.
+# Unlisted combinations within an outcome's represented reviews/studies are assumed absent here only.
+if (!all(links$Membership == 1)) stop("Sparse positive-membership input requires Membership=1.")
+
 stopifnot(!anyDuplicated(reviews$Review_ID))
 stopifnot(!anyDuplicated(reports$Report_ID))
 stopifnot(!anyDuplicated(studies$Study_ID))
@@ -48,15 +71,20 @@ stopifnot(all(effects$Report_ID %in% reports$Report_ID))
 # Effect estimates must also point to a report belonging to the stated review.
 stopifnot(all(unname(report_review[effects$Report_ID]) == effects$Review_ID))
 stopifnot(all(effects$Outcome_ID %in% outcomes$Outcome_ID))
+idx <- match(effects$Outcome_ID, outcomes$Outcome_ID)
+stopifnot(all(effects$Effect_Measure == outcomes$Effect_Measure[idx]))
+stopifnot(all(effects$Timepoint == outcomes$Time_Window[idx]))
+for (field in c("Estimate", "CI_Lower", "CI_Upper", "SE_Log_Estimate")) {
+  if (!is.numeric(effects[[field]]) || any(!is.finite(effects[[field]])) || any(effects[[field]] <= 0)) stop("Invalid positive numeric RR/SE field: ", field)
+}
+stopifnot(all(effects$CI_Lower <= effects$Estimate & effects$Estimate <= effects$CI_Upper))
 
 # Build one outcome-specific matrix. Change this value only after documenting
 # why the outcome definitions are sufficiently comparable.
 selected_outcome <- "OUT01"
 links <- links[links$Outcome_ID == selected_outcome, , drop = FALSE]
 if (nrow(links) == 0) stop("No membership rows for selected outcome.")
-pair_key <- paste(links$Review_ID, links$Study_ID, sep = "::")
-if (anyDuplicated(pair_key)) stop("Duplicate Review-Study membership for selected outcome.")
-if (!all(links$Membership %in% c(0, 1))) stop("Membership must be binary 0/1.")
+
 
 review_ids <- sort(unique(links$Review_ID))
 study_ids <- sort(unique(links$Study_ID))
@@ -73,6 +101,8 @@ denom <- r * c - r
 if (denom <= 0) stop("CCA undefined: denominator is not positive.")
 cca <- 100 * (N - r) / denom
 
+cat("R version:", R.version.string, "\n")
+cat("Outcome:", selected_outcome, "\n")
 cat("Reviews (c):", c, "\n")
 cat("Unique primary studies (r):", r, "\n")
 cat("Total review-study occurrences (N):", N, "\n")

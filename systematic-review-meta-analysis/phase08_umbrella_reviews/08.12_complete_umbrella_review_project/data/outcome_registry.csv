@@ -1,3 +1,3 @@
 Outcome_ID,Outcome_Name,Outcome_Type,Definition,Time_Window,Effect_Measure,Direction,Data_Status
-OUT01,Global IBS symptom response,Dichotomous,Responder definition is hypothetical and must be specified before real extraction,8-12 weeks,RR,Below 1 favors intervention,SYNTHETIC
+OUT01,Failure to achieve global IBS symptom response,Dichotomous,Event is failure to meet a prespecified hypothetical responder definition; RR is intervention risk divided by control risk,8-12 weeks,RR,Below 1 favors intervention,SYNTHETIC
 OUT02,Adverse events,Dichotomous,At least one adverse event during treatment; hypothetical definition,End of treatment,RR,Below 1 favors intervention,SYNTHETIC

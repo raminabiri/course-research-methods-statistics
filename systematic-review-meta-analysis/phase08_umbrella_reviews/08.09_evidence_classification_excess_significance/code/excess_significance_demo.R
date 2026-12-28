@@ -9,8 +9,10 @@ if (!file.exists(data_file)) {
 dat <- read.csv(data_file, stringsAsFactors = FALSE)
 required <- c("study_id", "p_value", "power_assumed", "alpha")
 if (!all(required %in% names(dat))) stop("Required columns are missing.")
+if (anyNA(dat$study_id) || any(trimws(as.character(dat$study_id)) == "")) stop("Missing or blank study_id.")
 if (anyDuplicated(dat$study_id)) stop("study_id must be unique.")
 if (nrow(dat) < 1L) stop("No studies in the input.")
+if (!all(vapply(dat[c("p_value", "power_assumed", "alpha")], is.numeric, logical(1)))) stop("p_value, power_assumed and alpha must be numeric.")
 if (any(!is.finite(dat$p_value)) || any(dat$p_value < 0 | dat$p_value > 1)) stop("Invalid p-values.")
 if (any(!is.finite(dat$power_assumed)) || any(dat$power_assumed < 0 | dat$power_assumed > 1)) stop("Power must be in [0,1].")
 if (length(unique(dat$alpha)) != 1L || !is.finite(dat$alpha[1]) || dat$alpha[1] <= 0 || dat$alpha[1] >= 1) {

@@ -14,7 +14,7 @@ dat <- read.csv(input_file, stringsAsFactors = FALSE, check.names = FALSE)
 
 required_columns <- c(
   "Study_ID", "Outcome_ID", "Comparison_ID", "Timepoint",
-  "Effect_measure", "yi", "sei"
+  "Effect_measure", "Effect_direction", "yi", "sei"
 )
 missing_columns <- setdiff(required_columns, names(dat))
 if (length(missing_columns) > 0) {
@@ -22,8 +22,8 @@ if (length(missing_columns) > 0) {
 }
 
 if (nrow(dat) < 2) stop("At least two study rows are required for this demonstration. Statistical independence must be assessed from study provenance and design.")
-if (any(is.na(dat$Study_ID) | trimws(dat$Study_ID) == "")) {
-  stop("Study_ID contains missing or blank values.")
+for (field in c("Study_ID", "Outcome_ID", "Comparison_ID", "Timepoint", "Effect_measure", "Effect_direction")) {
+  if (anyNA(dat[[field]]) || any(trimws(as.character(dat[[field]])) == "")) stop("Missing or blank value in ", field)
 }
 if (anyDuplicated(dat$Study_ID)) {
   stop("Duplicate Study_ID detected. Resolve multiple reports/effects before analysis.")
@@ -33,6 +33,7 @@ if (length(unique(dat$Outcome_ID)) != 1 ||
     length(unique(dat$Timepoint)) != 1) {
   stop("This script accepts one Outcome_ID, Comparison_ID and Timepoint per run.")
 }
+if (!all(dat$Effect_direction == "Benefit_if_below_1")) stop("This demonstration requires harmonized effect direction: benefit if RR < 1.")
 if (!all(dat$Effect_measure == "logRR")) {
   stop("This demonstration accepts logRR only. Do not mix effect measures.")
 }

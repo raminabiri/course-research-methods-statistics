@@ -4,8 +4,8 @@
 - یکتایی کلیدهای Review_ID، Report_ID، Study_ID، Outcome_ID و Estimate_ID.
 - هر Report_ID به یک Review_ID معتبر متصل باشد.
 - تمام Review_IDها و Study_IDهای لینک‌شده در registry وجود داشته باشند.
-- زوج Review_ID–Study_ID–Outcome_ID تکراری نباشد.
-- Membership فقط 0 یا 1 باشد.
+- سه‌تایی Review_ID–Study_ID–Outcome_ID تکراری نباشد.
+- جدول sparse آموزشی فقط عضویت‌های مثبت (Membership=1) را بپذیرد؛ همه موارد حضور برای OUT01 در این داده ساختگی ثبت شده‌اند. داده واقعی ناقص را با این فرض تحلیل نکنید.
 - داده مفقود به‌اشتباه صفر تلقی نشود.
 
 ## 2. کنترل عددی overlap
