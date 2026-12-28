@@ -6,7 +6,7 @@
 4. Cochrane Handbook for Systematic Reviews of Interventions. Chapter 10: Analysing data and undertaking meta-analyses (sections on investigating heterogeneity and meta-regression). https://training.cochrane.org/handbook/current/chapter-10
 5. Cochrane Handbook for Systematic Reviews of Interventions. Chapter 26: Network meta-analysis (for broader discussion of aggregate data and limitations; use only sections relevant to the question). https://training.cochrane.org/handbook/current/chapter-11
 6. Riley RD, Higgins JPT, Deeks JJ. Interpretation of random effects meta-analyses. BMJ. 2011;342:d549. https://www.bmj.com/content/342/bmj.d549
-7. Berlin JA, Santanna J, Schmid CH, Szczech LA, Feldman HI. Individual patient- versus group-level data meta-regressions for the investigation of treatment effect modifiers. Journal of Clinical Epidemiology. 2002;55(4):371–374. https://doi.org/10.1016/S0895-4356(01)004 అన
+7. Berlin JA, Santanna J, Schmid CH, Szczech LA, Feldman HI. Individual patient- versus group-level data meta-regressions for the investigation of treatment effect modifiers. Journal of Clinical Epidemiology. 2002;55(4):371–374. https://doi.org/10.1016/S0895-4356(01)00421-1
 
 ## مطالعه پیشنهادی
 ابتدا Thompson & Higgins (2002) برای طراحی و تفسیر، سپس Higgins & Thompson (2004) برای خطر یافته‌های کاذب، و بعد Cochrane Handbook برای جایگاه متارگرسیون در بررسی ناهمگنی.
