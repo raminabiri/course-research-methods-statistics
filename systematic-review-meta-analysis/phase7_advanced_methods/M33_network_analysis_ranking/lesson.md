@@ -169,7 +169,7 @@ P-score احتمال پسین نیست و نباید به‌صورت «احتم�
 ### ۹.۱. نصب و ثبت محیط
 
 ~~~r
-install.packages("netmeta")
+install.packages(c("meta", "netmeta"))
 library(netmeta)
 packageVersion("netmeta")
 sessionInfo()
@@ -189,7 +189,7 @@ dat <- read.csv(
   stringsAsFactors = FALSE
 )
 
-pw <- netmeta::pairwise(
+pw <- meta::pairwise(
   treat = list(treat1, treat2, treat3),
   mean  = list(mean1, mean2, mean3),
   sd    = list(sd1, sd2, sd3),
@@ -238,7 +238,7 @@ summary(nma_common)
 
 ~~~r
 netmeta::netgraph(nma_re)
-netmeta::forest(nma_re)
+meta::forest(nma_re)
 netmeta::netleague(nma_re, digits = 2)
 ~~~
 
