@@ -11,6 +11,9 @@
 - [solutions.md](solutions.md) — پاسخ تشریحی
 - [references.md](references.md) — منابع علمی و مستندات ابزار
 - [videos.md](videos.md) — منابع آموزشی و طرح ویدئوهای داخلی
+- [code/README.md](code/README.md) — راهنمای اجرای کد آموزشی
+- [code/overlap_cca.py](code/overlap_cca.py) — محاسبه CCA کلی و زوجی با Python
+- [code/example_matrix.csv](code/example_matrix.csv) — ماتریس نمونه برای آزمون اسکریپت
 
 ## پیش‌نیازها
 - P5-M18: مبانی آمبرلا ریویو و طراحی پروتکل
