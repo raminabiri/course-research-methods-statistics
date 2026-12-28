@@ -60,9 +60,9 @@
 | Overlap (primary studies) | هم‌پوشانی مطالعات اولیه | ۵ |
 | Corrected covered area (CCA) | مساحت پوشش‌یافته‌ی تصحیح‌شده | ۵ |
 | Excess significance | معناداری اضافی | ۵ |
-| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۶ |
-| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۶ |
-| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۶ |
+| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۶، ۹ |
+| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۶، ۹ |
+| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۶، ۹ |
 | Disability weight | وزن ناتوانی | ۶ |
 | Age-standardised rate | میزان استانداردشده‌ی سنی | ۶ |
 | Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۶ |
@@ -91,3 +91,11 @@
 | Diagnostic test accuracy | دقت تشخیصی | ۷ |
 | Dose–response | دوز–پاسخ | ۷ |
 | Individual participant data (IPD) | داده‌ی فردی شرکت‌کنندگان | ۷ |
+
+| Healthy life expectancy (HALE) | امید زندگی سالم | ۹ |
+| Disability weight (DW) | وزن ناتوانی | ۹ |
+| Sequela | پیامد بیماری / عارضه | ۹ |
+| Prevalence-based YLD | YLD مبتنی بر شیوع | ۹ |
+| Incidence-based YLD | YLD مبتنی بر بروز | ۹ |
+| Comorbidity adjustment | تعدیل هم‌ابتلایی | ۹ |
+| Standard life table | جدول عمر استاندارد | ۹ |
