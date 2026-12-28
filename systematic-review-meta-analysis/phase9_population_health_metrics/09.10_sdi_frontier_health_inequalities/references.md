@@ -3,7 +3,7 @@
 1. WHO. Handbook on Health Inequality Monitoring. 2013. https://www.who.int/docs/default-source/gho-documents/health-equity/handbook-on-health-inequality-monitoring/handbook-on-health-inequality-monitoring.pdf
 2. WHO. Health Equity Assessment Toolkit (HEAT): Technical Notes. https://www.who.int/data/inequality-monitor/assessment_toolkit
 3. WHO. National Health Inequality Monitoring: A Step-by-step Manual. https://www.who.int/docs/default-source/gho-documents/health-equity/handbook-on-health-inequality-monitoring/9-june-web-version-17136-national-health-inequality-monitoring-step-by-step-manual.pdf
-4. IHME. GBD 2021 Data and Tools Guide. 2024. https://healthdata-d03.healthdata.org/sites/default/files/2024-06/IHME_GBD_2021_DATA_TOOLS_GUIDE_06262024.pdf
+4. IHME. GBD 2023 Data and Tools Guide. 2025. https://healthdata.org/research-analysis/about-gbd/gbd-data-and-tools-guide
 5. GBD 2019 Demographics Collaborators. Global age-sex-specific fertility, mortality, HALE, and population estimates, 1950–2019. Lancet. 2020;396:1160-1203. https://doi.org/10.1016/S0140-6736(20)30977-6
 6. GBD 2019 Diseases and Injuries Collaborators. Global burden of 369 diseases and injuries, 1990–2019. Lancet. 2020;396:1204-1222. https://doi.org/10.1016/S0140-6736(20)30925-9
 7. Wagstaff A, Paci P, van Doorslaer E. On the measurement of inequalities in health. Soc Sci Med. 1991;33(5):545-557. https://doi.org/10.1016/0277-9536(91)90212-U
@@ -18,4 +18,3 @@
 
 14. IHME. Global Burden of Disease (GBD): SDI definition and current description. https://www.healthdata.org/research-analysis/about-gbd
 15. Lastuka A, Breshock MR, Hay SI, et al. Global, regional, and national health-care inefficiency and associated factors in 201 countries, 1995–2022: a stochastic frontier meta-analysis for GBD 2023. Lancet Glob Health. 2025;13:e1349–e1357. https://doi.org/10.1016/S2214-109X(25)00178-0
-16. GBD 2023 collaborators' publications describing SDI on a 0–1 scale should be read alongside the current IHME glossary; record the exact scale and version used in each dataset.
