@@ -60,9 +60,9 @@
 | Overlap (primary studies) | هم‌پوشانی مطالعات اولیه | ۵ |
 | Corrected covered area (CCA) | مساحت پوشش‌یافته‌ی تصحیح‌شده | ۵ |
 | Excess significance | معناداری اضافی | ۵ |
-| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۶، ۹ |
-| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۶، ۹ |
-| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۶، ۹ |
+| Disability-adjusted life year (DALY) | سال‌های عمر تعدیل‌شده با ناتوانی | ۶ |
+| Years of life lost (YLL) | سال‌های عمر ازدست‌رفته | ۶ |
+| Years lived with disability (YLD) | سال‌های زندگی‌شده با ناتوانی | ۶ |
 | Disability weight | وزن ناتوانی | ۶ |
 | Age-standardised rate | میزان استانداردشده‌ی سنی | ۶ |
 | Uncertainty interval (UI) | فاصله‌ی عدم قطعیت | ۶ |
@@ -92,23 +92,32 @@
 | Dose–response | دوز–پاسخ | ۷ |
 | Individual participant data (IPD) | داده‌ی فردی شرکت‌کنندگان | ۷ |
 
-| Healthy life expectancy (HALE) | امید زندگی سالم | ۹ |
-| Disability weight (DW) | وزن ناتوانی | ۹ |
-| Sequela | پیامد بیماری / عارضه | ۹ |
-| Prevalence-based YLD | YLD مبتنی بر شیوع | ۹ |
-| Incidence-based YLD | YLD مبتنی بر بروز | ۹ |
-| Comorbidity adjustment | تعدیل هم‌ابتلایی | ۹ |
-| Standard life table | جدول عمر استاندارد | ۹ |
-
-| Input data | داده ورودی | ۹ |
-| Civil registration and vital statistics (CRVS) | ثبت حیاتی و آمارهای حیاتی | ۹ |
-| Verbal autopsy | کالبدگشایی کلامی | ۹ |
-| Garbage code | کد نامناسب / نامشخص علت مرگ | ۹ |
-| Redistribution | بازتوزیع | ۹ |
-| Harmonization | همسان‌سازی | ۹ |
-| Covariate | متغیر کمکی / کووارییت | ۹ |
-| Cause hierarchy | سلسله‌مراتب علل | ۹ |
-| Coherence adjustment | سازگارسازی داخلی | ۹ |
-| Draws | نمونه‌های شبیه‌سازی‌شده از توزیع برآورد | ۹ |
-| Time-series re-estimation | بازبرآورد سری زمانی | ۹ |
-| Metadata | فراداده | ۹ |
+| Bivariate model | مدل دومتغیره | ۷ |
+| Hierarchical summary ROC (HSROC) | منحنی خلاصه مشخصه عملکرد گیرنده سلسله‌مراتبی | ۷ |
+| Diagnostic odds ratio (DOR) | نسبت شانس تشخیصی | ۷ |
+| Likelihood ratio | نسبت درست‌نمایی | ۷ |
+| Direct evidence | شواهد مستقیم | ۷ |
+| Indirect evidence | شواهد غیرمستقیم | ۷ |
+| Transitivity | انتقال‌پذیری | ۷ |
+| Consistency | سازگاری | ۷ |
+| Inconsistency | ناسازگاری | ۷ |
+| SUCRA | سطح زیر منحنی رتبه تجمعی | ۷ |
+| P-score | امتیاز P | ۷ |
+| Restricted cubic spline | اسپلاین مکعبی محدود | ۷ |
+| Multilevel meta-analysis | متاآنالیز چندسطحی | ۷ |
+| Multivariate meta-analysis | متاآنالیز چندمتغیره | ۷ |
+| Dependent effect sizes | اندازه اثرهای وابسته | ۷ |
+| Robust variance estimation (RVE) | برآورد مقاوم واریانس | ۷ |
+| Cluster-robust variance estimation (CRVE) | برآورد مقاوم واریانس خوشه‌ای | ۷ |
+| Prior distribution | توزیع پیشین | ۷ |
+| Likelihood | درست‌نمایی | ۷ |
+| Posterior distribution | توزیع پسین | ۷ |
+| Markov chain Monte Carlo (MCMC) | مونت‌کارلو زنجیره مارکوف | ۷ |
+| Effective sample size (ESS) | اندازه نمونه مؤثر | ۷ |
+| One-stage IPD meta-analysis | متاآنالیز داده‌های فردی یک‌مرحله‌ای | ۷ |
+| Two-stage IPD meta-analysis | متاآنالیز داده‌های فردی دومرحله‌ای | ۷ |
+| Trial sequential analysis (TSA) | تحلیل متوالی کارآزمایی‌ها | ۷ |
+| Required information size (RIS) | حجم اطلاعات موردنیاز | ۷ |
+| Human-in-the-loop | انسان در حلقه تصمیم‌گیری | ۷ |
+| Interaction test | آزمون تعامل | ۷ |
+| Small-sample correction | اصلاح نمونه کوچک | ۷ |
