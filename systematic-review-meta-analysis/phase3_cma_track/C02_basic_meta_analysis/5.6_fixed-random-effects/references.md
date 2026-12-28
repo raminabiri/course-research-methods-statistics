@@ -17,8 +17,8 @@
 5. Veroniki AA, Jackson D, Viechtbauer W, et al. Methods to estimate the between-study variance and its uncertainty in meta-analysis. *Research Synthesis Methods*. 2016;7(1):55–79. doi:10.1002/jrsm.1164.  
    مرور روش‌های برآورد τ² و عدم‌قطعیت آن.
 
-6. Langan D, Higgins JPT, Jackson D, et al. A comparison of heterogeneity variance estimators in simulated and empirical data. *Research Synthesis Methods*. 2019.  
-   برای مقایسه عملکرد برآوردگرها؛ جزئیات کتاب‌شناختی و نسخه نهایی را پیش از ارجاع در مقاله کنترل کنید.
+6. Langan D, Higgins JPT, Jackson D, Bowden J, Veroniki AA, Kontopantelis E, et al. A comparison of heterogeneity variance estimators in simulated random-effects meta-analyses. *Research Synthesis Methods*. 2019;10(1):83–98. doi:10.1002/jrsm.1316.  
+   برای مقایسه عملکرد برآوردگرها در سناریوهای شبیه‌سازی‌شده؛ مقاله گزارش می‌کند که عملکرد روش‌ها به ساختار داده وابسته است و REML در سناریوهای بررسی‌شده توصیه شده است.
 
 7. Hartung J, Knapp G, Sinha BK. Statistical Meta-Analysis with Applications. Wiley; 2008.  
    مرجع روش‌شناختی برای روش‌های تعدیل فاصله اطمینان در متاآنالیز.
