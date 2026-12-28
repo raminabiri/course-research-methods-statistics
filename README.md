@@ -25,3 +25,5 @@ Research design, evidence synthesis and population-health metrics.
 
 - [Phase 3: Critical Appraisal, Risk of Bias and Certainty of Evidence](systematic-review-meta-analysis/phase3_critical_appraisal/README.md)
 - [P3-M26: GRADE certainty of evidence](systematic-review-meta-analysis/phase3_critical_appraisal/M26_grade_framework/README.md)
+
+- [P3-M27: GRADEpro, Evidence Profile and Summary of Findings](systematic-review-meta-analysis/phase3_critical_appraisal/M27_gradepro/README.md)
