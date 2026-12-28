@@ -2,7 +2,7 @@
 
 ## منابع اصلی و روش‌شناختی
 
-۱. GBD 2023 Disease and Injury and Risk Factor Collaborators. Global burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025.  
+۱. GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025;406(10513):1873–1922. doi:10.1016/S0140-6736(25)01637-X  
 لینک متن کامل: https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/  
 **کاربرد:** روش محاسبه YLL، YLD، DALY و HALE در دور ۲۰۲۳؛ برآورد شیوع پیامدها؛ وزن‌های ناتوانی؛ تعدیل هم‌ابتلایی.
 

@@ -14,7 +14,7 @@
    https://healthdata.org/research-analysis/about-gbd  
    کاربرد: چارچوب کلی، منابع داده و مرجع رسمی استناد به دور ۲۰۲۳.
 
-3. **GBD 2023 Diseases and Injuries Collaborators.** Global incidence, prevalence, years lived with disability (YLDs), disability-adjusted life-years (DALYs), and healthy life expectancy (HALE) for 375 diseases and injuries in 204 countries and territories, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *The Lancet*. 2025.  
+3. **GBD 2023 Disease and Injury and Risk Factor Collaborators.** Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025;406(10513):1873–1922. doi:10.1016/S0140-6736(25)01637-X  
    https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/  
    کاربرد: نمونه مقاله اصلی برای روش‌های برآورد پیامدهای غیرکشنده و بازنگری سری زمانی.
 

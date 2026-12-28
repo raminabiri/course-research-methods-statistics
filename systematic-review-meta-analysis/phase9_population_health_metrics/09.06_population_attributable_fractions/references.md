@@ -2,7 +2,7 @@
 
 تاریخ بررسی: ۲۸ دسامبر ۲۰۲۶. برای گزارش روش GBD، مقاله و ضمیمه دور ۲۰۲۳ را بر منابع قدیمی‌تر مقدم بدانید.
 
-1. GBD 2023 Risk Factors Collaborators. Global burden of 88 risk factors in 204 countries and territories, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12535840/
+1. GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025;406(10513):1873–1922. doi:10.1016/S0140-6736(25)01637-X. https://pmc.ncbi.nlm.nih.gov/articles/PMC12535840/
    - مرجع اصلی برای ۸۸ عامل خطر، ۶۷۶ جفت خطر–پیامد، TMREL، PAF، مسیرهای میانجی‌گری و Burden-of-proof meta-regression در دور ۲۰۲۳.
 2. World Health Organization. Environmental health: Estimations of attributable burden of disease due to a risk factor. https://www.who.int/news-room/questions-and-answers/item/environmental-health-estimations-of-attributable-burden-of-disease-due-to-a-risk-factor
    - توضیح روشن PAF، توزیع مواجهه، RR و counterfactual/TMREL.

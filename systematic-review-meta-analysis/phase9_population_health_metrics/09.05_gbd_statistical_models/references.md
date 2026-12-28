@@ -4,7 +4,7 @@
 
 1. Foreman KJ, Lozano R, Lopez AD, Murray CJL. Modeling causes of death: an integrated approach using CODEm. *Popul Health Metr*. 2012;10:1. doi:10.1186/1478-7954-10-1. https://pmc.ncbi.nlm.nih.gov/articles/PMC3315398/
    - مرجع بنیادی منطق CODEm، مدل‌های کاندید، اعتبارسنجی خارج از نمونه و ensemble.
-2. GBD 2023 Diseases and Injuries Collaborators. Global burden of 375 diseases and injuries, and risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025. https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/
+2. GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *Lancet*. 2025;406(10513):1873–1922. doi:10.1016/S0140-6736(25)01637-X. https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/
    - برای روش‌های دور ۲۰۲۳؛ گزارش می‌کند مدل‌سازی بروز و شیوع عمدتاً با DisMod-MR 2.1 انجام شده، اما برای برخی علل ابزارهای دیگر نیز استفاده شده‌اند.
 3. GBD 2021 Diseases and Injuries Collaborators. Global incidence, prevalence, YLDs, DALYs, and HALE for 371 diseases and injuries in 204 countries and territories and 811 subnational locations, 1990–2021. *Lancet*. 2024. https://pmc.ncbi.nlm.nih.gov/articles/pmid/38642570/
    - جزئیات روش‌شناختی درباره DisMod-MR، CODEm، مدل‌های اختصاصی و تغییرات بین دورها.

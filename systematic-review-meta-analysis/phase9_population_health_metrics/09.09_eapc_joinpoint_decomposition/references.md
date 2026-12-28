@@ -4,7 +4,7 @@
 
 ## منابع اصلی EAPC و روند
 
-1. Wang H, et al. REGSTATTOOLS: freeware statistical tools for the analysis of disease population databases used in health and social studies. BMC Public Health. 2013;13:201. توضیح EAPC و مدل log-linear.  
+1. Esteban L, Clèries R, Gálvez J, et al. REGSTATTOOLS: freeware statistical tools for the analysis of disease population databases used in health and social studies. BMC Public Health. 2013;13:201. doi:10.1186/1471-2458-13-201. توضیح EAPC و مدل log-linear.  
    https://pmc.ncbi.nlm.nih.gov/articles/PMC3653818/
 
 2. Quantifying temporal trends of age-standardized rates with odds. Population Health Metrics. 2018. بحث فرض تغییر ثابت در مقیاس لگاریتمی و محدودیت مدل متداول EAPC.  

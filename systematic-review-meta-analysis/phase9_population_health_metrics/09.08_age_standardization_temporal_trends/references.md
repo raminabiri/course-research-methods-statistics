@@ -12,7 +12,7 @@
 6. GBD 2023 Causes of Death Collaborators. Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC12535838/ .
 7. Institute for Health Metrics and Evaluation. GBD Results. Updated 2025 Oct 12. Available from: https://healthdata.org/data-tools-practices/interactive-visuals/gbd-results . Accessed 2026 Dec 28.
 
-7. GBD 2023 Diseases and Injuries Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025. Available from: https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/ . Accessed 2026 Dec 28. This publication identifies the GBD 2023 world standard population as the basis for age-standardised rates and describes uncertainty estimation using 250 draws.
+7. GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025;406(10513):1873–1922. doi:10.1016/S0140-6736(25)01637-X. Available from: https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/ . Accessed 2026 Dec 28. This publication identifies the GBD 2023 world standard population as the basis for age-standardised rates and describes uncertainty estimation using 250 draws.
 
 ## منابع آموزشی تکمیلی
 
