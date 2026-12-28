@@ -1,21 +1,10 @@
 # Phase 05 — Comprehensive Meta-analysis (CMA): Practical and Advanced Training
 
-این فاز آموزش مستقل و عملی نرم‌افزار Comprehensive Meta-Analysis (CMA) است. یادگیری R یا برنامه‌نویسی پیش‌نیاز این فاز نیست.
+این پوشه به فاز 05 از معماری ده‌فازی مصوب دوره تعلق دارد. عنوان و شناسه این فاز ثابت است:
 
-## معماری ثابت دوره
+**05 — Comprehensive Meta-analysis (CMA): Practical and Advanced Training**
 
-این دوره دقیقاً ۱۰ فاز دارد:
-
-1. Foundations and Systematic Review Design
-2. Systematic Searching, Study Selection and Data Extraction
-3. Critical Appraisal, Risk of Bias and Certainty of Evidence
-4. Statistical Foundations and Core Methods of Meta-analysis
-5. Comprehensive Meta-analysis (CMA): Practical and Advanced Training
-6. Meta-analysis with R: Reproducible Statistical Analysis
-7. Advanced and Specialized Meta-analysis Methods
-8. Umbrella Reviews and Overviews of Reviews
-9. Global Burden of Disease and Population Health Metrics
-10. [Phase 10 — عنوان مصوب در نقشه اصلی دوره]
+این فاز مسیر مستقل و عملی نرم‌افزار CMA است؛ یادگیری R یا برنامه‌نویسی پیش‌نیاز آن نیست. شماره و عنوان سایر فازها در سند معماری مرکزی دوره نگهداری می‌شوند و در این فایل بازتعریف نمی‌شوند.
 
 ## فهرست ماژول‌های فاز 05
 
@@ -41,7 +30,7 @@
 ## اصول غیرقابل تغییر
 
 - شناسه ماژول‌ها فقط از 05.01 تا 05.16 است.
-- کدهای قدیمی گروه‌بندی مانند C01 تا C06 در معماری جدید استفاده نمی‌شوند.
+- کدهای گروه‌بندی قدیمی مانند C01 تا C06 در معماری جدید استفاده نمی‌شوند.
 - این فاز آموزش عملی CMA است؛ تکرار مفصل مبانی آماری فاز 04 هدف آن نیست.
 - هیچ ماژولی نباید به R وابسته باشد.
 - قابلیت‌های نرم‌افزار فقط با مستند رسمی یا آزمون عملی قابل انتساب‌اند.
@@ -52,6 +41,6 @@
 - [x] 05.01 — بازنویسی اولیه و ثبت فایل‌های ماژول
 - [ ] 05.02 تا 05.16 — در انتظار تولید و بازبینی به‌ترتیب
 
-## یادداشت معماری
+## ساختار فایل هر ماژول
 
-عنوان Phase 10 در این فایل عمداً به‌صورت placeholder درج شده است و باید عیناً از نقشه مرجع اصلی دوره بازیابی شود؛ نباید عنوان آن حدس زده یا بازتعریف شود.
+هر ماژول شامل `README.md`، `lesson.md`، `references.md`، `videos.md`، `exercises.md` و `solutions.md` خواهد بود. فایل‌های داده و دارایی‌های دیداری فقط در صورت نیاز افزوده می‌شوند.
