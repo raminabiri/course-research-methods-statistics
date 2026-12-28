@@ -122,4 +122,4 @@ stopifnot(all(hr_dat$vi > 0))
 stopifnot(all(cor_es$vi > 0))
 stopifnot(all(rate_es$vi > 0))
 
-cat("Checks passed. These are simulated teaching examples, not clinical evidence.\\n")
+cat("Checks passed. These are simulated teaching examples, not clinical evidence.\n")
