@@ -1,5 +1,7 @@
 # ماژول 09.09 — EAPC، Joinpoint و تجزیه بار بیماری
 
+**عنوان انگلیسی:** EAPC, Joinpoint and Decomposition Analysis
+
 ## اهداف یادگیری
 
 در پایان این ماژول، دانشجو باید بتواند:
