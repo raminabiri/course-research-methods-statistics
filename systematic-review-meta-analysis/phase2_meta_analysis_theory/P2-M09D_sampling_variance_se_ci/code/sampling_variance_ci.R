@@ -39,7 +39,7 @@ ci_ratio <- function(log_estimate, sei, level = 0.95) {
 se_rd <- se_from_ci_absolute(lower = -0.15, upper = -0.01)
 se_or <- se_from_ci_ratio(lower = 0.50, upper = 0.98)
 ci_md <- ci_absolute(estimate = 2.4, sei = 0.8)
-ci_rr <- ci_ratio(log_estimate = log(0.75), sei = 0.1149)
+ci_rr <- ci_ratio(log_estimate = log(0.75), sei = 0.11453)
 
 print(se_rd)  # approximately 0.0357
 print(se_or)  # approximately 0.1717
