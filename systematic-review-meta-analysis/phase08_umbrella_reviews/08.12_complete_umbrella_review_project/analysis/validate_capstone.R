@@ -45,6 +45,8 @@ stopifnot(all(effects$Data_Status == "SYNTHETIC"))
 stopifnot(all(links$Outcome_ID %in% outcomes$Outcome_ID))
 stopifnot(all(effects$Review_ID %in% reviews$Review_ID))
 stopifnot(all(effects$Report_ID %in% reports$Report_ID))
+# Effect estimates must also point to a report belonging to the stated review.
+stopifnot(all(unname(report_review[effects$Report_ID]) == effects$Review_ID))
 stopifnot(all(effects$Outcome_ID %in% outcomes$Outcome_ID))
 
 # Build one outcome-specific matrix. Change this value only after documenting
