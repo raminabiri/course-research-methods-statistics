@@ -16,6 +16,7 @@
 ## فایل‌های ماژول
 
 - [lesson.md](lesson.md) — درسنامه‌ی جامع موضوعات ۸.۱ و ۸.۲
+- [worked_protocol_example.md](worked_protocol_example.md) — نمونه‌ی کامل آموزشی و فرضی پروتکل آمبرلا ریویو
 - [references.md](references.md) — منابع اولیه و راهنماهای روش‌شناختی
 - [videos.md](videos.md) — منابع آموزشی بررسی‌شده؛ در این نسخه منابع متنی رسمی درج شده‌اند و ویدئوی تأییدنشده معرفی نشده است
 - [exercises.md](exercises.md) — تمرین‌های کاربردی
