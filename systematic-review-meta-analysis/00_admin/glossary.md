@@ -304,3 +304,23 @@
 | Query metadata | فراداده پرس‌وجو | ۹ |
 | Reproducible analysis | تحلیل بازتولیدپذیر | ۹ |
 | Meta-epidemiological study | مطالعه فراتحقیقی اپیدمیولوژیک | ۹ |
+
+
+| Estimand | کمیت هدف برآورد | ۹ |
+| PECO | جمعیت، مواجهه، مقایسه و پیامد | ۹ |
+| Secondary data analysis | تحلیل ثانویه داده‌ها | ۹ |
+| Novelty assessment | ارزیابی نوآوری | ۹ |
+| Research gap | شکاف پژوهشی | ۹ |
+| Data extraction log | گزارش ثبت استخراج داده | ۹ |
+| Data dictionary | فرهنگ داده | ۹ |
+| Data provenance | منشأ و تبار داده | ۹ |
+| Raw data | داده خام | ۹ |
+| Processed data | داده پردازش‌شده | ۹ |
+| Missing data | داده گمشده | ۹ |
+| Uncertainty interval (UI) | فاصله عدم‌قطعیت | ۹ |
+| GBD round / iteration | دور / نسخه GBD | ۹ |
+| Version stability | پایداری نسخه‌ای | ۹ |
+| Reproducible workflow | گردش‌کار بازتولیدپذیر | ۹ |
+| Protocol amendment | اصلاحیه پروتکل | ۹ |
+| Ecological study | مطالعه اکولوژیک | ۹ |
+| Unit of analysis | واحد تحلیل | ۹ |
