@@ -21,7 +21,7 @@ The existing source archive is `../phase5_umbrella_review/`. Its P5-M18–P5-M22
 | 08.08 | M21: comparison/reanalysis material; selected M22 statistical content | Add harmonization, dependency, duplicate evidence, estimands, reanalysis, and sensitivity analysis |
 | 08.09 | M22: evidence classes and excess-significance content | Rebuilt as a separate module; distinguishes Ioannidis-style operational classes from GRADE and appraisal tools; adds exact Poisson-binomial teaching code and explicit assumptions |
 | 08.10 | M22: statistical interpretation and metaumbrella demonstration | Explain effect sizes, uncertainty, heterogeneity, prediction intervals, small-study effects, and limitations |
-| 08.11 | M22: PRIOR and manuscript content | Teach all PRIOR items/subitems with examples and a completed reporting checklist |
+| 08.11 | M22: PRIOR and manuscript content | Teach PRIOR scope, the 27 main items, relevant subitems via the official checklist/E&E, manuscript structure, tables, figures, supplements and submission checks |
 | 08.12 | M18–M22 exercises and capstone fragments | Build one end-to-end capstone with stable identifiers and linked deliverables |
 
 ## 3. Shared case and data model
@@ -108,6 +108,9 @@ A module is not complete merely because files exist. It must pass:
 9. Only after migration and verification, propose a separate repository-wide change to reconcile old phase directories and course-wide navigation. Do not silently rename or delete legacy folders.
 
 ## 9. Current status
+
+- 08.11: created and committed 10 files on the redesign branch: lesson, PRIOR working checklist, manuscript outline, tables/figures/supplementary guidance, synthetic worked manuscript case, exercises, solutions, references and video-resource status. The lesson distinguishes PRIOR from PRISMA 2020 and from appraisal/certainty tools. The checklist file is explicitly a working summary of 27 main items; it does not reproduce all 19 official subitems and directs authors to the official EQUATOR checklist and Explanation & Elaboration before submission. No real manuscript submission or external reviewer validation is claimed.
+
 
 - Repository audit of the legacy five-module phase: completed in the preceding review.
 - Canonical Phase 08 directory, fixed 12-module map, and migration rules: established on the dedicated redesign branch.
