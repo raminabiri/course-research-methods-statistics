@@ -262,3 +262,22 @@
 | Case definition | تعریف مورد | ۹ |
 | Data triangulation | مثلث‌سازی داده‌ها | ۹ |
 | GATHER | راهنمای گزارش‌دهی شفاف برآوردهای سلامت | ۹ |
+
+
+| GATHER checklist item | بند چک‌لیست GATHER | ۹ |
+| Reporting guideline | راهنمای گزارش‌دهی | ۹ |
+| Health estimate | برآورد سلامت | ۹ |
+| Data input | داده ورودی | ۹ |
+| Data source characteristics | ویژگی‌های منبع داده | ۹ |
+| Model performance | عملکرد مدل | ۹ |
+| Sensitivity analysis | تحلیل حساسیت | ۹ |
+| Model selection | انتخاب مدل | ۹ |
+| Uncertainty analysis | تحلیل عدم‌قطعیت | ۹ |
+| Machine-readable data | داده ماشین‌خوان | ۹ |
+| Reproducibility | بازتولیدپذیری | ۹ |
+| Transparency | شفافیت | ۹ |
+| Methodological validity | اعتبار روش‌شناختی | ۹ |
+| Reporting completeness | کامل‌بودن گزارش‌دهی | ۹ |
+| PRISMA 2020 | راهنمای گزارش‌دهی مرورهای نظام‌مند و متاآنالیزها | ۹ |
+| STROBE | راهنمای گزارش‌دهی مطالعات مشاهده‌ای | ۹ |
+| Explanation and Elaboration | سند تبیین و تشریح بندهای راهنما | ۹ |
