@@ -143,6 +143,22 @@
 | Positivity | مثبت‌بودن | ۹ |
 | Burden-of-proof meta-regression | متارگرسیون بار اثبات | ۹ |
 
+| Socio-demographic Index (SDI) | شاخص اجتماعی–جمعیتی | ۹ |
+| Health inequality | نابرابری سلامت | ۹ |
+| Health inequity | بی‌عدالتی سلامت | ۹ |
+| Slope Index of Inequality (SII) | شاخص شیب نابرابری | ۹ |
+| Relative Index of Inequality (RII) | شاخص نسبی نابرابری | ۹ |
+| Concentration Index (CI) | شاخص تمرکز | ۹ |
+| Concentration curve | منحنی تمرکز | ۹ |
+| Absolute inequality | نابرابری مطلق | ۹ |
+| Relative inequality | نابرابری نسبی | ۹ |
+| Frontier analysis | تحلیل مرز عملکرد | ۹ |
+| Data Envelopment Analysis (DEA) | تحلیل پوششی داده‌ها | ۹ |
+| Stochastic Frontier Analysis (SFA) | تحلیل مرز تصادفی | ۹ |
+| Decision-making unit (DMU) | واحد تصمیم‌گیرنده | ۹ |
+| Technical efficiency | کارایی فنی | ۹ |
+| Returns to scale | بازده نسبت به مقیاس | ۹ |
+| Inefficiency term | جزء ناکارایی | ۹ |
 
 ## اصطلاحات پایه فاز صفر
 
