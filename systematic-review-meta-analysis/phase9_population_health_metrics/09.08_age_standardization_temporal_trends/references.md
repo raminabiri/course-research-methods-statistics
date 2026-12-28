@@ -12,7 +12,9 @@
 6. GBD 2023 Causes of Death Collaborators. Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025. Available from: https://pmc.ncbi.nlm.nih.gov/articles/PMC12535838/ .
 7. Institute for Health Metrics and Evaluation. GBD Results. Updated 2025 Oct 12. Available from: https://healthdata.org/data-tools-practices/interactive-visuals/gbd-results . Accessed 2026 Dec 28.
 
-6. GBD 2023 Diseases and Injuries Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025. Available from: https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/ . Accessed 2026 Dec 28. This publication identifies the GBD 2023 world standard population as the basis for age-standardised rates and describes uncertainty estimation using 250 draws.\n\n## منابع آموزشی تکمیلی
+7. GBD 2023 Diseases and Injuries Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. Lancet. 2025. Available from: https://pmc.ncbi.nlm.nih.gov/articles/pmid/41092926/ . Accessed 2026 Dec 28. This publication identifies the GBD 2023 world standard population as the basis for age-standardised rates and describes uncertainty estimation using 250 draws.
+
+## منابع آموزشی تکمیلی
 
 8. World Health Organization. Basic Epidemiology. 2nd ed. Geneva: WHO; 2006. Chapter 2: Measuring health and disease. Available from: https://iris.who.int/bitstream/handle/10665/43541/9241547073_eng.pdf .
 9. Bray F, Ferlay J. Chapter 7: Age standardization. In: Cancer Incidence in Five Continents. IARC. Available from: https://publications.iarc.who.int/_publications/media/download/3753/609d0d7711047dd76d7f3dbaa25d7f041fcd013e.pdf .
