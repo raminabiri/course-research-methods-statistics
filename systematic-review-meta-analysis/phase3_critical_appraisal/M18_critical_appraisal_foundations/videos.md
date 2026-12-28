@@ -5,7 +5,7 @@
 | عنوان/منبع | ارائه‌دهنده | زبان | پیوند | وضعیت |
 |---|---|---|---|---|
 | Cochrane Handbook for Systematic Reviews of Interventions | Cochrane | انگلیسی | [راهنمای رسمی آنلاین](https://www.cochrane.org/authors/handbooks-and-manuals/handbook) | صفحه‌ی مرجع تأیید شد؛ محتوای آموزشی متنی است، نه ویدئوی اختصاصی |
-| Cochrane Interactive Learning | Cochrane | انگلیسی | [صفحه‌ی آموزش تعاملی](https://training.cochrane.org/interactivelearning) | صفحه‌ی مرجع؛ دسترسی و نیاز احتمالی به ثبت‌نام را پیش از استفاده بررسی کنید |
+| Cochrane Interactive Learning — Module 5: Introduction to risk of bias | Cochrane | انگلیسی | [صفحه‌ی رسمی دوره](https://www.cochrane.org/learn/courses-and-resources/interactive-learning) | صفحه و سرفصل تأیید شد؛ ۹۰ تا ۱۲۰ دقیقه؛ اشتراک لازم است |
 | EQUATOR Network | EQUATOR Network | انگلیسی | [منابع راهنمای گزارش‌دهی](https://www.equator-network.org/) | صفحه‌ی مرجع؛ برای مطالعه‌ی تکمیلی، نه جایگزین آموزش ابزارهای خطر سوگیری |
 
 ## تکلیف مدرس
