@@ -15,7 +15,7 @@
 10. STROBE Initiative. STROBE checklists for cohort, case-control and cross-sectional studies. [Official checklist page](https://www.strobe-statement.org/checklists/).
 
 ## منابع تکمیلی و ابزارها
-11. EQUATOR Network. GATHER reporting guideline and checklist. [GATHER resource](https://www.equator-network.org/reporting-guidelines/gather/).
+11. EQUATOR Network. GATHER reporting guideline and checklist. [GATHER resource](https://equator-network.org/reporting-guidelines/gather-statement/).
 12. EQUATOR Network. STROBE reporting guideline. [STROBE resource](https://www.equator-network.org/reporting-guidelines/strobe/).
 
 ## نکات استفاده از منابع

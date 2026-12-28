@@ -15,7 +15,7 @@
 ## منابع روش‌شناختی تکمیلی
 9. Strategies to avoid a data mining mindset in secondary analysis of public health datasets. Injury Prevention. 2025. [Article](https://injuryprevention.bmj.com/content/early/2025/10/22/ip-2021-044333).
 10. Estimating risk factor attributable burden – challenges and potential solutions when using the comparative risk assessment methodology. 2022. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9137119/).
-11. Mathers CD, Salomon JA, Ezzati M, et al. Sensitivity and Uncertainty Analyses for Burden of Disease and Risk Factor Estimates. In: Global Burden of Disease and Risk Factors. World Bank; 2006. [Chapter](https://www.ncbi.nlm.nih.gov/books/NBK11802/).
+11. Mathers CD, Salomon JA, Ezzati M, et al. Sensitivity and Uncertainty Analyses for Burden of Disease and Risk Factor Estimates. In: Global Burden of Disease and Risk Factors. World Bank; 2006. [Chapter](https://www.ncbi.nlm.nih.gov/books/NBK11802/). [PubMed record](https://pubmed.ncbi.nlm.nih.gov/21250370/).
 12. World Health Organization. Guidelines for Accurate and Transparent Health Estimates Reporting (GATHER). [Official page](https://data.who.int/about/data/gather).
 
 ## نکات استفاده از منابع

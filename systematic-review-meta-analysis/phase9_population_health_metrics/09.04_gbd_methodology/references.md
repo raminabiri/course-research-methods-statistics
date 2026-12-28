@@ -19,7 +19,8 @@
    کاربرد: نمونه مقاله اصلی برای روش‌های برآورد پیامدهای غیرکشنده و بازنگری سری زمانی.
 
 4. **GBD 2023 Causes of Death Collaborators.** Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023. *The Lancet*. 2025.  
-   https://www.sciencedirect.com/science/article/pii/S0140673625019178  
+   https://www.sciencedirect.com/science/article/pii/S0140673625019178
+   فراداده PubMed: https://pubmed.ncbi.nlm.nih.gov/41092928/  
    کاربرد: روش‌های برآورد مرگ و علت مرگ در GBD 2023.
 
 5. **Institute for Health Metrics and Evaluation. Protocol for the Global Burden of Diseases, Injuries, and Risk Factors Study.**  

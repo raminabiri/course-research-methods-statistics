@@ -12,7 +12,7 @@
    - توضیح عمومی ابزارهای استاندارد GBD و تغییرات روش‌شناختی؛ برای تاریخچه روش استفاده شود، نه جایگزین مستندات ۲۰۲۳.
 5. Vivarium Research. GBD models: causes of death and non-fatal modeling. https://vivarium-research.readthedocs.io/en/stable/model_design/general_reference_material/gbd_models/causes/index.html
    - توضیح آموزشی تفاوت CODEm، DisMod و CoDCorrect؛ منبع ثانویه است.
-6. Institute for Health Metrics and Evaluation (IHME). Global Burden of Disease study: data and tools. https://www.healthdata.org/research-analysis/gbd
+6. Institute for Health Metrics and Evaluation (IHME). Global Burden of Disease study: data and tools. https://healthdata.org/gbd
    - نقطه شروع برای مستندات، داده‌ها و ابزارهای رسمی GBD.
 
 ## راهبرد خواندن
