@@ -21,7 +21,7 @@ if (length(missing_columns) > 0) {
   stop("Missing required columns: ", paste(missing_columns, collapse = ", "))
 }
 
-if (nrow(dat) < 2) stop("At least two independent studies are required for this demonstration.")
+if (nrow(dat) < 2) stop("At least two study rows are required for this demonstration. Statistical independence must be assessed from study provenance and design.")
 if (any(is.na(dat$Study_ID) | trimws(dat$Study_ID) == "")) {
   stop("Study_ID contains missing or blank values.")
 }
