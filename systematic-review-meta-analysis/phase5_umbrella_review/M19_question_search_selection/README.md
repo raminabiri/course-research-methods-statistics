@@ -2,7 +2,7 @@
 
 **موضوعات آموزشی:** ۸.۳ و ۸.۴
 
-**وضعیت:** تکمیل نسخه آموزشی اولیه؛ نیازمند بازبینی مدرس پس از اجرای تمرین‌های عملی.
+**وضعیت:** نسخه آموزشی اولیه به‌همراه مجموعه‌داده عملی ساختگی؛ نیازمند اجرای آزمایشی تمرین و بازبینی مدرس.
 
 ## دامنه ماژول
 
@@ -20,6 +20,12 @@
 - [videos.md](videos.md) — منابع رسمی آموزشی و مستندات ابزارها؛ ویدئوی تأییدنشده درج نشده است
 - [exercises.md](exercises.md) — تمرین‌های مفهومی و عملی
 - [solutions.md](solutions.md) — پاسخ تشریحی و معیارهای ارزیابی
+- [data/umbrella_screening_practice/](data/umbrella_screening_practice/) — مجموعه‌داده ساختگی برای تمرین حذف تکراری‌ها، غربالگری دوگانه، متن کامل و تفکیک report/review
+  - [records_raw.csv](data/umbrella_screening_practice/records_raw.csv)
+  - [deduplication_log.csv](data/umbrella_screening_practice/deduplication_log.csv)
+  - [screening_decisions.csv](data/umbrella_screening_practice/screening_decisions.csv)
+  - [full_text_decisions.csv](data/umbrella_screening_practice/full_text_decisions.csv)
+  - [data_dictionary.md](data/umbrella_screening_practice/data_dictionary.md)
 
 ## پیش‌نیازها
 
