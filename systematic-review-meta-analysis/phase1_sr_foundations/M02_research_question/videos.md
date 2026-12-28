@@ -1,14 +1,46 @@
-# فیلم‌های آموزشی P1-M02
+# منابع ویدئویی و چندرسانه‌ای P1-M02
 
-آخرین بررسی لینک‌ها: ۴ آبان ۱۴۰۵ (2026-10-26)
+تاریخ بازبینی فهرست: ۲۸ دسامبر ۲۰۲۶
 
-| # | عنوان | تولیدکننده | مدت | زبان | لینک | وضعیت |
+**توضیح وضعیت:** در این فایل میان ویدئو، دوره‌ی تعاملی، صفحه‌ی راهنمای آموزشی و منبع متنی تمایز گذاشته شده است. درج لینک به معنای تضمین دسترسی دائمی یا رایگان بودن آن نیست. مدرس باید پیش از شروع هر دوره، لینک را باز کند و عنوان، محتوا، زبان، مدت و محدودیت دسترسی را بررسی کند.
+
+| # | عنوان / موضوع | تولیدکننده | نوع منبع | زبان | لینک | وضعیت دسترسی |
 |---|---|---|---|---|---|---|
-| 1 | How to ask a clinical question in PICO format | PEDro (Physiotherapy Evidence Database) | کوتاه | انگلیسی و ۸ زبان دیگر | https://pedro.org.au/?p=12099 (صفحه‌ی معرفی و لینک ویدیو) | 🔎 صفحه از سرور بررسی باز نشد |
-| 2 | Introduction to Systematic Reviews، قسمت ۳: ساخت راهبرد جست‌وجو با PICO و PEO | Himmelfarb Library, GWU | زیر ۶ دقیقه | انگلیسی | https://himmelfarb.gwu.edu/tutorials/ | ✅ صفحه‌ی فهرست |
-| 3 | Cochrane Interactive Learning، ماژول ۲: Writing the review protocol (بخش پرسش و معیارهای ورود) | Cochrane Training | حدود ۱ ساعت | انگلیسی | https://training.cochrane.org/interactivelearning | ✅ (نیاز به اشتراک یا دسترسی سازمانی) |
-| 4 | Learn about Medical Subject Headings (MeSH): مقدمه‌ای برای تبدیل اجزای PICO به واژه‌ی جست‌وجو | NLM | — | انگلیسی | https://learn.nlm.nih.gov/documentation/training-packets/T000101112 | ✅ |
+| ۱ | How to ask a clinical question in PICO format | PEDro | صفحه‌ی معرفی و ویدئوی آموزشی | انگلیسی و زبان‌های دیگر طبق صفحه | https://pedro.org.au/?p=12099 | لینک از فایل قبلی حفظ شده؛ وجود ویدئو و دسترسی جاری باید پیش از تدریس بررسی شود |
+| ۲ | Introduction to Systematic Reviews — قسمت مربوط به PICO و PEO | Himmelfarb Health Sciences Library, George Washington University | مجموعه‌ی آموزش/راهنمای چندرسانه‌ای | انگلیسی | https://himmelfarb.gwu.edu/tutorials/ | صفحه‌ی اصلی آموزش؛ عنوان دقیق ویدئوی مربوطه در زمان استفاده بررسی شود |
+| ۳ | Cochrane Interactive Learning | Cochrane Training | دوره‌ی تعاملی؛ بخش طراحی سؤال و پروتکل | انگلیسی | https://training.cochrane.org/interactivelearning | ممکن است به حساب، اشتراک یا دسترسی سازمانی نیاز داشته باشد |
+| ۴ | Research Question Frameworks | UCL Library Guides | راهنمای آموزشی آنلاین، نه ویدئو | انگلیسی | https://library-guides.ucl.ac.uk/systematic-searching/research-question-frameworks | منبع متنی برای مقایسه‌ی چارچوب‌ها |
+| ۵ | Evidence Synthesis & Systematic Review Research: Develop Research Question | Oregon State University Libraries | راهنمای آموزشی آنلاین، نه ویدئو | انگلیسی | https://guides.library.oregonstate.edu/EvidenceSynthesis/research-question | جدول چارچوب‌های سؤال و منابع تکمیلی |
+| ۶ | Back to the basics: guidance for formulating good research questions | Covvey و همکاران | مقاله‌ی آموزشی، نه ویدئو | انگلیسی | https://pmc.ncbi.nlm.nih.gov/articles/PMC11129835/ | متن آزاد در PubMed Central |
+| ۷ | JBI Manual for Evidence Synthesis | JBI | راهنمای متنی آنلاین، نه ویدئو | انگلیسی | https://jbi-global-wiki.refined.site/ | فصل مرتبط با نوع سؤال را انتخاب کنید |
+| ۸ | Cochrane Handbook — Chapters 2 and 3 | Cochrane | راهنمای متنی آنلاین، نه ویدئو | انگلیسی | https://training.cochrane.org/handbook/current | منبع اصلی برای دامنه‌ی سؤال و معیارهای ورود |
 
-## پیشنهاد
+## ترتیب پیشنهادی مطالعه
 
-پیش از جلسه ویدیوی ۱ را ببینید. ویدیوی ۲ پلی است به جلسه‌ی M04 (جست‌وجو).
+۱. ابتدا جدول نوع سؤال و چارچوب‌ها را در UCL یا Oregon State مرور کنید.
+
+۲. سپس یک ویدئوی مقدماتی PICO را ببینید تا منطق اجزای سؤال را در یک مثال بالینی دنبال کنید.
+
+۳. برای پرسش‌های مواجهه، شیوع، تشخیص، پیش‌آگهی و کیفی، صرفاً به ویدئوی PICO اکتفا نکنید؛ متن راهنمای مربوط به همان نوع سؤال را مطالعه کنید.
+
+۴. در پایان، فصل ۲ و ۳ Cochrane Handbook یا فصل متناظر JBI را برای تبدیل سؤال به دامنه و معیارهای ورود بخوانید.
+
+## فعالیت چندرسانه‌ای پیشنهادی برای مدرس
+
+اگر دسترسی به ویدئو فراهم نبود، مدرس می‌تواند از دانشجویان بخواهد یک موضوع واحد را در سه صورت بازنویسی کنند:
+- سؤال اثربخشی با PICO؛
+- سؤال علت‌شناسی با PECO؛
+- سؤال تجربه‌محور با PICo یا SPIDER.
+
+سپس از دانشجویان بخواهد توضیح دهند چرا تغییر هدف سؤال، چارچوب را نیز تغییر داده است.
+
+## کنترل کیفیت لینک‌ها
+
+پیش از انتشار عمومی دوره:
+- لینک‌ها را در مرورگر مستقل باز کنید؛
+- مشخص کنید کدام مورد واقعاً ویدئو است و کدام منبع متنی؛
+- مدت، زبان، زیرنویس و هزینه‌ی دسترسی را فقط پس از مشاهده ثبت کنید؛
+- در صورت حذف یا جابه‌جایی ویدئو، لینک جایگزین را از وب‌سایت رسمی تولیدکننده پیدا کنید؛
+- تاریخ بررسی و نام بازبین را ثبت کنید.
+
+از درج مدت یا وضعیت رایگان/پولی بدون بررسی مستقیم خودداری شود.
