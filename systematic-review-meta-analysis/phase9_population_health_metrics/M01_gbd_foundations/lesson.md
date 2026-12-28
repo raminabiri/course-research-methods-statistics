@@ -1,7 +1,9 @@
-# ماژول ۹.۱ — مبانی، تاریخچه و چارچوب مفهومی بار بیماری‌ها
+# ماژول 09.01 — Introduction to Global Burden of Disease Research
 
-**کد:** P9-M01  
-**عنوان انگلیسی:** Foundations, History, and Conceptual Framework of Global Burden of Disease  
+**عنوان توضیحی فارسی:** مبانی، تاریخچه و چارچوب مفهومی بار بیماری‌ها
+
+**کد:** 09.01  
+**عنوان رسمی انگلیسی:** Introduction to Global Burden of Disease Research  
 **زمان:** ۳ ساعت آموزش هدایت‌شده و ۲ تا ۳ ساعت مطالعه و تمرین  
 **پیش‌نیاز:** اپیدمیولوژی مقدماتی، آمار حیاتی، مفاهیم بروز و شیوع  
 **پرونده محوری:** بار بیماری‌های عفونی
