@@ -37,8 +37,13 @@ stopifnot(all(effects$Review_ID %in% reviews$Review_ID))
 stopifnot(all(effects$Report_ID %in% reports$Report_ID))
 stopifnot(all(effects$Outcome_ID %in% outcomes$Outcome_ID))
 
-pair_key <- paste(links$Review_ID, links$Study_ID, links$Outcome_ID, sep = "::")
-if (anyDuplicated(pair_key)) stop("Duplicate Review-Study-Outcome membership detected.")
+# Build one outcome-specific matrix. Change this value only after documenting
+# why the outcome definitions are sufficiently comparable.
+selected_outcome <- "OUT01"
+links <- links[links$Outcome_ID == selected_outcome, , drop = FALSE]
+if (nrow(links) == 0) stop("No membership rows for selected outcome.")
+pair_key <- paste(links$Review_ID, links$Study_ID, sep = "::")
+if (anyDuplicated(pair_key)) stop("Duplicate Review-Study membership for selected outcome.")
 if (!all(links$Membership %in% c(0, 1))) stop("Membership must be binary 0/1.")
 
 review_ids <- sort(unique(links$Review_ID))
