@@ -10,7 +10,7 @@
 | P2-M09B | اندازه اثر در پیامدهای پیوسته: MD، SMD، Cohen's d و Hedges' g | [P2-M09B_continuous_outcomes](P2-M09B_continuous_outcomes/) | درسنامه، منابع، کد R و ۲۲ تمرین تکمیل شد |
 | P2-M09C | اندازه اثر در زمان‌تا‌رویداد، همبستگی و شمارش/نرخ: HR، Fisher z و IRR | [P2-M09C_time_correlation_rates](P2-M09C_time_correlation_rates/) | درسنامه، منابع، کد R و ۲۵ تمرین تکمیل شد |
 | P2-M09D | واریانس نمونه‌گیری، خطای استاندارد و فاصله اطمینان | [P2-M09D_sampling_variance_se_ci](P2-M09D_sampling_variance_se_ci/) | درسنامه، منابع، کد R و ۲۵ تمرین تکمیل شد |
-| P2-M10 | مدل اثر ثابت و اثرات تصادفی، برآوردگرهای τ²، هارتونگ–ناپ | [M10_fixed_random_models](M10_fixed_random_models/) | در انتظار بازطراحی |
+| P2-M10 | مدل اثر مشترک و اثرات تصادفی، برآوردگرهای τ² (DL، REML، PM)، هارتونگ–ناپ | [M10_fixed_random_models](M10_fixed_random_models/) | درسنامه، منابع، کد R و ۲۵ تمرین تکمیل شد |
 | P2-M11 | ناهمگنی: Q، I²، τ²، فاصله‌ی پیش‌بینی | [M11_heterogeneity](M11_heterogeneity/) | در انتظار بازطراحی |
 | P2-M12 | نمودار جنگلی، زیرگروه، تحلیل حساسیت | [M12_forest_subgroup_sensitivity](M12_forest_subgroup_sensitivity/) | در انتظار بازطراحی |
 | P2-M13 | سوگیری انتشار و شواهد گم‌شده، ROB-ME | [M13_publication_bias](M13_publication_bias/) | در انتظار بازطراحی |
