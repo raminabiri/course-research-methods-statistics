@@ -112,3 +112,19 @@
 | Draws | نمونه‌های شبیه‌سازی‌شده از توزیع برآورد | ۹ |
 | Time-series re-estimation | بازبرآورد سری زمانی | ۹ |
 | Metadata | فراداده | ۹ |
+
+| Cause of Death Ensemble model (CODEm) | مدل تجمیعی علل مرگ | ۹ |
+| Ensemble model | مدل تجمیعی | ۹ |
+| Cause fraction | سهم علت از کل مرگ‌ها | ۹ |
+| Out-of-sample validation | اعتبارسنجی خارج از نمونه | ۹ |
+| Root mean squared error (RMSE) | خطای ریشه میانگین مربعات | ۹ |
+| DisMod-MR 2.1 | مدل متارگرسیون بیزی بیماری | ۹ |
+| Bayesian meta-regression | متارگرسیون بیزی | ۹ |
+| Prior / Posterior | پیشین / پسین | ۹ |
+| Likelihood | درست‌نمایی | ۹ |
+| Borrowing strength | اشتراک اطلاعات بین سطوح | ۹ |
+| Excess mortality | مرگ اضافی | ۹ |
+| Remission | بهبودی / خروج از حالت بیماری | ۹ |
+| CoDCorrect | فرایند سازگارسازی علل مرگ | ۹ |
+| Overfitting | بیش‌برازش | ۹ |
+| Crosswalk | همسان‌سازی بین روش‌ها یا تعاریف | ۹ |
