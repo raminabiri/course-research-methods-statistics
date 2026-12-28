@@ -68,13 +68,10 @@ invalid_ui <- data %>%
     lower > val | val > upper
   )
 
-missing_summary <- data %>%
-  summarise(across(all_of(required_columns), ~ sum(is.na(.x)))) %>%
-  tidyr::pivot_longer(
-    cols = everything(),
-    names_to = "column",
-    values_to = "missing_n"
-  )
+missing_summary <- data.frame(
+  column = required_columns,
+  missing_n = vapply(data[required_columns], function(x) sum(is.na(x)), integer(1))
+)
 
 # Create output directories without overwriting the raw input.
 dir.create("data/processed", recursive = TRUE, showWarnings = FALSE)
