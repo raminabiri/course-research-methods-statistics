@@ -1,0 +1,85 @@
+# Phase 08.12 — structural validation and CCA
+# Run from the 08.12 project directory:
+# Rscript analysis/validate_capstone.R
+# Base R only. All input records in this package are synthetic.
+
+required_files <- c(
+  "data/review_registry.csv",
+  "data/report_registry.csv",
+  "data/primary_study_registry.csv",
+  "data/review_study_links.csv",
+  "data/outcome_registry.csv",
+  "data/review_effects_synthetic.csv"
+)
+missing_files <- required_files[!file.exists(required_files)]
+if (length(missing_files) > 0) {
+  stop("Missing required files: ", paste(missing_files, collapse = ", "))
+}
+
+reviews <- read.csv(required_files[1], stringsAsFactors = FALSE)
+reports <- read.csv(required_files[2], stringsAsFactors = FALSE)
+studies <- read.csv(required_files[3], stringsAsFactors = FALSE)
+links <- read.csv(required_files[4], stringsAsFactors = FALSE)
+outcomes <- read.csv(required_files[5], stringsAsFactors = FALSE)
+effects <- read.csv(required_files[6], stringsAsFactors = FALSE)
+
+stopifnot(!anyDuplicated(reviews$Review_ID))
+stopifnot(!anyDuplicated(reports$Report_ID))
+stopifnot(!anyDuplicated(studies$Study_ID))
+stopifnot(!anyDuplicated(outcomes$Outcome_ID))
+stopifnot(!anyDuplicated(effects$Estimate_ID))
+stopifnot(all(reports$Review_ID %in% reviews$Review_ID))
+stopifnot(all(links$Review_ID %in% reviews$Review_ID))
+stopifnot(all(links$Study_ID %in% studies$Study_ID))
+stopifnot(all(links$Source_Report_ID %in% reports$Report_ID))
+stopifnot(all(links$Outcome_ID %in% outcomes$Outcome_ID))
+stopifnot(all(effects$Review_ID %in% reviews$Review_ID))
+stopifnot(all(effects$Report_ID %in% reports$Report_ID))
+stopifnot(all(effects$Outcome_ID %in% outcomes$Outcome_ID))
+
+pair_key <- paste(links$Review_ID, links$Study_ID, links$Outcome_ID, sep = "::")
+if (anyDuplicated(pair_key)) stop("Duplicate Review-Study-Outcome membership detected.")
+if (!all(links$Membership %in% c(0, 1))) stop("Membership must be binary 0/1.")
+
+review_ids <- sort(unique(links$Review_ID))
+study_ids <- sort(unique(links$Study_ID))
+mat <- matrix(0L, nrow = length(review_ids), ncol = length(study_ids),
+              dimnames = list(review_ids, study_ids))
+for (i in seq_len(nrow(links))) {
+  mat[links$Review_ID[i], links$Study_ID[i]] <- links$Membership[i]
+}
+
+r <- ncol(mat) # unique primary studies
+c <- nrow(mat) # unique reviews
+N <- sum(mat)
+denom <- r * c - r
+if (denom <= 0) stop("CCA undefined: denominator is not positive.")
+cca <- 100 * (N - r) / denom
+
+cat("Reviews (c):", c, "\n")
+cat("Unique primary studies (r):", r, "\n")
+cat("Total review-study occurrences (N):", N, "\n")
+cat("Overall CCA (%):", round(cca, 2), "\n")
+
+out_dir <- "generated"
+if (!dir.exists(out_dir)) dir.create(out_dir)
+write.csv(mat, file.path(out_dir, "overlap_matrix.csv"), row.names = TRUE)
+
+# Pairwise CCA; undefined pairs are reported as NA rather than forced to zero.
+pairs <- combn(review_ids, 2, simplify = FALSE)
+pair_results <- lapply(pairs, function(pair) {
+  sub <- mat[pair, , drop = FALSE]
+  union_studies <- colSums(sub) > 0
+  sub <- sub[, union_studies, drop = FALSE]
+  rr <- ncol(sub)
+  cc <- nrow(sub)
+  NN <- sum(sub)
+  dd <- rr * cc - rr
+  value <- if (dd <= 0) NA_real_ else 100 * (NN - rr) / dd
+  data.frame(Review_A = pair[1], Review_B = pair[2],
+             Unique_Studies = rr, Occurrences = NN, CCA_percent = value)
+})
+pair_results <- do.call(rbind, pair_results)
+write.csv(pair_results, file.path(out_dir, "pairwise_cca.csv"), row.names = FALSE)
+
+cat("Structural validation passed. Inspect generated/ outputs before interpretation.\n")
