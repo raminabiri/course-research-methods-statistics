@@ -1,0 +1,5 @@
+Duplicate_Record_ID,Canonical_Record_ID,Duplicate_Type,Evidence,Action
+D001,R001,Near-duplicate,"Same DOI and PMID; punctuation/word-order variation in title.","Retain R001; link D001 to R001."
+D002,R008,Exact duplicate,"Same title, authors, year, DOI and PMID across databases.","Retain R008; remove D002 from screening."
+D003,R010,Near-duplicate,"Same DOI and PMID; shortened title in Web of Science export.","Retain R010; link D003 to R010."
+D004,R012,Near-duplicate,"Same DOI and PMID; abbreviated title in Embase export.","Retain R012; link D004 to R012."
