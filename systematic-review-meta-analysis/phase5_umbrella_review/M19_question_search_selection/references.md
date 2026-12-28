@@ -13,7 +13,7 @@
    https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355829871/9.2.6+Search+Strategy
 
 4. Phillips C. 9.2.7 Study Selection. *JBI Manual for Evidence Synthesis*.  
-   https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355829900/9.2.7+Study+Selection
+   https://jbi-global.atlassian.net/wiki/spaces/MANUAL/pages/355829895/9.2.7+Study+Selection
 
 5. Rethlefsen ML, Kirtley S, Waffenschmidt S, et al. PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. *Systematic Reviews*. 2021;10:39.  
    DOI: https://doi.org/10.1186/s13643-020-01542-z
