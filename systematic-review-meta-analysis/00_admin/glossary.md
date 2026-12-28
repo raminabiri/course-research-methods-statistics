@@ -203,3 +203,26 @@
 | Expected events | رویدادهای مورد انتظار | ۹ |
 | GBD world standard population | جمعیت استاندارد جهانی GBD | ۹ |
 | WHO world standard population | جمعیت استاندارد جهانی WHO | ۹ |
+
+
+| Estimated Annual Percentage Change (EAPC) | تغییر درصدی سالانه برآوردشده | ۹ |
+| Annual Percent Change (APC) | تغییر درصدی سالانه | ۹ |
+| Average Annual Percent Change (AAPC) | میانگین تغییر درصدی سالانه | ۹ |
+| Joinpoint regression | رگرسیون نقاط تغییر روند | ۹ |
+| Joinpoint | نقطه تغییر شیب روند | ۹ |
+| Segmented regression | رگرسیون قطعه‌ای | ۹ |
+| Log-linear model | مدل خطی لگاریتمی | ۹ |
+| Piecewise linear model | مدل خطی چندقطعه‌ای | ۹ |
+| Permutation test | آزمون جایگشتی | ۹ |
+| Monte Carlo permutation test | آزمون جایگشتی مونت‌کارلو | ۹ |
+| Change point | نقطه تغییر | ۹ |
+| Decomposition analysis | تحلیل تجزیه | ۹ |
+| Das Gupta decomposition | تجزیه داس گوپتا | ۹ |
+| Population growth effect | اثر رشد جمعیت | ۹ |
+| Population ageing effect | اثر سالمندی جمعیت | ۹ |
+| Age-structure change | تغییر ساختار سنی | ۹ |
+| Epidemiological change | تغییر اپیدمیولوژیک | ۹ |
+| Age-specific rate | نرخ اختصاصی سن | ۹ |
+| Autocorrelation | خودهمبستگی | ۹ |
+| Overfitting | بیش‌برازش | ۹ |
+| Shapley value / symmetric averaging | مقدار شاپلی / میانگین‌گیری متقارن | ۹ |
