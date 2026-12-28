@@ -2,7 +2,7 @@
 # EDUCATIONAL EXAMPLE ONLY — synthetic data, not clinical evidence.
 # This script has not been executed in the authoring environment.
 
-required <- c("netmeta")
+required <- c("meta", "netmeta")
 missing <- required[!vapply(required, requireNamespace, logical(1), quietly = TRUE)]
 if (length(missing) > 0) {
   stop("Install required package(s): ", paste(missing, collapse = ", "))
@@ -11,6 +11,7 @@ if (length(missing) > 0) {
 library(netmeta)
 
 cat("R version:", R.version.string, "\n")
+cat("meta version:", as.character(packageVersion("meta")), "\n")
 cat("netmeta version:", as.character(packageVersion("netmeta")), "\n")
 
 candidate_paths <- c(
@@ -40,7 +41,7 @@ dat$n_arms <- 2L + ifelse(is.na(dat$treat3), 0L, 1L)
 print(table(dat$n_arms))
 print(sort(unique(c(dat$treat1, dat$treat2, dat$treat3))))
 
-pw <- netmeta::pairwise(
+pw <- meta::pairwise(
   treat = list(treat1, treat2, treat3),
   mean = list(mean1, mean2, mean3),
   sd = list(sd1, sd2, sd3),
@@ -71,7 +72,7 @@ nma_common <- netmeta::netmeta(
 print(summary(nma_common))
 
 netmeta::netgraph(nma_re)
-netmeta::forest(nma_re)
+meta::forest(nma_re)
 print(netmeta::netleague(nma_re, digits = 2))
 
 local_split <- netmeta::netsplit(nma_re)
