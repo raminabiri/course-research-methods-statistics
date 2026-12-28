@@ -11,7 +11,7 @@
 | P2-M09C | اندازه اثر در زمان‌تا‌رویداد، همبستگی و شمارش/نرخ: HR، Fisher z و IRR | [P2-M09C_time_correlation_rates](P2-M09C_time_correlation_rates/) | درسنامه، منابع، کد R و ۲۵ تمرین تکمیل شد |
 | P2-M09D | واریانس نمونه‌گیری، خطای استاندارد و فاصله اطمینان | [P2-M09D_sampling_variance_se_ci](P2-M09D_sampling_variance_se_ci/) | درسنامه، منابع، کد R و ۲۵ تمرین تکمیل شد |
 | P2-M10 | مدل اثر مشترک و اثرات تصادفی، برآوردگرهای τ² (DL، REML، PM)، هارتونگ–ناپ | [M10_fixed_random_models](M10_fixed_random_models/) | درسنامه، منابع، کد R و ۲۵ تمرین تکمیل شد |
-| P2-M11 | ناهمگنی: Q، I²، τ²، فاصله‌ی پیش‌بینی | [M11_heterogeneity](M11_heterogeneity/) | در انتظار بازطراحی |
+| P2-M11 | ناهمگنی: Q، I²، τ²، فاصله پیش‌بینی | [M11_heterogeneity](M11_heterogeneity/) | درسنامه، منابع، کد R و ۳۰ تمرین تکمیل شد |
 | P2-M12 | نمودار جنگلی، زیرگروه، تحلیل حساسیت | [M12_forest_subgroup_sensitivity](M12_forest_subgroup_sensitivity/) | در انتظار بازطراحی |
 | P2-M13 | سوگیری انتشار و شواهد گم‌شده، ROB-ME | [M13_publication_bias](M13_publication_bias/) | در انتظار بازطراحی |
 | P2-M14 | متارگرسیون و خطای اکولوژیک | [M14_meta_regression](M14_meta_regression/) | در انتظار بازطراحی |
