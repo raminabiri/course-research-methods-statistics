@@ -83,14 +83,24 @@ for (nm in numeric_candidates) {
   data[[nm]] <- converted
 }
 
-# Use all available dimensions, including risk-factor and draw fields when present.
-key_candidates <- c(
-  "measure_id", "measure_name", "location_id", "location_name",
-  "sex_id", "sex_name", "age_id", "age_name",
-  "cause_id", "cause_name", "rei_id", "rei_name",
-  "metric_id", "metric_name", "year", "year_id", "draw"
+# Build the duplicate key from dimensions. Prefer stable numeric IDs over
+# display labels; using both ID and name could conceal duplicates when labels
+# differ for the same underlying category.
+dimension_pairs <- list(
+  measure = c("measure_id", "measure_name"),
+  location = c("location_id", "location_name"),
+  sex = c("sex_id", "sex_name"),
+  age = c("age_id", "age_name"),
+  cause = c("cause_id", "cause_name"),
+  risk = c("rei_id", "rei_name"),
+  metric = c("metric_id", "metric_name"),
+  year = c("year_id", "year")
 )
-key_columns <- intersect(key_candidates, names(data))
+key_columns <- unlist(lapply(dimension_pairs, function(candidates) {
+  available <- intersect(candidates, names(data))
+  if (length(available)) available[[1]] else character(0)
+}), use.names = FALSE)
+if ("draw" %in% names(data)) key_columns <- c(key_columns, "draw")
 if (length(key_columns) < 2) {
   warning("Too few dimension fields are available to construct a reliable duplicate key.")
 }
