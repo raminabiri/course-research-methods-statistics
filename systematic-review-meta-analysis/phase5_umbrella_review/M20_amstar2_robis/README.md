@@ -2,7 +2,7 @@
 
 **موضوعات آموزشی:** ۸.۵ و ۸.۶
 
-<badge color="success">نسخه آموزشی اولیه تکمیل شد</badge>
+**وضعیت:** نسخه آموزشی اولیه به‌همراه فرم‌های ثبت ارزیابی و مطالعه موردی حل‌شده؛ نیازمند اجرای کالیبراسیون توسط ارزیابان.
 
 ## دامنه ماژول
 
@@ -21,6 +21,12 @@
 - [videos.md](videos.md) — منابع رسمی آموزشی و مستندات ابزارها
 - [exercises.md](exercises.md) — تمرین‌های مفهومی، موردی و عملی
 - [solutions.md](solutions.md) — پاسخ‌های تشریحی و معیارهای داوری
+- [worked_case_practical_assessment.md](worked_case_practical_assessment.md) — مطالعه موردی ساختگی و حل‌شده برای اجرای آموزشی هر دو ابزار
+- [practical_templates/](practical_templates/) — فرم‌های ثبت AMSTAR 2، ROBIS و حل اختلاف
+  - [amstar2_assessment_template.csv](practical_templates/amstar2_assessment_template.csv)
+  - [robis_assessment_template.csv](practical_templates/robis_assessment_template.csv)
+  - [evidence_and_disagreement_log.csv](practical_templates/evidence_and_disagreement_log.csv)
+  - [راهنمای فرم‌ها](practical_templates/README.md)
 
 ## پیش‌نیازها
 
