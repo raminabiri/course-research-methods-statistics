@@ -13,10 +13,10 @@
 Rscript systematic-review-meta-analysis/phase7_advanced_methods/M33_network_analysis_ranking/code/01_nma_frequentist.R
 ~~~
 
-بسته موردنیاز:
+بسته‌های موردنیاز (تابع pairwise در نسخه‌های جدید در بسته meta قرار دارد):
 
 ~~~r
-install.packages("netmeta")
+install.packages(c("meta", "netmeta"))
 ~~~
 
 ## وضعیت اعتبارسنجی
