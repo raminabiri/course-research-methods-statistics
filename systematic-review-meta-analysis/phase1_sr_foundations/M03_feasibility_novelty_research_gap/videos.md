@@ -1,51 +1,52 @@
 # منابع ویدئویی P1-M03 — امکان‌پذیری، نوآوری و شکاف پژوهشی
 
-این فهرست برای آموزش جست‌وجوی اکتشافی، بررسی مرورهای قبلی، نقشه‌برداری شواهد و ارزیابی کیفیت مرورهاست. لینک‌ها ممکن است تغییر کنند؛ پیش از ارائه‌ی درس، دسترسی و محتوای هر صفحه بررسی شود.
+این فهرست شامل وبینارها و آموزش‌های ویدئویی مشخص از نهادهای روش‌شناختی است. لینک‌ها در تاریخ تهیه بررسی شده‌اند؛ پیش از تدریس، دسترسی و وضعیت انتشار دوباره کنترل شود.
 
-## ۱. آموزش جست‌وجوی مرورهای موجود
+## ۱. تشخیص نوع سنتز و نقشه‌برداری شواهد
 
-1. **Imperial College London — Scoping existing literature**  
-   https://library-guides.imperial.ac.uk/systematic-review/scope_literature  
-   راهنمای متنی مرحله‌به‌مرحله درباره‌ی یافتن مرورهای منتشرشده، پروتکل‌ها و انجام جست‌وجوی اکتشافی.
+1. **JBI — Scoping reviews, mapping reviews, and EGMs: What is the difference?**  
+   https://www.youtube.com/watch?v=zmG4qHwXT-w  
+   وبینار JBI درباره‌ی تفاوت مرور حیطه‌ای، مرور نقشه‌ای و نقشه‌ی شکاف شواهد. بخش‌های مهم: 19:22 (تمایز انواع مرور)، 32:57 (نرم‌افزارهای ترسیم نقشه)، 43:09 (تفاوت‌های مفهومی).
 
-2. **Cochrane Training — Cochrane Handbook**  
-   https://training.cochrane.org/handbook/current  
-   فصل‌های مربوط به تعیین دامنه، سؤال، معیارهای ورود و جست‌وجو را به‌عنوان مطالعه‌ی تکمیلی دنبال کنید.
+2. **JBI — Scoping Reviews, Mapping Reviews and Evidence and Gap Maps**  
+   https://www.youtube.com/watch?v=u4cghys-bnc  
+   ارائه‌ی آموزشی درباره‌ی خانواده‌ی مرورهای Big Picture، کاربردها و چالش‌های روش‌شناختی.
 
-3. **JBI Manual for Evidence Synthesis**  
-   https://jbi-global-wiki.refined.site/  
-   راهنمای رسمی برای انتخاب نوع سنتز و بررسی مرورهای قبلی؛ محتوای بخش‌های مرتبط با نوع مرور را مطالعه کنید.
+3. **Cochrane — Scoping reviews: what they are and how you can do them**  
+   https://www.cochrane.org/events/scoping-reviews-what-they-are-and-how-you-can-do-them  
+   مجموعه ویدئوهای وبینار Cochrane Learning Live با Andrea Tricco؛ شامل تعریف، مثال‌ها، مراحل اجرای مرور حیطه‌ای و پرسش‌وپاسخ.
 
-## ۲. ارزیابی مرورهای نظام‌مند موجود
+## ۲. جست‌وجوی اکتشافی و شکاف شواهد
 
-4. **AMSTAR 2 — ابزار و راهنمای رسمی**  
-   https://amstar.ca/Amstar-2.php  
-   برای آشنایی با دامنه‌ی ابزار و آیتم‌های بحرانی. هدف، یادگیری تفسیر روش‌شناختی است، نه جمع‌کردن امتیاز عددی.
+4. **Cochrane — How to do a rapid scoping review**  
+   https://iran.cochrane.org/webinar/how-to-do-a-rapid-scoping-review  
+   وبینار مارس ۲۰۲۴ درباره‌ی رویکردهای سریع برای scoping، mapping و evidence gap maps؛ همراه با بحث درباره‌ی خطر خطا و سوگیری ناشی از کوتاه‌کردن زمان.
 
-5. **ROBIS — راهنمای ابزار**  
-   https://www.bristol.ac.uk/population-health-sciences/projects/robis/  
-   برای تشخیص خطر سوگیری در مرورهای نظام‌مند.
+5. **Campbell Collaboration — Evidence Gap Maps and Other Innovative Reporting Strategies**  
+   https://ktdrr.org/training/webcasts/webcast68/index.html  
+   وب‌کست ضبط‌شده با Howard White درباره‌ی منطق، ساختار و کاربرد نقشه‌های شکاف شواهد.
 
-## ۳. نقشه‌برداری شواهد و تحلیل کتاب‌سنجی
+6. **Oxford Bodleian Libraries — Introduction to systematic reviews and the search process**  
+   https://www.bodleian.ox.ac.uk/sites/default/files/bodreader/documents/media/systematicreviews1-intro-transcript.pdf  
+   این لینک متن پیاده‌سازی‌شده‌ی ویدئوی آموزشی است؛ برای تمرین جست‌وجوی مقدماتی، شناسایی مرورهای قبلی و مستندسازی فرایند مفید است.
 
-6. **VOSviewer — Documentation and tutorials**  
-   https://www.vosviewer.com/documentation  
-   آموزش ساخت نقشه‌ی هم‌استنادی، هم‌نویسندگی و هم‌رخدادی کلیدواژه‌ها.
+## ۳. آموزش‌های تکمیلی و مجموعه‌های ضبط‌شده
 
-7. **Bibliometrix — Documentation**  
-   https://www.bibliometrix.org/  
-   مستندات و آموزش تحلیل کتاب‌سنجی با R و رابط Biblioshiny.
+7. **Campbell Collaboration — Training and recorded workshops**  
+   https://www.campbellcollaboration.org/get-involved/training/  
+   دوره‌ی خودآموز سنتز شواهد و مجموعه وبینارهای ضبط‌شده در زمینه‌ی صورت‌بندی سؤال، جست‌وجو، کدگذاری، ارزیابی کیفیت، متاآنالیز و evidence mapping.
 
-8. **Campbell Collaboration — Evidence and Gap Maps**  
-   https://www.campbellcollaboration.org/  
-   منابع روش‌شناختی برای طراحی و تفسیر نقشه‌های شکاف شواهد.
+8. **WCT Evidence Explorer — Help and Tutorials**  
+   https://wct-evidence-explorer.iarc.who.int/  
+   آموزش‌های کوتاه برای خواندن نقشه‌های شواهد، فیلترکردن، تفسیر ابعاد و ساخت نقشه‌های سفارشی.
 
-## ۴. تمرین مشاهده‌ی انتقادی
+## ۴. تکلیف پس از مشاهده
 
-هنگام مشاهده‌ی هر آموزش، این سه سؤال را پاسخ دهید:
+برای هر ویدئو یک یادداشت ۵ تا ۷ خطی بنویسید و پاسخ دهید:
 
-- آیا ابزار معرفی‌شده برای «یافتن شواهد» است، «ارزیابی کیفیت» است یا «نمایش نقشه»؟ این سه کار را با هم اشتباه نگیرید.
-- آیا روش معرفی‌شده می‌تواند نبود شواهد را اثبات کند؟ اگر نه، چه جست‌وجوهای تکمیلی لازم است؟
-- آیا خروجی تصویری یا امتیاز نرم‌افزار به‌تنهایی برای ادعای نوآوری کافی است؟ چرا؟
+- این آموزش درباره‌ی جست‌وجوی مرورهای قبلی است یا نقشه‌برداری از مطالعات اولیه؟
+- چه چیزی را می‌توان از آن برای سنجش نوآوری آموخت؟
+- کدام محدودیت‌ها مانع نتیجه‌گیری قطعی درباره‌ی نبود شواهد می‌شوند؟
+- چه چیزی باید در پرونده‌ی امکان‌پذیری مستند شود؟
 
-**یادداشت:** در این فهرست عمداً از لینک ویدئویی مشخصی که صحت و محتوای آن در زمان تهیه‌ی درس قابل تأیید نبوده، استفاده نشده است. منابع رسمی متنی و مستندات ابزارها برای این ماژول پایدارتر و قابل استنادترند.
+**تذکر:** ویدئوها مکمل درسنامه و منابع روش‌شناختی‌اند؛ مشاهده‌ی ویدئو جایگزین مطالعه‌ی راهنمای رسمی یا ثبت رشته‌ی جست‌وجو نیست.
