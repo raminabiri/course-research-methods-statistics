@@ -54,10 +54,10 @@ SRMA/
 ├── phase3_critical_appraisal/     ← ارزیابی انتقادی و قطعیت شواهد
 ├── phase3_cma_track/              ← مسیر CMA (شماره‌ی آموزشی: فاز ۴)
 ├── phase4_r_track/               ← مسیر R (شماره‌ی آموزشی: فاز ۵)
-├── phase5_umbrella_review/
-├── phase6_burden_of_disease/
-├── phase7_advanced_methods/
-├── phase8_capstone/
+├── phase5_umbrella_review/        ← آمبرلا ریویو (فاز آموزشی ۶)
+├── phase6_burden_of_disease/      ← بار بیماری‌ها (فاز آموزشی ۷)
+├── phase7_advanced_methods/       ← روش‌های پیشرفته (فاز آموزشی ۸)
+├── phase8_capstone/               ← پروژه‌ی نهایی (فاز آموزشی ۹)
 └── tools/                         ← اسکریپت‌های کمکی (فعلاً خالی؛ بررسی لینک‌ها در برنامه است)
 ```
 
