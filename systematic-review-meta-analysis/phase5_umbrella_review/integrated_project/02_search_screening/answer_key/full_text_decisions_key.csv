@@ -1,0 +1,13 @@
+Source_Record_ID,FullText_Assessment_ID,Report_ID,Full_Text_Status,Final_Decision,Review_ID_if_included,Primary_Exclusion_Reason,Linkage_Note
+R001,FT-001,RPT001,Retrieved,Include,U001,,"Main report"
+R002,FT-002,RPT002,Retrieved,Exclude,,"No reproducible systematic search or duplicate selection",""
+R006,FT-003,RPT003,Retrieved,Include,U002,,"Adult subgroup results are separately extractable"
+R008,FT-004,RPT004,Retrieved,Include,U003,,"Prebiotic/synbiotic review; preserve separate intervention strata"
+R010,FT-005,RPT005,Retrieved,Include,U004,,"Eligible adult probiotic review"
+R011,FT-006,RPT006,Retrieved,Exclude,,"No eligible probiotic/prebiotic intervention synthesis",""
+R012,FT-007,RPT007,Retrieved,Include,U005,,"Eligible adult probiotic review"
+R013,FT-008,RPT008,Retrieved,Include,U001,,"Companion report of U001 focused on quality-of-life outcomes"
+R015,FT-009,RPT009,Retrieved,Exclude,,"Adult data cannot be separated from adolescent data",""
+R016,FT-010,RPT010,Not retrieved,Not assessed,,"Full text could not be obtained after documented attempts","Not an eligibility exclusion"
+R017,FT-011,RPT011,Retrieved,Exclude,,"IBS results cannot be separated from other functional GI disorders",""
+R018,FT-012,RPT012,Retrieved,Exclude,,"Not a systematic review; reproducible search and selection methods absent",""
