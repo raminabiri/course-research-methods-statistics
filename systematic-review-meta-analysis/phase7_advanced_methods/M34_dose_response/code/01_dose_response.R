@@ -55,6 +55,7 @@ linear_2stage <- dosresmeta(
   id = study,
   type = type,
   se = se,
+  covariance = "gl",
   cases = cases,
   n = n,
   data = dat,
