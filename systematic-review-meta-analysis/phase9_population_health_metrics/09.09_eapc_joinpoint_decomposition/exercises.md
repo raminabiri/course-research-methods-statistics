@@ -18,9 +18,9 @@
 ### تمرین ۴
 مدل زیر برازش شده است:
 
-[
-ln(R_t)=alpha-0.02	imes Year_t+epsilon_t
-]
+$$
+\ln(R_t)=\alpha-0.02\times Year_t+\epsilon_t
+$$
 
 EAPC را محاسبه کنید.
 

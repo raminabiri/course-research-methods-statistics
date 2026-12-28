@@ -8,10 +8,10 @@ standard_pop <- data.frame(
   standard_weight = c(20000, 60000, 20000)
 )
 
-# expand.grid: region varies fastest; values below follow age-major order.
+# expand.grid: age varies fastest; values below follow region-major order.
 dat <- expand.grid(
-  region = regions,
   age = ages,
+  region = regions,
   KEEP.OUT.ATTRS = FALSE,
   stringsAsFactors = FALSE
 )
@@ -46,6 +46,13 @@ names(asr)[2] <- "age_standardized_rate_per_100k"
 totals <- aggregate(cbind(cases, population) ~ region, data = dat, FUN = sum)
 totals$crude_rate_per_100k <- totals$cases / totals$population * 1e5
 results <- merge(totals, asr, by = "region", sort = TRUE)
+# Regression checks for the synthetic teaching fixture (not real data).
+expected_asr <- c(320, 0.2*80 + 0.6*(110/68000*1e5) + 0.2*(50/7000*1e5),
+                  0.2*(25/22000*1e5) + 0.6*(125/62000*1e5) + 0.2*800)
+stopifnot(identical(as.character(results$region), regions),
+          all(results$cases == c(205, 180, 214)),
+          all(results$population == c(100000, 100000, 92000)),
+          max(abs(results$age_standardized_rate_per_100k - expected_asr)) < 1e-8)
 
 cat("Crude and directly age-standardized rates (synthetic):\n")
 print(results)
@@ -55,6 +62,7 @@ source_a <- data.frame(region = regions, year = 2024,
                        definition = "lab-confirmed",
                        measure = "reported_cases",
                        value = c(205, 180, 214))
+stopifnot(all(source_a$value[match(results$region, source_a$region)] == results$cases))
 source_b <- data.frame(region = regions, year = 2024,
                        definition = "clinical-suspected",
                        measure = "reported_cases",
