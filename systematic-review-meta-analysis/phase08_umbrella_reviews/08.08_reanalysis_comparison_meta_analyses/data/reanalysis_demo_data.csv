@@ -1,0 +1,5 @@
+Study_ID,Outcome_ID,Comparison_ID,Timepoint,Effect_measure,Effect_direction,yi,sei
+S01,OUT01,CMP01,12_months,logRR,Benefit_if_below_1,-0.2231,0.15
+S02,OUT01,CMP01,12_months,logRR,Benefit_if_below_1,-0.1053,0.20
+S03,OUT01,CMP01,12_months,logRR,Benefit_if_below_1,-0.3567,0.18
+S04,OUT01,CMP01,12_months,logRR,Benefit_if_below_1,0.0953,0.22
