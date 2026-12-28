@@ -226,15 +226,151 @@ gbd_infectious_project/
 
 اگر دسترسی به حساب یا دانلود ممکن نبود، دانشجو باید طراحی پرس‌وجو و extraction sheet را کامل کند و در تمرین از داده ساختگیِ صریحاً برچسب‌خورده استفاده کند. داده ساختگی نباید به‌عنوان خروجی GBD معرفی شود.
 
-## ۱۹. جمع‌بندی
+
+
+
+## ۲۰. پروتکل استاندارد استخراج و Manifest
+
+هر بار دانلود باید به‌عنوان یک رویداد داده‌ای مستقل ثبت شود. یک پوشه raw بدون manifest، حتی اگر CSV سالم باشد، برای بازتولید کامل تحلیل کافی نیست.
+
+### ۲۰.۱. فیلدهای اجباری Manifest
+
+| فیلد | مقدار مورد ثبت |
+|---|---|
+| project_id | شناسه پروژه |
+| extraction_id | شناسه یکتای استخراج |
+| gbd_round | دور GBD |
+| extraction_date_utc | تاریخ و زمان دریافت با منطقه زمانی |
+| source_tool | نام ابزار و نشانی رسمی |
+| query_url | پیوند یا شناسه پرس‌وجوی ذخیره‌شده، در صورت وجود |
+| context | نوع برآورد/دامنه داده |
+| cause_or_risk | شناسه و عنوان دقیق علت یا عامل خطر |
+| measure | Measure دقیق |
+| metric | Number، Rate یا Percent |
+| age | گروه سنی یا All ages |
+| sex | جنس |
+| location | مکان و سطح جغرافیایی |
+| year | سال یا بازه سال |
+| unit | واحد و مخرج نرخ |
+| file_name | نام فایل خام |
+| row_count | تعداد ردیف‌های فایل |
+| file_hash | هش SHA-256 فایل |
+| notes | محدودیت، پیام هشدار یا توضیح انتخاب |
+
+### ۲۰.۲. نمونه Manifest به شکل YAML
+
+~~~yaml
+project_id: TB_GBD_secondary_analysis
+extraction_id: EX_001
+gbd_round: GBD_2023
+extraction_date_utc: "YYYY-MM-DDThh:mm:ssZ"
+source_tool: "IHME GBD Results Tool"
+query_url: "[saved query URL, if available]"
+context: "Cause"
+cause_or_risk:
+  id: "[record exact identifier if exposed]"
+  label: "Tuberculosis"
+measure: "Deaths"
+metric: "Rate"
+age: "All ages"
+sex: "Both"
+locations: ["Iran"]
+years: [1990, 2023]
+unit: "[copy exact unit from output]"
+file_name: "tb_deaths_rate_iran_1990_2023.csv"
+row_count: null
+file_hash_sha256: null
+notes: "Record any interface warnings and exclusions."
+~~~
+
+این نمونه فقط الگوی ثبت است؛ شناسه‌ها و مقادیر داخل کروشه باید از خروجی واقعی گرفته شوند و نباید حدس زده شوند.
+
+### ۲۰.۳. کنترل هش فایل
+
+پس از دانلود، بدون تغییر فایل خام، می‌توان هش آن را ثبت کرد. در Linux:
+
+~~~bash
+sha256sum tb_deaths_rate_iran_1990_2023.csv
+~~~
+
+اگر فایل دوباره دریافت شد، هش جدید را با مقدار قبلی مقایسه کنید. تفاوت هش نشان می‌دهد محتوای فایل یکسان نیست؛ اما به‌تنهایی علت تفاوت را توضیح نمی‌دهد. دور GBD، پرس‌وجو، تاریخ دریافت و تغییرات منبع را نیز بررسی کنید.
+
+## ۲۱. کنترل ساختاری CSV با R
+
+کد زیر یک کنترل اولیه برای فایل برآوردی با ستون‌های متداول است. نام ستون‌ها در خروجی‌های مختلف ممکن است متفاوت باشد؛ ابتدا سرستون واقعی را بررسی و در صورت نیاز آن را به نام‌های استاندارد تبدیل کنید.
+
+~~~r
+library(readr)
+library(dplyr)
+
+file_path <- "01_raw/tb_deaths_rate_iran_1990_2023.csv"
+
+dat <- read_csv(file_path, show_col_types = FALSE)
+
+required <- c(
+  "location", "year", "sex", "age",
+  "measure", "metric", "val", "lower", "upper"
+)
+
+missing_cols <- setdiff(required, names(dat))
+
+if (length(missing_cols) > 0) {
+  stop(
+    "Missing required columns: ",
+    paste(missing_cols, collapse = ", ")
+  )
+}
+
+if (anyNA(dat$val) || anyNA(dat$lower) || anyNA(dat$upper)) {
+  warning("Missing estimate or uncertainty-bound values detected.")
+}
+
+if (any(dat$lower > dat$val, na.rm = TRUE) ||
+    any(dat$val > dat$upper, na.rm = TRUE)) {
+  warning("Some estimates fall outside their reported uncertainty bounds.")
+}
+
+duplicate_keys <- dat |>
+  count(location, year, sex, age, measure, metric) |>
+  filter(n > 1)
+
+if (nrow(duplicate_keys) > 0) {
+  warning("Potential duplicate records found; inspect before deduplication.")
+}
+
+summary(dat$year)
+```
+
+این کد صرفاً کنترل ساختاری اولیه است. اگر خروجی ستون‌های متفاوتی داشته باشد، یا شامل چند علت/واحد/زیرگروه اضافه باشد، کلید یکتا باید با توجه به تمام ابعاد واقعی فایل تعریف شود. حذف خودکار رکوردهای تکراری مجاز نیست؛ ابتدا باید علت تکرار مشخص شود.
+
+## ۲۲. قواعد ادغام فایل‌های چندبخشی
+
+اگر استخراج به چند فایل تقسیم شد:
+1. تمام فایل‌ها باید از یک دور GBD و یک تعریف پرس‌وجو استفاده کنند.
+2. تفاوت فیلترهای غیر از بعد تقسیم‌شده باید صفر باشد.
+3. بازه‌های سال یا مجموعه مکان‌ها نباید ناخواسته هم‌پوشانی داشته باشند.
+4. پیش از ادغام، تعداد ردیف و کلیدهای یکتا در هر فایل ثبت شود.
+5. پس از ادغام، رکوردهای تکراری بررسی شوند؛ حذف تکراری‌ها بدون ممیزی ممنوع است.
+6. فایل‌های اصلی در پوشه raw باقی بمانند و فایل ادغام‌شده در پوشه clean ذخیره شود.
+
+## ۲۳. مرزبندی با ماژول‌های بعدی
+
+- این ماژول بر انتخاب، دریافت، مستندسازی و کنترل اولیه داده متمرکز است.
+- استانداردسازی سنی و ساخت نرخ‌های قابل مقایسه در ماژول 09.08 بررسی می‌شود.
+- تحلیل روند، EAPC و Joinpoint در ماژول 09.09 انجام می‌شود.
+- این ماژول نحوه استخراج را آموزش می‌دهد و ادعا نمی‌کند داده زنده GBD در مخزن دوره دانلود یا اعتبارسنجی شده است.
+
+## ۲۴. جمع‌بندی
+
 1. Results Tool برای برآوردهای نهایی GBD است، نه داده خام فردی یا نظام مراقبت.
 2. نوع برآورد، علت یا عامل خطر، Measure و Metric باید با پرسش پژوهش هم‌راستا باشند.
 3. Number، Rate و Percent تفسیرهای متفاوتی دارند.
 4. All ages با نرخ استانداردشده سنی یکسان نیست.
 5. Estimate باید همراه UI و واحد مناسب گزارش شود.
 6. Drawها بازنمایی عدم‌قطعیت‌اند، نه افراد یا مشاهدات خام.
-7. هر استخراج باید با نسخه، تاریخ، تنظیمات، فایل خام و فراداده مستند شود.
-8. برای مقایسه کشورها باید تعریف شاخص، سال، سن، جنس و سطح جغرافیایی همسان باشد.
+7. هر استخراج باید با نسخه، تاریخ، تنظیمات، فایل خام، manifest و فراداده مستند شود.
+8. کد کنترل کیفیت این ماژول، نمونه آموزشی است و باید با ساختار واقعی CSV تطبیق داده و آزمون شود.
+9. برای مقایسه کشورها باید تعریف شاخص، سال، سن، جنس و سطح جغرافیایی همسان باشد.
 
 ## واژه‌های کلیدی
 GBD Results Tool، Cause، Risk، Etiology، Measure، Metric، Number، Rate، Percent، Estimate، Uncertainty Interval، Draws، CSV، Metadata، Extraction Log، Age-standardised Rate.
