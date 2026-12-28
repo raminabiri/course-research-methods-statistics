@@ -1,0 +1,32 @@
+project_id: "[project_id]"
+protocol_version: "0.1"
+gbd_round: "[GBD round]"
+extraction_datetime_utc: "[YYYY-MM-DDThh:mm:ssZ]"
+extractor: "[role_or_id]"
+tool: "GBD Results Tool"
+tool_version: "[if available]"
+filters:
+  cause_or_risk: []
+  measure: []
+  metric: []
+  age: []
+  sex: []
+  location: []
+  year: []
+  standard_population: "[if applicable]"
+files:
+  - filename: "gbd_export.csv"
+    rows: null
+    columns: []
+    sha256: "[sha256]"
+    notes: ""
+schema_notes: "[document actual schema and any mapping]"
+quality_checks:
+  duplicate_key_definition: "[list key dimensions]"
+  ui_columns_present: null
+  missing_value_rules: "[document]"
+  parsing_issues: "[document]"
+permissions:
+  use_terms_checked_on: "[YYYY-MM-DD]"
+  redistribution_allowed: null
+  notes: "[document current conditions]"
