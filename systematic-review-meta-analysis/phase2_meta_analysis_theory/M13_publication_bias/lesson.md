@@ -223,13 +223,14 @@ funnel(tf)
 # Selection-model template.
 # delta = 1 for every interval means no selection weighting;
 # this is syntax demonstration, not a substantive selection analysis.
-sel <- selmodel(
-  fit, type = "stepfun",
-  steps = c(0.025, 0.05, 0.10, 1),
-  delta = c(1, 1, 1, 1),
-  verbose = FALSE
-)
-summary(sel)
+# Exploratory selection-model template. The direction, cutpoints,
+# and selection mechanism must be prespecified and justified.
+# For this synthetic log(RR) example, "less" denotes the benefit direction.
+# sel <- selmodel(
+#   fit, type = "stepfun", alternative = "less",
+#   steps = c(0.05, 0.10, 0.50, 1)
+# )
+# summary(sel)
 
 packageVersion("metafor")
 sessionInfo()
