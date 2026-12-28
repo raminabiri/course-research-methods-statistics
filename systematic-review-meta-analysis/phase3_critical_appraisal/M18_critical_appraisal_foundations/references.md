@@ -18,9 +18,9 @@
 
 ## راهنماهای گزارش‌دهی که نباید با ابزارهای خطر سوگیری اشتباه شوند
 
-8. EQUATOR Network. [CONSORT](https://www.equator-network.org/reporting-guidelines/consort/).
+7. EQUATOR Network. [CONSORT](https://www.equator-network.org/reporting-guidelines/consort/).
 
-7. EQUATOR Network. [STROBE](https://www.equator-network.org/reporting-guidelines/strobe/).
+8. EQUATOR Network. [STROBE](https://www.equator-network.org/reporting-guidelines/strobe/).
 
 9. Page MJ, McKenzie JE, Bossuyt PM, Boutron I, Hoffmann TC, Mulrow CD, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. *BMJ*. 2021;372:n71. doi: [10.1136/bmj.n71](https://doi.org/10.1136/bmj.n71).
 
