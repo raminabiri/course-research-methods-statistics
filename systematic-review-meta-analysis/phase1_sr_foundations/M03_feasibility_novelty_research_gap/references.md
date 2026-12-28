@@ -24,8 +24,9 @@
 
 ## ۲. تکرار و به‌روزرسانی مرورها
 
-6. Tugwell P, et al. When is a systematic review out of date? A framework for deciding whether to update a systematic review.  
-   منبع روش‌شناختی پیشنهادی برای بررسی ضرورت به‌روزرسانی؛ هنگام استفاده، مشخصات کامل مقاله و DOI را در PubMed/Crossref تأیید کنید.
+6. Tugwell P, Welch VA, Karunananthan S, Maxwell LJ, Akl EA, Avey MT, et al. When to replicate systematic reviews of interventions: consensus checklist. *BMJ*. 2020;370:m2864.
+   https://doi.org/10.1136/bmj.m2864
+   چک‌لیست اجماعی برای تصمیم‌گیری درباره‌ی ارزش و ضرورت تکرار هدفمند مرورهای نظام‌مند.
 
 7. Ioannidis JPA. The mass production of redundant, misleading, and conflicted systematic reviews and meta-analyses. *Milbank Quarterly*. 2016;94(3):485–514.  
    https://doi.org/10.1111/1468-0009.12210
