@@ -19,7 +19,7 @@
 | P1-M05 | Review Protocol Development | [M05_review_protocol](M05_review_protocol/) | نوشته و ثبت شده |
 | P1-M06 | PROSPERO, OSF and Other Registration Platforms | [M06_registration](M06_registration/) | نوشته و ثبت شده |
 | P1-M07 | PRISMA-P and Protocol Reporting | [M07_prisma_p_reporting](M07_prisma_p_reporting/) | نوشته و ثبت شده |
-| P1-M08 | Team Organization, Reviewer Roles and Conflict Resolution | در مرحله‌ی طراحی | برنامه‌ریزی‌شده |
+| P1-M08 | Team Organization, Reviewer Roles and Conflict Resolution | [M08_team_organization](M08_team_organization/) | نوشته و ثبت شده |
 | P1-M09 | Systematic Literature Search | پوشه‌ی قدیمی [M04_systematic_search](M04_systematic_search/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 | P1-M10 | Reference Management and Study Screening | پوشه‌ی قدیمی [M05_screening](M05_screening/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
 | P1-M11 | Data Extraction and Data Management | پوشه‌ی قدیمی [M06_data_extraction](M06_data_extraction/)؛ انتقال/بازآرایی بعدی | برنامه‌ریزی‌شده |
