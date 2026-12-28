@@ -1,0 +1,12 @@
+Report_ID,Study_ID,Report_year,Report_type,Registration_ID,Study_publication_year
+REP001,S01,2016,Main trial report,NCT0001,2015
+REP002,S02,2017,Main trial report,NCT0002,2016
+REP003A,S03,2018,Main trial report,NCT0003,2017
+REP003B,S03,2019,Long-term follow-up,NCT0003,2017
+REP004,S04,2019,Main trial report,NCT0004,2018
+REP005,S05,2019,Cohort report,NA,2019
+REP006,S06,2020,Main trial report,NCT0005,2020
+REP007,S07,2021,Main trial report,NCT0006,2021
+REP008,S08,2022,Cohort report,NA,2022
+REP009,S09,2023,Main trial report,NCT0007,2023
+REP010,S10,2024,Main trial report,NCT0008,2024
