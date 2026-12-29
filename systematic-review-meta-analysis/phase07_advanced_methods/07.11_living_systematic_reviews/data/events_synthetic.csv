@@ -1,0 +1,9 @@
+date,study,revision,status,yi,vi
+2026-01-01,S1,1,included,-0.2,0.04
+2026-01-01,S2,1,included,-0.3,0.05
+2026-01-01,S3,1,included,-0.1,0.03
+2026-02-01,S4,1,pending,,
+2026-02-15,S4,2,included,-0.6,0.04
+2026-03-01,S2,2,included,-0.25,0.05
+2026-03-01,S5,1,included,-0.15,0.06
+2026-03-15,S3,2,retracted,,
