@@ -1,6 +1,6 @@
 # Phase 01 — Foundations of Science, Research Thinking and Scientific Evidence
 
-**Status:** substantial supplemental rewrite, pending full lesson-by-lesson scientific and editorial review. This phase is a five-module course, not five short lessons. Original comprehensive lessons are retained, linked, and not overwritten.
+**Status:** substantial supplemental rewrite, pending full lesson-by-lesson scientific and editorial review. This phase is a five-module course, not five short lessons. Original comprehensive lessons are retained and linked; selected lessons have been expanded in place. Final validation remains pending.
 
 ## Modules and learning order
 
@@ -21,3 +21,7 @@ Recommended path: read each linked original lesson **and** the corresponding new
 - The advanced treatment of systematic-review execution, risk of bias tools, GRADE, meta-analysis computation and causal inference remains in specialist phases/courses; this phase teaches selection, appraisal and interpretation.
 - All numeric examples are **constructed for teaching**, not empirical claims.
 - Reference and tool documentation should be checked for updates before clinical or systematic review use.
+
+## Capstone resources
+
+[Project instructions](CAPSTONE.md) · [Synthetic data](project_data.csv) · [Extraction template](project_extraction.csv) · [Search log](project_search_log.csv) · [R analysis](project_analysis.R).
