@@ -1,0 +1,9 @@
+ward_id,group,patient_days,dot
+I1,intervention,1000,380
+I2,intervention,900,360
+I3,intervention,1100,440
+I4,intervention,1000,420
+C1,control,1000,480
+C2,control,900,450
+C3,control,1100,550
+C4,control,1000,520
