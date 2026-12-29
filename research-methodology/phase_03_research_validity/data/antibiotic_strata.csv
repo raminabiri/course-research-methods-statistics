@@ -1,0 +1,5 @@
+severity,treatment,n,events
+mild,A,20,2
+mild,B,80,16
+severe,A,80,32
+severe,B,20,10
