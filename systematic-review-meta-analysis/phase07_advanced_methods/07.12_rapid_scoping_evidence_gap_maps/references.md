@@ -1,0 +1,4 @@
+- Tricco AC et al. PRISMA Extension for Scoping Reviews. Ann Intern Med. 2018;169:467–473. doi:10.7326/M18-0850
+- https://jbi-global-wiki.refined.site/space/MANUAL
+- https://methods.cochrane.org/rapidreviews/
+- https://www.campbellcollaboration.org/
