@@ -1,0 +1,1 @@
+All data synthetic. Scripts not executed. Screening dataset deliberately tiny and separable; not a valid performance benchmark. No live search, RAG, agent orchestration, real human review or automatic extraction-to-analysis connection implemented. Ollama API compatibility not verified. Human approval flags are synthetic fixtures.
