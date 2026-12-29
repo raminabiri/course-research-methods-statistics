@@ -1,0 +1,5 @@
+- https://www.riskofbias.info/
+- https://wviechtb.github.io/metafor/
+- https://training.cochrane.org/handbook/current
+- VanderWeele TJ, Ding P. Sensitivity Analysis in Observational Research: Introducing the E-Value. Ann Intern Med. 2017;167:268–274. doi:10.7326/M16-2607
+- Copas J, Shi JQ. Meta-analysis, funnel plots and sensitivity analysis. Biostatistics. 2000;1:247–262.
