@@ -1,0 +1,5 @@
+- Stewart LA et al. PRISMA-IPD Statement. JAMA. 2015;313:1657–1665. doi:10.1001/jama.2015.3656
+- Riley RD et al. Individual Participant Data Meta-Analysis: A Handbook for Healthcare Research. Wiley, 2021.
+- https://training.cochrane.org/handbook/current/chapter-26
+- https://lme4.github.io/lme4/reference/glmer.html
+- https://wviechtb.github.io/metafor/
