@@ -1,0 +1,16 @@
+library(metafor)
+d <- read.csv("data/dose_synthetic.csv")
+fit <- lapply(split(d,d$study),function(z){
+  x <- matrix(z$dose,ncol=1)
+  S <- matrix(c(z$var[1],z$cov[1],z$cov[1],z$var[2]),2)
+  stopifnot(all(eigen(S,symmetric=TRUE)$values>0))
+  v <- solve(t(x)%*%solve(S,x))
+  b <- v%*%t(x)%*%solve(S,z$logRR)
+  c(beta=as.numeric(b),var=as.numeric(v))
+})
+a <- do.call(rbind,fit)
+m <- rma(yi=a[,"beta"],vi=a[,"var"],method="REML")
+print(m)
+print(exp(10*c(coef(m),m$ci.lb,m$ci.ub)))
+print(sessionInfo())
+
