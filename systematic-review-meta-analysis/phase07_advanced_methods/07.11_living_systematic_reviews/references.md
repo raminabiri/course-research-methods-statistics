@@ -1,0 +1,4 @@
+- Elliott JH et al. Living systematic review: 1. Introduction—the why, what, when, and how. J Clin Epidemiol. 2017;91:23–30.
+- https://community.cochrane.org/review-production/production-resources/living-systematic-reviews
+- https://training.cochrane.org/handbook/current
+- https://www.prisma-statement.org/
