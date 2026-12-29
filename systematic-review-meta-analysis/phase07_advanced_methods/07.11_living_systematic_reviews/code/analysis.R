@@ -1,0 +1,13 @@
+library(metafor)
+files <- list.files("outputs",pattern="^snapshot_.*[.]csv$",full.names=TRUE)
+stopifnot(length(files)>0)
+a <- do.call(rbind,lapply(files,function(f){
+ d <- read.csv(f)
+ stopifnot(!anyDuplicated(d$study),all(d$vi>0),nrow(d)>1)
+ m <- rma(yi,vi,data=d,method="REML")
+ p <- predict(m,transf=exp)
+ data.frame(snapshot=basename(f),k=m$k,RR=p$pred,lower=p$ci.lb,upper=p$ci.ub,tau2=m$tau2)
+}))
+write.csv(a,"outputs/update_summary.csv",row.names=FALSE)
+print(a)
+print(sessionInfo())
