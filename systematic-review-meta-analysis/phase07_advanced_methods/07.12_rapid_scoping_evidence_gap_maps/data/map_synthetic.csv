@@ -1,0 +1,10 @@
+study,technology,outcome,design
+S1,PCR,accuracy,DTA
+S1,PCR,time,DTA
+S2,PCR,accuracy,DTA
+S3,LAMP,accuracy,DTA
+S4,WGS,cost,observational
+S4,WGS,time,observational
+S5,PCR,patient,RCT
+S6,LAMP,time,DTA
+S1,PCR,accuracy,DTA
