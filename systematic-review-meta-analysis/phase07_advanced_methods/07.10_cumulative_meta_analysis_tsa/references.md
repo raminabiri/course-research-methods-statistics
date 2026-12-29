@@ -1,0 +1,5 @@
+- Wetterslev J et al. Trial sequential analysis may establish when firm evidence is reached in cumulative meta-analysis. J Clin Epidemiol. 2008;61:64–75.
+- Lan KKG, DeMets DL. Discrete sequential boundaries for clinical trials. Biometrika. 1983;70:659–663.
+- https://ctu.dk/tsa/
+- https://training.cochrane.org/handbook/current
+- https://wviechtb.github.io/metafor/
