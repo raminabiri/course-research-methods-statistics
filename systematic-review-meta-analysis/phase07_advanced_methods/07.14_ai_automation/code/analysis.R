@@ -1,0 +1,7 @@
+library(metafor)
+d <- read.csv("data/approved_synthetic.csv")
+stopifnot(all(d$human_approved),!anyDuplicated(d$study),all(d$eT>0),all(d$eC>0),all(d$eT<=d$nT),all(d$eC<=d$nC))
+d <- escalc(measure="RR",ai=eT,bi=nT-eT,ci=eC,di=nC-eC,data=d)
+m <- rma(yi,vi,data=d,method="REML")
+print(predict(m,transf=exp))
+print(sessionInfo())
