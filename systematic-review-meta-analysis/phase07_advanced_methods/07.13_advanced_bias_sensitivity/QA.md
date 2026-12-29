@@ -1,0 +1,1 @@
+Synthetic data. R and Python scripts not executed. Copas, formal ROB-ME/ROB-MEN forms, probabilistic bias analysis not implemented. Selection model fixed-q educational likelihood, not validated clinical correction.
