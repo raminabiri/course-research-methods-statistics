@@ -40,3 +40,5 @@
 [گزارش کنترل کیفیت](QUALITY_CONTROL_REPORT.md) و [آزمون‌های عددی](tests/test_numerical_examples.py). برای اجرا از پوشه فاز: `python -m unittest discover -s tests -v`. محیط آزموده‌شده Python 3.13.5 و statsmodels 0.14.6 است.
 
 </div>
+
+[ممیزی منابع و مسیر مطالعه تکمیلی](RESOURCE_AUDIT.md)
