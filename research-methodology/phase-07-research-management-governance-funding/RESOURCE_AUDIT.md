@@ -18,3 +18,14 @@
 07.04: فیلم رسمی گرنت و شرایط فراخوان؛ 07.03: فیلم تخصصی نویسندگی و تعارض؛ 07.05: حقوق مالکیت فکری؛ 07.07: فیلم اعتبارسنجی AI. منابع عمومی سازمان‌ها جایگزین مقررات فراخوان یا قانون محلی نیستند. منابع PM² روش عمومی مدیریت پروژه‌اند، نه استاندارد اختصاصی کارآزمایی بالینی.
 
 </div>
+
+## تکمیل منابع تخصصی — بررسی نتایج جستجوی رسمی
+
+- [ORI: Roles and relationships](https://ori.hhs.gov/content/Chapter-8-Collaborative-Research-Roles-and-relationships): توافق همکاری و تقسیم مسئولیت، 07.03.
+- [NCCIH Video Library](https://www.nccih.nih.gov/grants/videos): انتخاب فراخوان و فرایند داوری، 07.04. شرایط NIH قابل تعمیم خودکار به سایر حامیان نیست.
+- [WIPO IP policies toolkit](https://www.wipo.int/en/web/technology-transfer/ip-policies): سیاست مالکیت فکری دانشگاه، 07.05.
+- [WIPO technology transfer](https://www.wipo.int/en/web/technology-transfer/): افشا، ارزیابی و انتقال فناوری، 07.05.
+- [NIST AI RMF Core](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/): چهار کارکرد حاکمیت، شناسایی زمینه، اندازه‌گیری و مدیریت، 07.07.
+- [NIST Playbook](https://airc.nist.gov/airmf-resources/playbook/): راهنمای داوطلبانه، نه چک‌لیست الزام‌آور؛ نسخه 1.0 در حال بازنگری است.
+
+وجود و ارتباط موضوعی این شش منبع در نتایج جستجو بررسی شد؛ فیلم‌ها کامل مشاهده نشده‌اند.
