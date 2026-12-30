@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "phase": "01",
+  "status": "draft_review",
+  "path_base": "research-methodology",
+  "legacy_manifest": "curriculum/manifest.json",
+  "modules": [
+    {
+      "id": "01.01",
+      "chapter": "phase-01-foundations/01_01_epistemology.md",
+      "lessons": [
+        "درس 01.01.01 — علم، معرفت و مرز ادعا",
+        "درس 01.01.02 — استدلال، تأیید و ابطال",
+        "درس 01.01.03 — واقع‌گرایی، ارزش‌ها و پارادایم‌ها"
+      ],
+      "readings": [
+        "01_foundations/lessons/01_science_knowledge.md",
+        "01_foundations/lessons/02_philosophy_reasoning.md",
+        "01_foundations/lessons/03_paradigms_approaches.md"
+      ],
+      "legacy_ids": [
+        "M01-L01",
+        "M01-L02",
+        "M01-L03"
+      ],
+      "prerequisites": [],
+      "exercise_ids": [
+        "01.01-T1",
+        "01.01-T2",
+        "01.01-T3",
+        "01.01-T4",
+        "01.01-T5",
+        "01.01-T6"
+      ]
+    },
+    {
+      "id": "01.02",
+      "chapter": "phase-01-foundations/01_02_scientific_method.md",
+      "lessons": [
+        "درس 01.02.01 — از مسئله تا آزمون و اصلاح",
+        "درس 01.02.02 — ساختار استدلال نقادانه",
+        "درس 01.02.03 — خطاپذیری، بازتولید و تصمیم"
+      ],
+      "readings": [
+        "01_foundations/lessons/02_philosophy_reasoning.md",
+        "01_foundations/resources/claim_audit.md"
+      ],
+      "legacy_ids": [
+        "M01-L02"
+      ],
+      "prerequisites": [
+        "01.01"
+      ],
+      "exercise_ids": [
+        "01.02-T1",
+        "01.02-T2",
+        "01.02-T3",
+        "01.02-T4",
+        "01.02-T5",
+        "01.02-T6"
+      ]
+    },
+    {
+      "id": "01.03",
+      "chapter": "phase-01-foundations/01_03_questions.md",
+      "lessons": [
+        "درس 01.03.01 — موضوع، مسئله، شکاف و پرسش",
+        "درس 01.03.02 — چارچوب‌های ساخت سؤال",
+        "درس 01.03.03 — هدف، فرضیه، برآورد هدف و متغیر",
+        "درس 01.03.04 — امکان‌سنجی و کیفیت سؤال"
+      ],
+      "readings": [
+        "01_foundations/lessons/04_question_hypothesis.md",
+        "01_foundations/resources/question_workbook.md",
+        "01_foundations/resources/variables_workbook.md"
+      ],
+      "legacy_ids": [
+        "M01-L04"
+      ],
+      "prerequisites": [
+        "01.02"
+      ],
+      "exercise_ids": [
+        "01.03-T1",
+        "01.03-T2",
+        "01.03-T3",
+        "01.03-T4",
+        "01.03-T5",
+        "01.03-T6"
+      ]
+    },
+    {
+      "id": "01.04",
+      "chapter": "phase-01-foundations/01_04_search.md",
+      "lessons": [
+        "درس 01.04.01 — جست‌وجوی اکتشافی و نظام‌مند",
+        "درس 01.04.02 — منطق جست‌وجو و ساخت رشته",
+        "درس 01.04.03 — ثبت و بازسازی جست‌وجو",
+        "درس 01.04.04 — مدیریت منابع، غربالگری و نرم‌افزار"
+      ],
+      "readings": [
+        "02_literature_review/lessons/01_search_strategy.md"
+      ],
+      "legacy_ids": [
+        "M02-L01"
+      ],
+      "prerequisites": [
+        "01.03"
+      ],
+      "exercise_ids": [
+        "01.04-T1",
+        "01.04-T2",
+        "01.04-T3",
+        "01.04-T4",
+        "01.04-T5",
+        "01.04-T6"
+      ]
+    },
+    {
+      "id": "01.05",
+      "chapter": "phase-01-foundations/01_05_evidence.md",
+      "lessons": [
+        "درس 01.05.01 — انتخاب نوع مرور براساس هدف",
+        "درس 01.05.02 — ارزیابی نقادانهٔ مطالعه",
+        "درس 01.05.03 — سلسله‌مراتب، ترکیب و قطعیت شواهد",
+        "درس 01.05.04 — از شواهد به تصمیم"
+      ],
+      "readings": [
+        "02_literature_review/lessons/03_review_types.md",
+        "02_literature_review/lessons/04_critical_appraisal.md",
+        "02_literature_review/lessons/05_synthesis_meta_analysis.md"
+      ],
+      "legacy_ids": [
+        "M02-L03",
+        "M02-L04",
+        "M02-L05"
+      ],
+      "prerequisites": [
+        "01.04"
+      ],
+      "exercise_ids": [
+        "01.05-T1",
+        "01.05-T2",
+        "01.05-T3",
+        "01.05-T4",
+        "01.05-T5",
+        "01.05-T6"
+      ]
+    }
+  ],
+  "assessment": {
+    "questions": "phase-01-foundations/EXERCISES.md",
+    "solutions": "phase-01-foundations/SOLUTIONS.md",
+    "capstone": "phase-01-foundations/CAPSTONE.md"
+  }
+}
