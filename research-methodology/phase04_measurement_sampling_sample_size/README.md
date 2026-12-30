@@ -15,7 +15,7 @@
 | 04.05 | توان آماری، اندازه اثر و دقت برآورد | [04.05](04.05_power_effect_precision.md) |
 | 04.06 | مسائل پیشرفته نمونه‌گیری و حجم نمونه | [04.06](04.06_advanced_sampling_sample_size.md) |
 
-[۵۲ تمرین و پاسخ تشریحی](phase04_exercises_solutions.md)
+[۷۶ تمرین و پاسخ تشریحی](phase04_exercises_solutions.md)
 
 ## پروژه‌ها و مکمل‌های پیشرفته
 
@@ -23,6 +23,12 @@
 - [پروژه‌های روان‌سنجی، کارآزمایی، qPCR و چندسطحی](P04_03_06_integrated_projects.md)
 - [آزمایشگاه شبیه‌سازی و رگرسیون](04.06_simulation_regression_prediction_lab.md)
 - [بقا، طولی و طرح‌های پیشرفته](04.06_survival_longitudinal_advanced_design.md)
+
+## آزمایشگاه محاسباتی
+
+- [محاسبات پایه Python](code/phase04_validation.py)
+- [محاسبات پیشرفته Python](code/advanced_design_validation.py)
+- نیازمند SciPy؛ اجرا با python نام فایل. آزمون‌ها جایگزین ممیزی علمی نیستند.
 
 ## ممیزی محتوای موجود
 - **05_measurement_questionnaire:** M05-L01 سازه و مقیاس؛ M05-L02 پرسش‌نامه و اعتبارسنجی؛ M05-L04 سنجش آزمایشگاهی. فایل M05-L03 تغییر مسیر به L02 است؛ جای‌نگهدار خالی نیست. کد `reliability_validity.R` شاخص‌های CVR/CVI، آلفا، KMO، EFA، کاپا، ICC، SEM و MDC را محاسبه می‌کند؛ تمام پیش‌فرض‌ها و انتخاب آستانه‌ها نیازمند بازبینی مستقل‌اند.
