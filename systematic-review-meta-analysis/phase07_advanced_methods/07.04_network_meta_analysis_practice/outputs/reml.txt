@@ -1,0 +1,4 @@
+tau2 0.0 objective -7.847883063969413
+IF -0.16142924446439372 SE 0.31395516234566656 p 0.6071266413143532
+Q within 0.3295872763770755 Q inconsistency 0.2643803488082431 Q total 0.5939676251853186
+Exit code 0. Synthetic triangle only; bounded REML search, no R validation.
