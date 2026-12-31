@@ -1,0 +1,3 @@
+10 bias [0.00195758 0.00178012] coverage [0.929  0.9385] boundary 0.4385 ordinary t [0.9545 0.9505]
+30 bias [-0.00221006 -0.00067312] coverage [0.9305 0.938 ] boundary 0.1085 ordinary t [0.9415 0.945 ]
+80 bias [0.00057907 0.00042728] coverage [0.948  0.9485] boundary 0.005 ordinary t [0.9535 0.951 ]
